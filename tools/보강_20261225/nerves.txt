@@ -1,0 +1,31 @@
+trigeminal_nerve|뇌신경 제5번 (다리뇌)|V|얼굴과 앞머리, 눈·코·입의 감각. 눈신경(V1), 위턱신경(V2), 아래턱신경(V3)으로 갈라지며 씹기근육의 운동섬유는 V3에만 있음
+maxillary_nerve|삼차신경 둘째가지 (원형구멍)|V2|아래눈꺼풀, 뺨, 코 옆, 윗입술, 위 치아와 잇몸, 입천장의 감각(감각신경)
+mandibular_nerve|삼차신경 셋째가지 (타원구멍)|V3|아랫입술, 턱끝, 귀 앞과 관자부위, 아래 치아, 혀 앞 2/3의 일반감각. 씹기근육 등으로 가는 운동섬유 포함
+glossopharyngeal_nerve|뇌신경 제9번 (숨뇌, 목정맥구멍)|IX|혀 뒤 1/3의 일반감각과 미각, 인두·편도·가운데귀의 감각, 목동맥팽대와 목동맥토리의 감각, 귀밑샘 분비(부교감)
+superior_laryngeal_nerve|미주신경의 가지|X|속가지: 성대 위쪽 후두점막의 감각. 바깥가지: 반지방패근
+recurrent_laryngeal_nerve|미주신경의 가지 (오른쪽은 빗장밑동맥, 왼쪽은 대동맥활을 감아 올라감)|X|성대 아래쪽 후두점막의 감각, 반지방패근을 뺀 후두근육
+greater_occipital_nerve|둘째목신경 뒤가지의 안쪽가지|C2|뒤통수에서 정수리까지의 두피
+lesser_occipital_nerve|목신경얼기|C2 (C3)|귀 뒤쪽 두피와 귓바퀴 위쪽 뒷면
+great_auricular_nerve|목신경얼기|C2–C3|귓바퀴 아래쪽, 귀밑샘 부위와 꼭지돌기 위 피부
+transverse_cervical_nerve|목신경얼기|C2–C3|목 앞쪽과 옆쪽 피부
+supraclavicular_nerves|목신경얼기|C3–C4|빗장뼈 둘레, 가슴 위쪽과 어깨 피부
+medial_brachial_cutaneous_nerve|안쪽다발 (medial cord)|C8–T1|위팔 아래 안쪽 피부
+medial_antebrachial_cutaneous_nerve|안쪽다발 (medial cord)|C8–T1|아래팔 안쪽 피부, 두갈래근 앞쪽 피부 일부
+genitofemoral_nerve|허리신경얼기|L1–L2|넙다리가지: 샅고랑인대 바로 아래 넙다리 앞쪽 피부. 음부가지: 고환올림근, 바깥생식기 앞쪽 피부
+posterior_femoral_cutaneous_nerve|엉치신경얼기|S1–S3|볼기 아래쪽, 샅 일부, 넙다리와 오금 뒤쪽 피부
+sural_nerve|정강신경과 온종아리신경 피부가지의 합침|S1–S2|종아리 아래 뒤가쪽, 발 가쪽과 새끼발가락 가쪽 피부
+frontal_nerve|눈신경(V1)의 가지|V1|이마, 위눈꺼풀, 두피 앞쪽의 감각. 눈확위신경과 도르래위신경으로 갈라짐
+supraorbital_nerve|이마신경의 가지|V1|이마에서 정수리까지의 두피, 위눈꺼풀, 이마굴의 감각
+supratrochlear_nerve|이마신경의 가지|V1|이마 안쪽 아래와 위눈꺼풀 안쪽의 감각
+lacrimal_nerve|눈신경(V1)의 가지|V1|눈물샘, 위눈꺼풀 가쪽과 결막의 감각
+nasociliary_nerve|눈신경(V1)의 가지|V1|안구와 각막, 코안 앞위쪽, 콧등 피부의 감각. 앞·뒤벌집신경, 도르래아래신경, 긴섬모체신경을 냄
+ciliary_ganglion_and_short_ciliary_nerves|눈돌림신경(III)의 부교감신경절|III (부교감), V1 (감각)|동공조임근과 섬모체근(부교감), 안구의 감각
+olfactory_nerve|뇌신경 제1번 (벌집뼈 체판)|I|후각(감각신경)|Olfactory nerve|후각신경|후신경|01_뇌신경
+pharyngeal_plexus|미주신경과 혀인두신경의 가지|IX, X|인두 근육(대부분 미주신경)과 인두점막의 감각|Pharyngeal plexus|인두신경얼기|인두신경총|01_뇌신경
+cervical_plexus|목신경 앞가지|C1–C4|목과 귀 둘레 피부, 목뿔아래근육(목신경고리), 가로막(가로막신경)|Cervical plexus|목신경얼기|경신경총|05_목
+superficial_branch_of_radial_nerve|노신경의 가지|C6–C8|손등 노쪽과 엄지·집게·가운뎃손가락 등쪽의 몸쪽 피부(감각신경)|Superficial branch of radial nerve|노신경 얕은가지|요골신경 천지|02_팔
+lateral_antebrachial_cutaneous_nerve|근육피부신경이 이어진 가지|C5–C6|아래팔 가쪽 피부(감각신경)|Lateral antebrachial cutaneous nerve|가쪽아래팔피부신경|외측전완피신경|02_팔
+superior_lateral_brachial_cutaneous_nerve|겨드랑신경의 가지|C5–C6|어깨세모근 아래쪽 위 피부(감각신경)|Superior lateral brachial cutaneous nerve|위가쪽위팔피부신경|상외측상완피신경|02_팔
+inferior_alveolar_nerve|아래턱신경(V3)의 가지|V3|아래 치아와 잇몸, 아랫입술과 턱끝(턱끝신경)의 감각|Inferior alveolar nerve|아래이틀신경|하치조신경|01_뇌신경
+lingual_nerve|아래턱신경(V3)의 가지|V3|혀 앞 2/3의 일반감각. 얼굴신경의 고실끈신경이 합쳐져 미각섬유도 지남|Lingual nerve|혀신경|설신경|01_뇌신경
+infraorbital_nerve|위턱신경(V2)이 이어진 가지|V2|아래눈꺼풀, 코 옆, 윗입술 피부의 감각|Infraorbital nerve|눈확아래신경|안와하신경|01_뇌신경

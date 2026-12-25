@@ -748,5 +748,250 @@
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
   "expert_reviewed": false
+ },
+ {
+  "id": "anterior_commissure",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Anterior commissure",
+   "ko": "앞맞교차",
+   "ko_old": "전교련",
+   "display": "Anterior commissure_앞맞교차(전교련)"
+  },
+  "side": "whole",
+  "function": "좌우 관자엽과 후각 영역을 잇는 맞교차섬유",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Anterior commissure_앞맞교차(전교련)/Anterior commissure_앞맞교차(전교련)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Anterior commissure_앞맞교차(전교련)/Anterior commissure_앞맞교차(전교련)_lateral.png",
+   "superior": "04_뇌와척수/2D/Anterior commissure_앞맞교차(전교련)/Anterior commissure_앞맞교차(전교련)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Anterior commissure_앞맞교차(전교련)/Anterior commissure_앞맞교차(전교련).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1734)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "mammillary_bodies",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Mammillary bodies",
+   "ko": "유두체",
+   "ko_old": "유두체",
+   "display": "Mammillary bodies_유두체"
+  },
+  "side": "whole",
+  "function": "시상하부 뒤쪽의 한 쌍의 융기. 해마에서 뇌활로 온 기억 관련 신호를 시상으로 중계",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Mammillary bodies_유두체/Mammillary bodies_유두체_anterior.png",
+   "inferior": "04_뇌와척수/2D/Mammillary bodies_유두체/Mammillary bodies_유두체_inferior.png",
+   "lateral": "04_뇌와척수/2D/Mammillary bodies_유두체/Mammillary bodies_유두체_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Mammillary bodies_유두체/Mammillary bodies_유두체.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1768, FJ1815)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "geniculate_bodies",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Geniculate bodies",
+   "ko": "무릎체",
+   "ko_old": "슬상체",
+   "display": "Geniculate bodies_무릎체(슬상체)"
+  },
+  "side": "whole",
+  "function": "시상의 중계핵. 가쪽무릎체는 시각, 안쪽무릎체는 청각 신호를 대뇌겉질로 중계",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Geniculate bodies_무릎체(슬상체)/Geniculate bodies_무릎체(슬상체)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Geniculate bodies_무릎체(슬상체)/Geniculate bodies_무릎체(슬상체)_posterior.png",
+   "superior": "04_뇌와척수/2D/Geniculate bodies_무릎체(슬상체)/Geniculate bodies_무릎체(슬상체)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Geniculate bodies_무릎체(슬상체)/Geniculate bodies_무릎체(슬상체).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1766, FJ1813, FJ1816, FJ1816M)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "superior_and_inferior_colliculi",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Superior and inferior colliculi",
+   "ko": "위·아래둔덕",
+   "ko_old": "상·하구",
+   "display": "Superior and inferior colliculi_위·아래둔덕(상·하구)"
+  },
+  "side": "whole",
+  "function": "중간뇌 뒤쪽의 네 융기. 위둔덕은 시각 반사와 눈운동, 아래둔덕은 청각 중계",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Superior and inferior colliculi_위·아래둔덕(상·하구)/Superior and inferior colliculi_위·아래둔덕(상·하구)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Superior and inferior colliculi_위·아래둔덕(상·하구)/Superior and inferior colliculi_위·아래둔덕(상·하구)_posterior.png",
+   "superior": "04_뇌와척수/2D/Superior and inferior colliculi_위·아래둔덕(상·하구)/Superior and inferior colliculi_위·아래둔덕(상·하구)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Superior and inferior colliculi_위·아래둔덕(상·하구)/Superior and inferior colliculi_위·아래둔덕(상·하구).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1779, FJ1826, FJ1762, FJ1810)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "choroid_plexus_of_lateral_ventricles",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Choroid plexus of lateral ventricles",
+   "ko": "가쪽뇌실 맥락얼기",
+   "ko_old": "측뇌실 맥락총",
+   "display": "Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)"
+  },
+  "side": "whole",
+  "function": "뇌척수액을 만드는 혈관 조직",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)_lateral.png",
+   "superior": "04_뇌와척수/2D/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)/Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1755, FJ1803)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "tentorium_cerebelli",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Tentorium cerebelli",
+   "ko": "소뇌천막",
+   "ko_old": "소뇌천막",
+   "display": "Tentorium cerebelli_소뇌천막"
+  },
+  "side": "whole",
+  "function": "대뇌 뒤통수엽과 소뇌를 나누는 경막 주름",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Tentorium cerebelli_소뇌천막/Tentorium cerebelli_소뇌천막_lateral.png",
+   "posterior": "04_뇌와척수/2D/Tentorium cerebelli_소뇌천막/Tentorium cerebelli_소뇌천막_posterior.png",
+   "superior": "04_뇌와척수/2D/Tentorium cerebelli_소뇌천막/Tentorium cerebelli_소뇌천막_superior.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "04_뇌와척수/2D/Tentorium cerebelli_소뇌천막/Tentorium cerebelli_소뇌천막_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Tentorium cerebelli_소뇌천막/Tentorium cerebelli_소뇌천막.glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에 오른쪽 절반만 있음. 3D 지도에서는 거울상으로 왼쪽을 채움",
+  "source": "BodyParts3D 4.0 (FJ1843)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "meninges",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Meninges",
+   "ko": "뇌척수막",
+   "ko_old": "뇌척수막",
+   "display": "Meninges_뇌척수막"
+  },
+  "side": "whole",
+  "function": "뇌와 척수를 싸는 세 겹의 막. 경막, 거미막, 연막",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "substantia_nigra",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Substantia nigra",
+   "ko": "흑색질",
+   "ko_old": "흑질",
+   "display": "Substantia nigra_흑색질(흑질)"
+  },
+  "side": "whole",
+  "function": "중간뇌에서 도파민을 만들어 줄무늬체로 보내 운동을 조절",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "internal_capsule",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Internal capsule",
+   "ko": "속섬유막",
+   "ko_old": "내포",
+   "display": "Internal capsule_속섬유막(내포)"
+  },
+  "side": "whole",
+  "function": "대뇌겉질과 뇌줄기·척수를 잇는 운동·감각 섬유가 모여 지나는 곳",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "단독 그림은 없음. 뇌 그림에 포함됨",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
  }
 ]

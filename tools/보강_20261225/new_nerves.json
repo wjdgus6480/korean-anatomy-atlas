@@ -1,0 +1,810 @@
+[
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Trigeminal nerve",
+  "ko": "삼차신경",
+  "old": "삼차신경",
+  "name": "Trigeminal nerve_삼차신경",
+  "id": "trigeminal_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "frontal_bone",
+   "parietal_bone",
+   "temporal_bone",
+   "occipital_bone",
+   "sphenoid_bone",
+   "ethmoid",
+   "vomer",
+   "mandible",
+   "maxilla",
+   "nasal_bone",
+   "lacrimal_bone",
+   "palatine_bone",
+   "inferior_nasal_concha",
+   "hyoid_bone"
+  ],
+  "parts": [
+   [
+    "nobj6/trigeminal_nerve__00.obj",
+    "nerve",
+    "Trigeminal nerve (schematic path)"
+   ],
+   [
+    "nobj6/trigeminal_nerve__01.obj",
+    "nerve",
+    "Trigeminal nerve (schematic path)"
+   ],
+   [
+    "nobj6/trigeminal_nerve__02.obj",
+    "nerve",
+    "Trigeminal nerve (schematic path)"
+   ],
+   [
+    "nobj6/trigeminal_nerve__03.obj",
+    "nerve",
+    "Trigeminal nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Maxillary nerve",
+  "ko": "위턱신경",
+  "old": "상악신경",
+  "name": "Maxillary nerve_위턱신경(상악신경)",
+  "id": "maxillary_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "frontal_bone",
+   "parietal_bone",
+   "temporal_bone",
+   "occipital_bone",
+   "sphenoid_bone",
+   "ethmoid",
+   "vomer",
+   "mandible",
+   "maxilla",
+   "nasal_bone",
+   "lacrimal_bone",
+   "palatine_bone",
+   "inferior_nasal_concha",
+   "hyoid_bone"
+  ],
+  "parts": [
+   [
+    "nobj6/maxillary_nerve__00.obj",
+    "nerve",
+    "Maxillary nerve (schematic path)"
+   ],
+   [
+    "nobj6/maxillary_nerve__01.obj",
+    "nerve",
+    "Maxillary nerve (schematic path)"
+   ],
+   [
+    "nobj6/maxillary_nerve__02.obj",
+    "nerve",
+    "Maxillary nerve (schematic path)"
+   ],
+   [
+    "nobj6/maxillary_nerve__03.obj",
+    "nerve",
+    "Maxillary nerve (schematic path)"
+   ],
+   [
+    "nobj6/maxillary_nerve__04.obj",
+    "nerve",
+    "Maxillary nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Mandibular nerve",
+  "ko": "아래턱신경",
+  "old": "하악신경",
+  "name": "Mandibular nerve_아래턱신경(하악신경)",
+  "id": "mandibular_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "medial",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "frontal_bone",
+   "parietal_bone",
+   "temporal_bone",
+   "occipital_bone",
+   "sphenoid_bone",
+   "ethmoid",
+   "vomer",
+   "mandible",
+   "maxilla",
+   "nasal_bone",
+   "lacrimal_bone",
+   "palatine_bone",
+   "inferior_nasal_concha",
+   "hyoid_bone"
+  ],
+  "parts": [
+   [
+    "nobj6/mandibular_nerve__00.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__01.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__02.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__03.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__04.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__05.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__06.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ],
+   [
+    "nobj6/mandibular_nerve__07.obj",
+    "nerve",
+    "Mandibular nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Glossopharyngeal nerve",
+  "ko": "혀인두신경",
+  "old": "설인신경",
+  "name": "Glossopharyngeal nerve_혀인두신경(설인신경)",
+  "id": "glossopharyngeal_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "mandible",
+   "hyoid_bone",
+   "thyroid_cartilage",
+   "cricoid_cartilage",
+   "sphenoid_bone",
+   "temporal_bone",
+   "occipital_bone"
+  ],
+  "parts": [
+   [
+    "nobj6/glossopharyngeal_nerve__00.obj",
+    "nerve",
+    "Glossopharyngeal nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Superior laryngeal nerve",
+  "ko": "위후두신경",
+  "old": "상후두신경",
+  "name": "Superior laryngeal nerve_위후두신경(상후두신경)",
+  "id": "superior_laryngeal_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "mandible",
+   "hyoid_bone",
+   "thyroid_cartilage",
+   "cricoid_cartilage",
+   "sphenoid_bone",
+   "temporal_bone",
+   "occipital_bone"
+  ],
+  "parts": [
+   [
+    "nobj6/superior_laryngeal_nerve__00.obj",
+    "nerve",
+    "Superior laryngeal nerve (schematic path)"
+   ],
+   [
+    "nobj6/superior_laryngeal_nerve__01.obj",
+    "nerve",
+    "Superior laryngeal nerve (schematic path)"
+   ],
+   [
+    "nobj6/superior_laryngeal_nerve__02.obj",
+    "nerve",
+    "Superior laryngeal nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/01_뇌신경",
+  "en": "Recurrent laryngeal nerve",
+  "ko": "되돌이후두신경",
+  "old": "반회후두신경",
+  "name": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+  "id": "recurrent_laryngeal_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "posterior",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "mandible",
+   "hyoid_bone",
+   "thyroid_cartilage",
+   "cricoid_cartilage",
+   "clavicle",
+   "rib_01",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra",
+   "t3_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/recurrent_laryngeal_nerve__00.obj",
+    "nerve",
+    "Recurrent laryngeal nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/05_목",
+  "en": "Greater occipital nerve",
+  "ko": "큰뒤통수신경",
+  "old": "대후두신경",
+  "name": "Greater occipital nerve_큰뒤통수신경(대후두신경)",
+  "id": "greater_occipital_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "ctx": 1,
+  "bones": [
+   "temporal_bone",
+   "occipital_bone",
+   "mandible",
+   "hyoid_bone",
+   "clavicle",
+   "scapula",
+   "parietal_bone",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/greater_occipital_nerve__00.obj",
+    "nerve",
+    "Greater occipital nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/05_목",
+  "en": "Lesser occipital nerve",
+  "ko": "작은뒤통수신경",
+  "old": "소후두신경",
+  "name": "Lesser occipital nerve_작은뒤통수신경(소후두신경)",
+  "id": "lesser_occipital_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "posterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "temporal_bone",
+   "occipital_bone",
+   "mandible",
+   "hyoid_bone",
+   "clavicle",
+   "scapula",
+   "parietal_bone",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/lesser_occipital_nerve__00.obj",
+    "nerve",
+    "Lesser occipital nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/05_목",
+  "en": "Great auricular nerve",
+  "ko": "큰귓바퀴신경",
+  "old": "대이개신경",
+  "name": "Great auricular nerve_큰귓바퀴신경(대이개신경)",
+  "id": "great_auricular_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "temporal_bone",
+   "occipital_bone",
+   "mandible",
+   "hyoid_bone",
+   "clavicle",
+   "scapula",
+   "parietal_bone",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/great_auricular_nerve__00.obj",
+    "nerve",
+    "Great auricular nerve (schematic path)"
+   ],
+   [
+    "nobj6/great_auricular_nerve__01.obj",
+    "nerve",
+    "Great auricular nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/05_목",
+  "en": "Transverse cervical nerve",
+  "ko": "가로목신경",
+  "old": "경횡신경",
+  "name": "Transverse cervical nerve_가로목신경(경횡신경)",
+  "id": "transverse_cervical_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "ctx": 1,
+  "bones": [
+   "temporal_bone",
+   "occipital_bone",
+   "mandible",
+   "hyoid_bone",
+   "clavicle",
+   "scapula",
+   "parietal_bone",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/transverse_cervical_nerve__00.obj",
+    "nerve",
+    "Transverse cervical nerve (schematic path)"
+   ],
+   [
+    "nobj6/transverse_cervical_nerve__01.obj",
+    "nerve",
+    "Transverse cervical nerve (schematic path)"
+   ],
+   [
+    "nobj6/transverse_cervical_nerve__02.obj",
+    "nerve",
+    "Transverse cervical nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/05_목",
+  "en": "Supraclavicular nerves",
+  "ko": "빗장위신경",
+  "old": "쇄골상신경",
+  "name": "Supraclavicular nerves_빗장위신경(쇄골상신경)",
+  "id": "supraclavicular_nerves",
+  "suffix": "_right_schematic",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "ctx": 1,
+  "bones": [
+   "temporal_bone",
+   "occipital_bone",
+   "mandible",
+   "hyoid_bone",
+   "clavicle",
+   "scapula",
+   "parietal_bone",
+   "manubrium_of_sternum",
+   "c1_atlas",
+   "c2_axis",
+   "c3_vertebra",
+   "c4_vertebra",
+   "c5_vertebra",
+   "c6_vertebra",
+   "c7_vertebra",
+   "t1_vertebra",
+   "t2_vertebra"
+  ],
+  "parts": [
+   [
+    "nobj6/supraclavicular_nerves__00.obj",
+    "nerve",
+    "Supraclavicular nerves (schematic path)"
+   ],
+   [
+    "nobj6/supraclavicular_nerves__01.obj",
+    "nerve",
+    "Supraclavicular nerves (schematic path)"
+   ],
+   [
+    "nobj6/supraclavicular_nerves__02.obj",
+    "nerve",
+    "Supraclavicular nerves (schematic path)"
+   ],
+   [
+    "nobj6/supraclavicular_nerves__03.obj",
+    "nerve",
+    "Supraclavicular nerves (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/02_팔",
+  "en": "Medial brachial cutaneous nerve",
+  "ko": "안쪽위팔피부신경",
+  "old": "내측상완피신경",
+  "name": "Medial brachial cutaneous nerve_안쪽위팔피부신경(내측상완피신경)",
+  "id": "medial_brachial_cutaneous_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "anterior",
+   "medial"
+  ],
+  "ctx": 1,
+  "bones": [
+   "scapula",
+   "clavicle",
+   "humerus",
+   "radius",
+   "ulna",
+   "scaphoid",
+   "lunate",
+   "triquetral",
+   "pisiform",
+   "trapezium",
+   "trapezoid",
+   "capitate",
+   "hamate",
+   "metacarpal_1",
+   "metacarpal_2",
+   "metacarpal_3",
+   "metacarpal_4",
+   "metacarpal_5",
+   "proximal_phalanx_of_thumb",
+   "distal_phalanx_of_thumb",
+   "proximal_phalanx_of_index_finger",
+   "middle_phalanx_of_index_finger",
+   "distal_phalanx_of_index_finger",
+   "proximal_phalanx_of_middle_finger",
+   "middle_phalanx_of_middle_finger",
+   "distal_phalanx_of_middle_finger",
+   "proximal_phalanx_of_ring_finger",
+   "middle_phalanx_of_ring_finger",
+   "distal_phalanx_of_ring_finger",
+   "proximal_phalanx_of_little_finger",
+   "middle_phalanx_of_little_finger",
+   "distal_phalanx_of_little_finger"
+  ],
+  "parts": [
+   [
+    "nobj6/medial_brachial_cutaneous_nerve__00.obj",
+    "nerve",
+    "Medial brachial cutaneous nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/02_팔",
+  "en": "Medial antebrachial cutaneous nerve",
+  "ko": "안쪽아래팔피부신경",
+  "old": "내측전완피신경",
+  "name": "Medial antebrachial cutaneous nerve_안쪽아래팔피부신경(내측전완피신경)",
+  "id": "medial_antebrachial_cutaneous_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "anterior",
+   "medial"
+  ],
+  "ctx": 1,
+  "bones": [
+   "scapula",
+   "clavicle",
+   "humerus",
+   "radius",
+   "ulna",
+   "scaphoid",
+   "lunate",
+   "triquetral",
+   "pisiform",
+   "trapezium",
+   "trapezoid",
+   "capitate",
+   "hamate",
+   "metacarpal_1",
+   "metacarpal_2",
+   "metacarpal_3",
+   "metacarpal_4",
+   "metacarpal_5",
+   "proximal_phalanx_of_thumb",
+   "distal_phalanx_of_thumb",
+   "proximal_phalanx_of_index_finger",
+   "middle_phalanx_of_index_finger",
+   "distal_phalanx_of_index_finger",
+   "proximal_phalanx_of_middle_finger",
+   "middle_phalanx_of_middle_finger",
+   "distal_phalanx_of_middle_finger",
+   "proximal_phalanx_of_ring_finger",
+   "middle_phalanx_of_ring_finger",
+   "distal_phalanx_of_ring_finger",
+   "proximal_phalanx_of_little_finger",
+   "middle_phalanx_of_little_finger",
+   "distal_phalanx_of_little_finger"
+  ],
+  "parts": [
+   [
+    "nobj6/medial_antebrachial_cutaneous_nerve__00.obj",
+    "nerve",
+    "Medial antebrachial cutaneous nerve (schematic path)"
+   ],
+   [
+    "nobj6/medial_antebrachial_cutaneous_nerve__01.obj",
+    "nerve",
+    "Medial antebrachial cutaneous nerve (schematic path)"
+   ],
+   [
+    "nobj6/medial_antebrachial_cutaneous_nerve__02.obj",
+    "nerve",
+    "Medial antebrachial cutaneous nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/04_골반과다리",
+  "en": "Genitofemoral nerve",
+  "ko": "음부넙다리신경",
+  "old": "음부대퇴신경",
+  "name": "Genitofemoral nerve_음부넙다리신경(음부대퇴신경)",
+  "id": "genitofemoral_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "ctx": 1,
+  "bones": [
+   "t12_vertebra",
+   "l1_vertebra",
+   "l2_vertebra",
+   "l3_vertebra",
+   "l4_vertebra",
+   "l5_vertebra",
+   "sacrum",
+   "hip_bone",
+   "femur"
+  ],
+  "parts": [
+   [
+    "nobj6/genitofemoral_nerve__00.obj",
+    "nerve",
+    "Genitofemoral nerve (schematic path)"
+   ],
+   [
+    "nobj6/genitofemoral_nerve__01.obj",
+    "nerve",
+    "Genitofemoral nerve (schematic path)"
+   ],
+   [
+    "nobj6/genitofemoral_nerve__02.obj",
+    "nerve",
+    "Genitofemoral nerve (schematic path)"
+   ],
+   [
+    "nobj6/genitofemoral_nerve__03.obj",
+    "nerve",
+    "Genitofemoral nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/04_골반과다리",
+  "en": "Posterior femoral cutaneous nerve",
+  "ko": "뒤넙다리피부신경",
+  "old": "후대퇴피신경",
+  "name": "Posterior femoral cutaneous nerve_뒤넙다리피부신경(후대퇴피신경)",
+  "id": "posterior_femoral_cutaneous_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "ctx": 1,
+  "bones": [
+   "l3_vertebra",
+   "l4_vertebra",
+   "l5_vertebra",
+   "sacrum",
+   "hip_bone",
+   "femur",
+   "tibia",
+   "fibula",
+   "patella"
+  ],
+  "parts": [
+   [
+    "nobj6/posterior_femoral_cutaneous_nerve__00.obj",
+    "nerve",
+    "Posterior femoral cutaneous nerve (schematic path)"
+   ]
+  ]
+ },
+ {
+  "kind": "nerve",
+  "release": "schematic",
+  "region": "03_신경/04_골반과다리",
+  "en": "Sural nerve",
+  "ko": "장딴지신경",
+  "old": "비복신경",
+  "name": "Sural nerve_장딴지신경(비복신경)",
+  "id": "sural_nerve",
+  "suffix": "_right_schematic",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "ctx": 1,
+  "bones": [
+   "femur",
+   "tibia",
+   "fibula",
+   "patella",
+   "talus",
+   "calcaneus",
+   "navicular",
+   "cuboid",
+   "medial_cuneiform",
+   "intermediate_cuneiform",
+   "lateral_cuneiform",
+   "sesamoid_bones_of_foot",
+   "metatarsal_1",
+   "metatarsal_2",
+   "metatarsal_3",
+   "metatarsal_4",
+   "metatarsal_5",
+   "proximal_phalanx_of_big_toe",
+   "distal_phalanx_of_big_toe",
+   "proximal_phalanx_of_second_toe",
+   "middle_phalanx_of_second_toe",
+   "distal_phalanx_of_second_toe",
+   "proximal_phalanx_of_third_toe",
+   "middle_phalanx_of_third_toe",
+   "distal_phalanx_of_third_toe",
+   "proximal_phalanx_of_fourth_toe",
+   "middle_phalanx_of_fourth_toe",
+   "distal_phalanx_of_fourth_toe",
+   "proximal_phalanx_of_little_toe",
+   "middle_phalanx_of_little_toe",
+   "distal_phalanx_of_little_toe"
+  ],
+  "parts": [
+   [
+    "nobj6/sural_nerve__00.obj",
+    "nerve",
+    "Sural nerve (schematic path)"
+   ]
+  ]
+ }
+]

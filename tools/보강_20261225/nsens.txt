@@ -1,0 +1,27 @@
+accessory_nerve|운동신경. 목빗근과 등세모근의 고유감각은 목신경이 맡음
+facial_nerve|표정근 외에 혀 앞 2/3의 미각(고실끈신경), 눈물샘·턱밑샘·혀밑샘 분비(부교감), 등자근
+oculomotor_nerve|바깥눈근육 외에 동공조임근과 섬모체근(부교감, 섬모체신경절 경유)
+intercostal_nerves|가슴벽과 배벽의 띠 모양 피부분절(대략 T4 젖꼭지, T10 배꼽 높이)
+subcostal_nerve|배 아래쪽과 볼기 위가쪽 피부
+phrenic_nerve|가로막 가운데 부분, 심장막과 가슴막 일부의 감각
+suprascapular_nerve|어깨관절과 봉우리빗장관절의 감각
+axillary_nerve|어깨세모근 아래쪽 위 피부(위가쪽위팔피부신경), 어깨관절
+musculocutaneous_nerve|아래팔 가쪽 피부(가쪽아래팔피부신경)
+radial_nerve|위팔 뒤쪽과 아래가쪽, 아래팔 뒤쪽, 손등 노쪽 피부
+posterior_interosseous_nerve|손목관절 등쪽의 감각(피부가지는 없음)
+median_nerve|손바닥 노쪽, 엄지부터 반지손가락 노쪽 절반까지의 손바닥쪽 피부와 그 손끝 등쪽
+anterior_interosseous_nerve|손목관절의 감각(피부가지는 없음)
+ulnar_nerve|새끼손가락과 반지손가락 자쪽 절반, 손바닥과 손등 자쪽 피부
+femoral_nerve|넙다리 앞쪽 피부, 종아리와 발 안쪽 피부(두렁신경)
+obturator_nerve|넙다리 안쪽 피부 일부, 엉덩관절과 무릎관절
+iliohypogastric_nerve|두덩뼈 위쪽과 볼기 위가쪽 피부
+ilioinguinal_nerve|샅굴 부위, 넙다리 위안쪽, 바깥생식기 앞쪽 피부
+pudendal_nerve|샅과 바깥생식기 피부, 항문 둘레 피부
+tibial_nerve|발꿈치와 발바닥 피부(안쪽·가쪽발바닥신경과 발꿈치가지), 장딴지신경의 일부
+deep_fibular_nerve|첫째와 둘째발가락 사이의 발등 피부
+superficial_fibular_nerve|종아리 아래 앞가쪽과 발등 대부분의 피부
+common_fibular_nerve|종아리 위 가쪽 피부(가쪽장딴지피부신경). 깊은·얕은종아리신경으로 갈라짐
+medial_plantar_nerve|발바닥 안쪽, 엄지부터 넷째발가락 안쪽 절반까지의 발바닥 피부
+lateral_plantar_nerve|발바닥 가쪽, 새끼발가락과 넷째발가락 가쪽 절반의 피부
+vagus_nerve|인두·후두, 가슴과 배의 내장(부교감과 내장감각), 바깥귀길 일부 피부. 물렁입천장·인두·후두 근육의 운동
+saphenous_nerve|종아리 안쪽과 발 안쪽 피부(감각신경)

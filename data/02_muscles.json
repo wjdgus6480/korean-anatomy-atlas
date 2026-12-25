@@ -58,7 +58,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
-   "https://www.wikidata.org/entity/Q272830"
+   "https://www.wikidata.org/entity/Q272830",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -135,7 +137,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Platysma_muscle",
-   "https://www.wikidata.org/entity/Q841422"
+   "https://www.wikidata.org/entity/Q841422",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -220,7 +223,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Digastric_muscle",
-   "https://www.wikidata.org/entity/Q645694"
+   "https://www.wikidata.org/entity/Q645694",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -267,9 +272,9 @@
   "insertion": [
    {
     "en": "Body of hyoid bone",
-    "ko": "목뿔뼈 몸통",
+    "ko": "목뿔뼈몸통",
     "ko_old": "설골 체부",
-    "display": "Body of hyoid bone_목뿔뼈 몸통(설골 체부)"
+    "display": "Body of hyoid bone_목뿔뼈몸통(설골 체부)"
    }
   ],
   "action": [
@@ -299,7 +304,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Stylohyoid_muscle",
-   "https://www.wikidata.org/entity/Q899783"
+   "https://www.wikidata.org/entity/Q899783",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -344,9 +351,9 @@
   "insertion": [
    {
     "en": "Mylohyoid raphe; body of hyoid bone",
-    "ko": "턱목뿔근솔기, 목뿔뼈 몸통",
+    "ko": "턱목뿔근솔기, 목뿔뼈몸통",
     "ko_old": "악설골근봉선, 설골 체부",
-    "display": "Mylohyoid raphe; body of hyoid bone_턱목뿔근솔기, 목뿔뼈 몸통(악설골근봉선, 설골 체부)"
+    "display": "Mylohyoid raphe; body of hyoid bone_턱목뿔근솔기, 목뿔뼈몸통(악설골근봉선, 설골 체부)"
    }
   ],
   "action": [
@@ -376,7 +383,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Mylohyoid_muscle",
-   "https://www.wikidata.org/entity/Q927901"
+   "https://www.wikidata.org/entity/Q927901",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -421,9 +430,9 @@
   "insertion": [
    {
     "en": "Body of hyoid bone",
-    "ko": "목뿔뼈 몸통",
+    "ko": "목뿔뼈몸통",
     "ko_old": "설골 체부",
-    "display": "Body of hyoid bone_목뿔뼈 몸통(설골 체부)"
+    "display": "Body of hyoid bone_목뿔뼈몸통(설골 체부)"
    }
   ],
   "action": [
@@ -453,7 +462,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Geniohyoid_muscle",
-   "https://www.wikidata.org/entity/Q1072007"
+   "https://www.wikidata.org/entity/Q1072007",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -498,9 +509,9 @@
   "insertion": [
    {
     "en": "Body of hyoid bone",
-    "ko": "목뿔뼈 몸통",
+    "ko": "목뿔뼈몸통",
     "ko_old": "설골 체부",
-    "display": "Body of hyoid bone_목뿔뼈 몸통(설골 체부)"
+    "display": "Body of hyoid bone_목뿔뼈몸통(설골 체부)"
    }
   ],
   "action": [
@@ -524,7 +535,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Sternohyoid_muscle",
-   "https://www.wikidata.org/entity/Q925888"
+   "https://www.wikidata.org/entity/Q925888",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -595,7 +608,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Sternothyroid_muscle",
-   "https://www.wikidata.org/entity/Q545171"
+   "https://www.wikidata.org/entity/Q545171",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -672,7 +687,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Thyrohyoid_muscle",
-   "https://www.wikidata.org/entity/Q1072039"
+   "https://www.wikidata.org/entity/Q1072039",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -717,9 +734,9 @@
   "insertion": [
    {
     "en": "Body of hyoid bone",
-    "ko": "목뿔뼈 몸통",
+    "ko": "목뿔뼈몸통",
     "ko_old": "설골 체부",
-    "display": "Body of hyoid bone_목뿔뼈 몸통(설골 체부)"
+    "display": "Body of hyoid bone_목뿔뼈몸통(설골 체부)"
    }
   ],
   "action": [
@@ -743,7 +760,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Omohyoid_muscle",
-   "https://www.wikidata.org/entity/Q1049279"
+   "https://www.wikidata.org/entity/Q1049279",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -826,7 +844,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Scalene_muscles",
-   "https://www.wikidata.org/entity/Q914148"
+   "https://www.wikidata.org/entity/Q914148",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -903,7 +922,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Scalene_muscles",
-   "https://www.wikidata.org/entity/Q1088115"
+   "https://www.wikidata.org/entity/Q1088115",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -980,7 +1000,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Scalene_muscles",
-   "https://www.wikidata.org/entity/Q955110"
+   "https://www.wikidata.org/entity/Q955110",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1051,7 +1072,8 @@
   "note": "3D 원본에 왼쪽만 있어 좌우를 뒤집어 오른쪽으로 만듦",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Longus_colli_muscle",
-   "https://www.wikidata.org/entity/Q1055797"
+   "https://www.wikidata.org/entity/Q1055797",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1124,7 +1146,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Longus_capitis_muscle",
-   "https://www.wikidata.org/entity/Q1055786"
+   "https://www.wikidata.org/entity/Q1055786",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1195,7 +1218,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
-   "https://www.wikidata.org/entity/Q371122"
+   "https://www.wikidata.org/entity/Q371122",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1266,7 +1290,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_capitis_lateralis_muscle",
-   "https://www.wikidata.org/entity/Q579641"
+   "https://www.wikidata.org/entity/Q579641",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1343,7 +1368,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle",
-   "https://www.wikidata.org/entity/Q762258"
+   "https://www.wikidata.org/entity/Q762258",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1414,7 +1440,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle",
-   "https://www.wikidata.org/entity/Q764361"
+   "https://www.wikidata.org/entity/Q764361",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1491,7 +1518,8 @@
   "note": "정지: 위키백과는 아래목덜미선 가쪽 1/2로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle",
-   "https://www.wikidata.org/entity/Q1051407"
+   "https://www.wikidata.org/entity/Q1051407",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1562,7 +1590,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle",
-   "https://www.wikidata.org/entity/Q1051430"
+   "https://www.wikidata.org/entity/Q1051430",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1645,7 +1674,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
-   "https://www.wikidata.org/entity/Q1088126"
+   "https://www.wikidata.org/entity/Q1088126",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1727,7 +1758,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1772,9 +1804,9 @@
   "insertion": [
    {
     "en": "Tongue; body of hyoid bone",
-    "ko": "혀, 목뿔뼈 몸통",
+    "ko": "혀, 목뿔뼈몸통",
     "ko_old": "혀, 설골 체부",
-    "display": "Tongue; body of hyoid bone_혀, 목뿔뼈 몸통(혀, 설골 체부)"
+    "display": "Tongue; body of hyoid bone_혀, 목뿔뼈몸통(혀, 설골 체부)"
    }
   ],
   "action": [
@@ -1803,7 +1835,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Genioglossus"
+   "https://en.wikipedia.org/wiki/Genioglossus",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1840,17 +1874,17 @@
   "origin": [
    {
     "en": "Body and greater horn of hyoid bone",
-    "ko": "목뿔뼈 몸통과 큰뿔",
+    "ko": "목뿔뼈몸통과 큰뿔",
     "ko_old": "설골 체부와 대각",
-    "display": "Body and greater horn of hyoid bone_목뿔뼈 몸통과 큰뿔(설골 체부와 대각)"
+    "display": "Body and greater horn of hyoid bone_목뿔뼈몸통과 큰뿔(설골 체부와 대각)"
    }
   ],
   "insertion": [
    {
     "en": "Side of tongue",
-    "ko": "혀 가쪽",
+    "ko": "혀 옆면",
     "ko_old": "혀 외측",
-    "display": "Side of tongue_혀 가쪽(혀 외측)"
+    "display": "Side of tongue_혀 옆면(혀 외측)"
    }
   ],
   "action": [
@@ -1879,7 +1913,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Hyoglossus"
+   "https://en.wikipedia.org/wiki/Hyoglossus",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -1950,7 +1986,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Levator_palpebrae_superioris_muscle",
-   "https://www.wikidata.org/entity/Q932908"
+   "https://www.wikidata.org/entity/Q932908",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2033,7 +2070,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Superior_rectus_muscle",
-   "https://www.wikidata.org/entity/Q1090548"
+   "https://www.wikidata.org/entity/Q1090548",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2116,7 +2155,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Inferior_rectus_muscle",
-   "https://www.wikidata.org/entity/Q1090267"
+   "https://www.wikidata.org/entity/Q1090267",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2187,7 +2228,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Lateral_rectus_muscle",
-   "https://www.wikidata.org/entity/Q1051835"
+   "https://www.wikidata.org/entity/Q1051835",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2258,7 +2301,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Medial_rectus_muscle",
-   "https://www.wikidata.org/entity/Q1090541"
+   "https://www.wikidata.org/entity/Q1090541",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2341,7 +2386,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Superior_oblique_muscle",
-   "https://www.wikidata.org/entity/Q913366"
+   "https://www.wikidata.org/entity/Q913366",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2424,7 +2471,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Inferior_oblique_muscle",
-   "https://www.wikidata.org/entity/Q1051437"
+   "https://www.wikidata.org/entity/Q1051437",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2495,7 +2544,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Frontalis_muscle",
-   "https://www.wikidata.org/entity/Q932557"
+   "https://www.wikidata.org/entity/Q932557",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2567,7 +2618,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
-   "https://www.wikidata.org/entity/Q530279"
+   "https://www.wikidata.org/entity/Q530279",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2639,7 +2692,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle",
-   "https://www.wikidata.org/entity/Q302950"
+   "https://www.wikidata.org/entity/Q302950",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "midline",
@@ -2710,7 +2765,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle",
-   "https://www.wikidata.org/entity/Q612325"
+   "https://www.wikidata.org/entity/Q612325",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2780,7 +2837,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Bucinator_muscle"
+   "https://en.wikipedia.org/wiki/Bucinator_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2856,7 +2915,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Temporalis_muscle"
+   "https://en.wikipedia.org/wiki/Temporalis_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2927,7 +2988,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Masseter_muscle",
-   "https://www.wikidata.org/entity/Q725408"
+   "https://www.wikidata.org/entity/Q725408",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -2964,10 +3027,10 @@
   },
   "origin": [
    {
-    "en": "Medial surface of lateral pterygoid plate; tuberosity of maxilla",
-    "ko": "가쪽날개판 안쪽면, 위턱뼈융기",
-    "ko_old": "외측익돌판 내측면, 상악결절",
-    "display": "Medial surface of lateral pterygoid plate; tuberosity of maxilla_가쪽날개판 안쪽면, 위턱뼈융기(외측익돌판 내측면, 상악결절)"
+    "en": "Medial surface of lateral pterygoid plate; pyramidal process of palatine bone; tuberosity of maxilla",
+    "ko": "가쪽날개판 안쪽면, 입천장뼈 피라미드돌기, 위턱뼈융기",
+    "ko_old": "외측익돌판 내측면, 입천장뼈 피라미드돌기, 상악결절",
+    "display": "Medial surface of lateral pterygoid plate; pyramidal process of palatine bone; tuberosity of maxilla_가쪽날개판 안쪽면, 입천장뼈 피라미드돌기, 위턱뼈융기(외측익돌판 내측면, 입천장뼈 피라미드돌기, 상악결절)"
    }
   ],
   "insertion": [
@@ -3005,7 +3068,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle",
-   "https://www.wikidata.org/entity/Q643928"
+   "https://www.wikidata.org/entity/Q643928",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3088,7 +3153,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
-   "https://www.wikidata.org/entity/Q977221"
+   "https://www.wikidata.org/entity/Q977221",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3160,7 +3227,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Corrugator_supercilii_muscle",
-   "https://www.wikidata.org/entity/Q545030"
+   "https://www.wikidata.org/entity/Q545030",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3231,7 +3300,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Procerus_muscle",
-   "https://www.wikidata.org/entity/Q636624"
+   "https://www.wikidata.org/entity/Q636624",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3308,7 +3378,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Nasalis_muscle",
-   "https://www.wikidata.org/entity/Q597112"
+   "https://www.wikidata.org/entity/Q597112",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3384,7 +3456,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_labii_superioris_alaeque_nasi_muscle"
+   "https://en.wikipedia.org/wiki/Levator_labii_superioris_alaeque_nasi_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3454,7 +3527,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_labii_superioris"
+   "https://en.wikipedia.org/wiki/Levator_labii_superioris",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3525,7 +3600,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle",
-   "https://www.wikidata.org/entity/Q1073843"
+   "https://www.wikidata.org/entity/Q1073843",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3595,7 +3671,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_anguli_oris"
+   "https://en.wikipedia.org/wiki/Levator_anguli_oris",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3666,7 +3743,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Risorius",
-   "https://www.wikidata.org/entity/Q841536"
+   "https://www.wikidata.org/entity/Q841536",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3736,7 +3815,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle"
+   "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3806,7 +3886,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Depressor_labii_inferioris_muscle"
+   "https://en.wikipedia.org/wiki/Depressor_labii_inferioris_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3882,7 +3963,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Mentalis"
+   "https://en.wikipedia.org/wiki/Mentalis",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -3905,6 +3988,1685 @@
   "image_source": "BodyParts3D 3.0 (FMA46826)",
   "image_license": "CC BY 4.0",
   "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "superior_pharyngeal_constrictor",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Superior pharyngeal constrictor",
+   "ko": "위인두수축근",
+   "ko_old": "상인두수축근",
+   "display": "Superior pharyngeal constrictor_위인두수축근(상인두수축근)"
+  },
+  "origin": [
+   {
+    "en": "Pterygoid hamulus; pterygomandibular raphe; mylohyoid line of mandible; side of tongue",
+    "ko": "날개갈고리, 날개아래턱솔기, 아래턱뼈 턱목뿔근선, 혀 옆면",
+    "ko_old": "날개갈고리, 익돌하악봉선, 하악골 악설골근선, 혀 옆면",
+    "display": "Pterygoid hamulus; pterygomandibular raphe; mylohyoid line of mandible; side of tongue_날개갈고리, 날개아래턱솔기, 아래턱뼈 턱목뿔근선, 혀 옆면(날개갈고리, 익돌하악봉선, 하악골 악설골근선, 혀 옆면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Pharyngeal raphe; pharyngeal tubercle of occipital bone",
+    "ko": "인두솔기, 뒤통수뼈 인두결절",
+    "ko_old": "인두솔기, 후두골 인두결절",
+    "display": "Pharyngeal raphe; pharyngeal tubercle of occipital bone_인두솔기, 뒤통수뼈 인두결절(인두솔기, 후두골 인두결절)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal constriction",
+    "ko": "인두 조임",
+    "ko_old": "수축",
+    "display": "Pharyngeal constriction_인두 조임(수축)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46631"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Superior pharyngeal constrictor_위인두수축근(상인두수축근)/Superior pharyngeal constrictor_위인두수축근(상인두수축근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Superior pharyngeal constrictor_위인두수축근(상인두수축근)/Superior pharyngeal constrictor_위인두수축근(상인두수축근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Superior pharyngeal constrictor_위인두수축근(상인두수축근)/Superior pharyngeal constrictor_위인두수축근(상인두수축근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Superior pharyngeal constrictor_위인두수축근(상인두수축근)/Superior pharyngeal constrictor_위인두수축근(상인두수축근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Superior pharyngeal constrictor_위인두수축근(상인두수축근)/Superior pharyngeal constrictor_위인두수축근(상인두수축근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2759)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "middle_pharyngeal_constrictor",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Middle pharyngeal constrictor",
+   "ko": "중간인두수축근",
+   "ko_old": "중인두수축근",
+   "display": "Middle pharyngeal constrictor_중간인두수축근(중인두수축근)"
+  },
+  "origin": [
+   {
+    "en": "Greater and lesser horns of hyoid bone; stylohyoid ligament",
+    "ko": "목뿔뼈 큰뿔과 작은뿔, 붓목뿔인대",
+    "ko_old": "설골 대각과 작은뿔, 붓목뿔인대",
+    "display": "Greater and lesser horns of hyoid bone; stylohyoid ligament_목뿔뼈 큰뿔과 작은뿔, 붓목뿔인대(설골 대각과 작은뿔, 붓목뿔인대)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Pharyngeal raphe",
+    "ko": "인두솔기",
+    "ko_old": "",
+    "display": "Pharyngeal raphe_인두솔기"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal constriction",
+    "ko": "인두 조임",
+    "ko_old": "수축",
+    "display": "Pharyngeal constriction_인두 조임(수축)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46633"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)/Middle pharyngeal constrictor_중간인두수축근(중인두수축근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2742)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "inferior_pharyngeal_constrictor",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Inferior pharyngeal constrictor",
+   "ko": "아래인두수축근",
+   "ko_old": "하인두수축근",
+   "display": "Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)"
+  },
+  "origin": [
+   {
+    "en": "Oblique line of thyroid cartilage; side of cricoid cartilage",
+    "ko": "방패연골 빗선, 반지연골 옆면",
+    "ko_old": "갑상연골 사선, 반지연골 옆면",
+    "display": "Oblique line of thyroid cartilage; side of cricoid cartilage_방패연골 빗선, 반지연골 옆면(갑상연골 사선, 반지연골 옆면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Pharyngeal raphe",
+    "ko": "인두솔기",
+    "ko_old": "",
+    "display": "Pharyngeal raphe_인두솔기"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal constriction",
+    "ko": "인두 조임",
+    "ko_old": "수축",
+    "display": "Pharyngeal constriction_인두 조임(수축)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46635"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)/Inferior pharyngeal constrictor_아래인두수축근(하인두수축근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2752)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "stylopharyngeus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Stylopharyngeus",
+   "ko": "붓인두근",
+   "ko_old": "경돌인두근",
+   "display": "Stylopharyngeus_붓인두근(경돌인두근)"
+  },
+  "origin": [
+   {
+    "en": "Medial side of base of styloid process",
+    "ko": "붓돌기 뿌리 안쪽",
+    "ko_old": "경상돌기 뿌리 내측",
+    "display": "Medial side of base of styloid process_붓돌기 뿌리 안쪽(경상돌기 뿌리 내측)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Pharyngeal wall; posterior border of thyroid cartilage",
+    "ko": "인두벽, 방패연골 뒤모서리",
+    "ko_old": "인두벽, 갑상연골 후연",
+    "display": "Pharyngeal wall; posterior border of thyroid cartilage_인두벽, 방패연골 뒤모서리(인두벽, 갑상연골 후연)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal elevation",
+    "ko": "인두 올림",
+    "ko_old": "거상",
+    "display": "Pharyngeal elevation_인두 올림(거상)"
+   },
+   {
+    "en": "Laryngeal elevation",
+    "ko": "후두 올림",
+    "ko_old": "거상",
+    "display": "Laryngeal elevation_후두 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Glossopharyngeal nerve",
+    "ko": "혀인두신경",
+    "ko_old": "설인신경",
+    "display": "Glossopharyngeal nerve_혀인두신경(설인신경)",
+    "id": "glossopharyngeal_nerve",
+    "roots": "IX"
+   }
+  ],
+  "note": "혀인두신경이 지배하는 유일한 근육",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46667"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Stylopharyngeus_붓인두근(경돌인두근)/Stylopharyngeus_붓인두근(경돌인두근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Stylopharyngeus_붓인두근(경돌인두근)/Stylopharyngeus_붓인두근(경돌인두근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Stylopharyngeus_붓인두근(경돌인두근)/Stylopharyngeus_붓인두근(경돌인두근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Stylopharyngeus_붓인두근(경돌인두근)/Stylopharyngeus_붓인두근(경돌인두근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Stylopharyngeus_붓인두근(경돌인두근)/Stylopharyngeus_붓인두근(경돌인두근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2758)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "salpingopharyngeus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Salpingopharyngeus",
+   "ko": "귀관인두근",
+   "ko_old": "이관인두근",
+   "display": "Salpingopharyngeus_귀관인두근(이관인두근)"
+  },
+  "origin": [
+   {
+    "en": "Cartilage of auditory tube",
+    "ko": "귀관연골",
+    "ko_old": "",
+    "display": "Cartilage of auditory tube_귀관연골"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Blends with palatopharyngeus in pharyngeal wall",
+    "ko": "입천장인두근과 섞여 인두벽",
+    "ko_old": "",
+    "display": "Blends with palatopharyngeus in pharyngeal wall_입천장인두근과 섞여 인두벽"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal elevation",
+    "ko": "인두 올림",
+    "ko_old": "거상",
+    "display": "Pharyngeal elevation_인두 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46669"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Salpingopharyngeus_귀관인두근(이관인두근)/Salpingopharyngeus_귀관인두근(이관인두근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Salpingopharyngeus_귀관인두근(이관인두근)/Salpingopharyngeus_귀관인두근(이관인두근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Salpingopharyngeus_귀관인두근(이관인두근)/Salpingopharyngeus_귀관인두근(이관인두근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Salpingopharyngeus_귀관인두근(이관인두근)/Salpingopharyngeus_귀관인두근(이관인두근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Salpingopharyngeus_귀관인두근(이관인두근)/Salpingopharyngeus_귀관인두근(이관인두근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2757)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "palatopharyngeus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Palatopharyngeus",
+   "ko": "입천장인두근",
+   "ko_old": "구개인두근",
+   "display": "Palatopharyngeus_입천장인두근(구개인두근)"
+  },
+  "origin": [
+   {
+    "en": "Soft palate",
+    "ko": "물렁입천장",
+    "ko_old": "",
+    "display": "Soft palate_물렁입천장"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Posterior border of thyroid cartilage; pharyngeal wall",
+    "ko": "방패연골 뒤모서리, 인두벽",
+    "ko_old": "갑상연골 후연, 인두벽",
+    "display": "Posterior border of thyroid cartilage; pharyngeal wall_방패연골 뒤모서리, 인두벽(갑상연골 후연, 인두벽)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Pharyngeal elevation",
+    "ko": "인두 올림",
+    "ko_old": "거상",
+    "display": "Pharyngeal elevation_인두 올림(거상)"
+   },
+   {
+    "en": "Soft palate depression",
+    "ko": "물렁입천장 내림",
+    "ko_old": "하강",
+    "display": "Soft palate depression_물렁입천장 내림(하강)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46671"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Palatopharyngeus_입천장인두근(구개인두근)/Palatopharyngeus_입천장인두근(구개인두근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Palatopharyngeus_입천장인두근(구개인두근)/Palatopharyngeus_입천장인두근(구개인두근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Palatopharyngeus_입천장인두근(구개인두근)/Palatopharyngeus_입천장인두근(구개인두근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Palatopharyngeus_입천장인두근(구개인두근)/Palatopharyngeus_입천장인두근(구개인두근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Palatopharyngeus_입천장인두근(구개인두근)/Palatopharyngeus_입천장인두근(구개인두근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2755)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "levator_veli_palatini",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Levator veli palatini",
+   "ko": "입천장올림근",
+   "ko_old": "구개거근",
+   "display": "Levator veli palatini_입천장올림근(구개거근)"
+  },
+  "origin": [
+   {
+    "en": "Petrous part of temporal bone; cartilage of auditory tube",
+    "ko": "관자뼈 바위부분, 귀관연골",
+    "ko_old": "측두골 바상부, 귀관연골",
+    "display": "Petrous part of temporal bone; cartilage of auditory tube_관자뼈 바위부분, 귀관연골(측두골 바상부, 귀관연골)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Palatine aponeurosis",
+    "ko": "입천장널힘줄",
+    "ko_old": "입천장건막",
+    "display": "Palatine aponeurosis_입천장널힘줄(입천장건막)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Soft palate elevation",
+    "ko": "물렁입천장 올림",
+    "ko_old": "거상",
+    "display": "Soft palate elevation_물렁입천장 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46728"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Levator veli palatini_입천장올림근(구개거근)/Levator veli palatini_입천장올림근(구개거근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Levator veli palatini_입천장올림근(구개거근)/Levator veli palatini_입천장올림근(구개거근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Levator veli palatini_입천장올림근(구개거근)/Levator veli palatini_입천장올림근(구개거근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Levator veli palatini_입천장올림근(구개거근)/Levator veli palatini_입천장올림근(구개거근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Levator veli palatini_입천장올림근(구개거근)/Levator veli palatini_입천장올림근(구개거근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2753)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "tensor_veli_palatini",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Tensor veli palatini",
+   "ko": "입천장긴장근",
+   "ko_old": "구개장근",
+   "display": "Tensor veli palatini_입천장긴장근(구개장근)"
+  },
+  "origin": [
+   {
+    "en": "Scaphoid fossa and spine of sphenoid bone; cartilage of auditory tube",
+    "ko": "나비뼈 배오목과 가시, 귀관연골",
+    "ko_old": "접형골 배오목과 가시, 귀관연골",
+    "display": "Scaphoid fossa and spine of sphenoid bone; cartilage of auditory tube_나비뼈 배오목과 가시, 귀관연골(접형골 배오목과 가시, 귀관연골)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Palatine aponeurosis (around pterygoid hamulus)",
+    "ko": "날개갈고리를 돌아 입천장널힘줄",
+    "ko_old": "날개갈고리를 돌아 입천장건막",
+    "display": "Palatine aponeurosis (around pterygoid hamulus)_날개갈고리를 돌아 입천장널힘줄(날개갈고리를 돌아 입천장건막)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Soft palate tensing",
+    "ko": "물렁입천장 당김",
+    "ko_old": "긴장",
+    "display": "Soft palate tensing_물렁입천장 당김(긴장)"
+   },
+   {
+    "en": "Auditory tube opening",
+    "ko": "귀관 열기",
+    "ko_old": "개방",
+    "display": "Auditory tube opening_귀관 열기(개방)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Mandibular nerve",
+    "ko": "아래턱신경",
+    "ko_old": "하악신경",
+    "display": "Mandibular nerve_아래턱신경(하악신경)",
+    "id": "mandibular_nerve",
+    "roots": "V3"
+   }
+  ],
+  "note": "미주신경이 아니라 아래턱신경(V3)이 지배하는 물렁입천장 근육",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46731"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Tensor veli palatini_입천장긴장근(구개장근)/Tensor veli palatini_입천장긴장근(구개장근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Tensor veli palatini_입천장긴장근(구개장근)/Tensor veli palatini_입천장긴장근(구개장근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Tensor veli palatini_입천장긴장근(구개장근)/Tensor veli palatini_입천장긴장근(구개장근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Tensor veli palatini_입천장긴장근(구개장근)/Tensor veli palatini_입천장긴장근(구개장근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Tensor veli palatini_입천장긴장근(구개장근)/Tensor veli palatini_입천장긴장근(구개장근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2760)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "cricothyroid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Cricothyroid",
+   "ko": "반지방패근",
+   "ko_old": "윤상갑상근",
+   "display": "Cricothyroid_반지방패근(윤상갑상근)"
+  },
+  "origin": [
+   {
+    "en": "Anterior and lateral part of cricoid cartilage",
+    "ko": "반지연골 앞쪽과 가쪽",
+    "ko_old": "반지연골 전방부와 외측",
+    "display": "Anterior and lateral part of cricoid cartilage_반지연골 앞쪽과 가쪽(반지연골 전방부와 외측)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Inferior border and inferior horn of thyroid cartilage",
+    "ko": "방패연골 아래모서리와 아래뿔",
+    "ko_old": "갑상연골 하연과 아래뿔",
+    "display": "Inferior border and inferior horn of thyroid cartilage_방패연골 아래모서리와 아래뿔(갑상연골 하연과 아래뿔)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold tensing",
+    "ko": "성대주름 당김",
+    "ko_old": "긴장",
+    "display": "Vocal fold tensing_성대주름 당김(긴장)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Superior laryngeal nerve",
+    "ko": "위후두신경",
+    "ko_old": "상후두신경",
+    "display": "Superior laryngeal nerve_위후두신경(상후두신경)",
+    "id": "superior_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "위후두신경 바깥가지가 지배. 되돌이후두신경이 지배하지 않는 유일한 후두근육",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46613",
+   "FMA46611"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Cricothyroid_반지방패근(윤상갑상근)/Cricothyroid_반지방패근(윤상갑상근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Cricothyroid_반지방패근(윤상갑상근)/Cricothyroid_반지방패근(윤상갑상근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Cricothyroid_반지방패근(윤상갑상근)/Cricothyroid_반지방패근(윤상갑상근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "02_근육/2D/01_머리와목/Cricothyroid_반지방패근(윤상갑상근)/Cricothyroid_반지방패근(윤상갑상근)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Cricothyroid_반지방패근(윤상갑상근)/Cricothyroid_반지방패근(윤상갑상근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2799, FJ2801)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "posterior_cricoarytenoid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Posterior cricoarytenoid",
+   "ko": "뒤반지모뿔근",
+   "ko_old": "후윤상피열근",
+   "display": "Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)"
+  },
+  "origin": [
+   {
+    "en": "Posterior surface of lamina of cricoid cartilage",
+    "ko": "반지연골판 뒤면",
+    "ko_old": "반지연골판 후면",
+    "display": "Posterior surface of lamina of cricoid cartilage_반지연골판 뒤면(반지연골판 후면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Muscular process of arytenoid cartilage",
+    "ko": "모뿔연골 근육돌기",
+    "ko_old": "모뿔연골 근돌기",
+    "display": "Muscular process of arytenoid cartilage_모뿔연골 근육돌기(모뿔연골 근돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold abduction",
+    "ko": "성대주름 벌림",
+    "ko_old": "외전",
+    "display": "Vocal fold abduction_성대주름 벌림(외전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "성대문을 여는 유일한 근육",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46577"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)/Posterior cricoarytenoid_뒤반지모뿔근(후윤상피열근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2800)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lateral_cricoarytenoid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Lateral cricoarytenoid",
+   "ko": "가쪽반지모뿔근",
+   "ko_old": "외측윤상피열근",
+   "display": "Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)"
+  },
+  "origin": [
+   {
+    "en": "Upper border of arch of cricoid cartilage",
+    "ko": "반지연골활 위모서리",
+    "ko_old": "반지연골활 상연",
+    "display": "Upper border of arch of cricoid cartilage_반지연골활 위모서리(반지연골활 상연)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Muscular process of arytenoid cartilage",
+    "ko": "모뿔연골 근육돌기",
+    "ko_old": "모뿔연골 근돌기",
+    "display": "Muscular process of arytenoid cartilage_모뿔연골 근육돌기(모뿔연골 근돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold adduction",
+    "ko": "성대주름 모음",
+    "ko_old": "내전",
+    "display": "Vocal fold adduction_성대주름 모음(내전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46580"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "02_근육/2D/01_머리와목/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)/Lateral cricoarytenoid_가쪽반지모뿔근(외측윤상피열근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2796)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "transverse_arytenoid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Transverse arytenoid",
+   "ko": "가로모뿔근",
+   "ko_old": "횡피열근",
+   "display": "Transverse arytenoid_가로모뿔근(횡피열근)"
+  },
+  "origin": [
+   {
+    "en": "Posterior surface of one arytenoid cartilage",
+    "ko": "한쪽 모뿔연골 뒤면",
+    "ko_old": "한쪽 모뿔연골 후면",
+    "display": "Posterior surface of one arytenoid cartilage_한쪽 모뿔연골 뒤면(한쪽 모뿔연골 후면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Posterior surface of opposite arytenoid cartilage",
+    "ko": "반대쪽 모뿔연골 뒤면",
+    "ko_old": "반대쪽 모뿔연골 후면",
+    "display": "Posterior surface of opposite arytenoid cartilage_반대쪽 모뿔연골 뒤면(반대쪽 모뿔연골 후면)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold adduction",
+    "ko": "성대주름 모음",
+    "ko_old": "내전",
+    "display": "Vocal fold adduction_성대주름 모음(내전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA46582"
+  ],
+  "images_2d": {
+   "lateral": "02_근육/2D/01_머리와목/Transverse arytenoid_가로모뿔근(횡피열근)/Transverse arytenoid_가로모뿔근(횡피열근)_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Transverse arytenoid_가로모뿔근(횡피열근)/Transverse arytenoid_가로모뿔근(횡피열근)_posterior.png",
+   "superior": "02_근육/2D/01_머리와목/Transverse arytenoid_가로모뿔근(횡피열근)/Transverse arytenoid_가로모뿔근(횡피열근)_superior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Transverse arytenoid_가로모뿔근(횡피열근)/Transverse arytenoid_가로모뿔근(횡피열근)_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Transverse arytenoid_가로모뿔근(횡피열근)/Transverse arytenoid_가로모뿔근(횡피열근).glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2809)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "oblique_arytenoid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Oblique arytenoid",
+   "ko": "빗모뿔근",
+   "ko_old": "사피열근",
+   "display": "Oblique arytenoid_빗모뿔근(사피열근)"
+  },
+  "origin": [
+   {
+    "en": "Muscular process of arytenoid cartilage",
+    "ko": "모뿔연골 근육돌기",
+    "ko_old": "모뿔연골 근돌기",
+    "display": "Muscular process of arytenoid cartilage_모뿔연골 근육돌기(모뿔연골 근돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Apex of opposite arytenoid cartilage",
+    "ko": "반대쪽 모뿔연골 꼭대기",
+    "ko_old": "",
+    "display": "Apex of opposite arytenoid cartilage_반대쪽 모뿔연골 꼭대기"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold adduction",
+    "ko": "성대주름 모음",
+    "ko_old": "내전",
+    "display": "Vocal fold adduction_성대주름 모음(내전)"
+   },
+   {
+    "en": "Laryngeal inlet closure",
+    "ko": "후두입구 닫기",
+    "ko_old": "폐쇄",
+    "display": "Laryngeal inlet closure_후두입구 닫기(폐쇄)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46584"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Oblique arytenoid_빗모뿔근(사피열근)/Oblique arytenoid_빗모뿔근(사피열근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Oblique arytenoid_빗모뿔근(사피열근)/Oblique arytenoid_빗모뿔근(사피열근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Oblique arytenoid_빗모뿔근(사피열근)/Oblique arytenoid_빗모뿔근(사피열근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/01_머리와목/Oblique arytenoid_빗모뿔근(사피열근)/Oblique arytenoid_빗모뿔근(사피열근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Oblique arytenoid_빗모뿔근(사피열근)/Oblique arytenoid_빗모뿔근(사피열근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2798)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "aryepiglotticus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Aryepiglotticus",
+   "ko": "모뿔후두덮개근",
+   "ko_old": "피열후두개근",
+   "display": "Aryepiglotticus_모뿔후두덮개근(피열후두개근)"
+  },
+  "origin": [
+   {
+    "en": "Apex of arytenoid cartilage",
+    "ko": "모뿔연골 꼭대기",
+    "ko_old": "",
+    "display": "Apex of arytenoid cartilage_모뿔연골 꼭대기"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Margin of epiglottis",
+    "ko": "후두덮개 모서리",
+    "ko_old": "",
+    "display": "Margin of epiglottis_후두덮개 모서리"
+   }
+  ],
+  "action": [
+   {
+    "en": "Laryngeal inlet closure",
+    "ko": "후두입구 닫기",
+    "ko_old": "폐쇄",
+    "display": "Laryngeal inlet closure_후두입구 닫기(폐쇄)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "빗모뿔근이 이어진 부분으로 보는 자료도 있음",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46604"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Aryepiglotticus_모뿔후두덮개근(피열후두개근)/Aryepiglotticus_모뿔후두덮개근(피열후두개근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Aryepiglotticus_모뿔후두덮개근(피열후두개근)/Aryepiglotticus_모뿔후두덮개근(피열후두개근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Aryepiglotticus_모뿔후두덮개근(피열후두개근)/Aryepiglotticus_모뿔후두덮개근(피열후두개근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "02_근육/2D/01_머리와목/Aryepiglotticus_모뿔후두덮개근(피열후두개근)/Aryepiglotticus_모뿔후두덮개근(피열후두개근)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Aryepiglotticus_모뿔후두덮개근(피열후두개근)/Aryepiglotticus_모뿔후두덮개근(피열후두개근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2791)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "thyroarytenoid",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Thyroarytenoid",
+   "ko": "방패모뿔근",
+   "ko_old": "갑상피열근",
+   "display": "Thyroarytenoid_방패모뿔근(갑상피열근)"
+  },
+  "origin": [
+   {
+    "en": "Inner surface of angle of thyroid cartilage",
+    "ko": "방패연골각 안쪽면",
+    "ko_old": "갑상연골각 내측면",
+    "display": "Inner surface of angle of thyroid cartilage_방패연골각 안쪽면(갑상연골각 내측면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Anterolateral surface of arytenoid cartilage",
+    "ko": "모뿔연골 앞가쪽면",
+    "ko_old": "모뿔연골 앞외측면",
+    "display": "Anterolateral surface of arytenoid cartilage_모뿔연골 앞가쪽면(모뿔연골 앞외측면)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold relaxation",
+    "ko": "성대주름 늦춤",
+    "ko_old": "이완",
+    "display": "Vocal fold relaxation_성대주름 늦춤(이완)"
+   },
+   {
+    "en": "Vocal fold adduction",
+    "ko": "성대주름 모음",
+    "ko_old": "내전",
+    "display": "Vocal fold adduction_성대주름 모음(내전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46589",
+   "FMA46589"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Thyroarytenoid_방패모뿔근(갑상피열근)/Thyroarytenoid_방패모뿔근(갑상피열근)_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Thyroarytenoid_방패모뿔근(갑상피열근)/Thyroarytenoid_방패모뿔근(갑상피열근)_right_lateral.png",
+   "posterior": "02_근육/2D/01_머리와목/Thyroarytenoid_방패모뿔근(갑상피열근)/Thyroarytenoid_방패모뿔근(갑상피열근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "02_근육/2D/01_머리와목/Thyroarytenoid_방패모뿔근(갑상피열근)/Thyroarytenoid_방패모뿔근(갑상피열근)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Thyroarytenoid_방패모뿔근(갑상피열근)/Thyroarytenoid_방패모뿔근(갑상피열근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2802, FJ2803)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "vocalis",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Vocalis",
+   "ko": "성대근",
+   "ko_old": "성대근",
+   "display": "Vocalis_성대근"
+  },
+  "origin": [
+   {
+    "en": "Inner surface of angle of thyroid cartilage",
+    "ko": "방패연골각 안쪽면",
+    "ko_old": "갑상연골각 내측면",
+    "display": "Inner surface of angle of thyroid cartilage_방패연골각 안쪽면(갑상연골각 내측면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Vocal process of arytenoid cartilage",
+    "ko": "모뿔연골 성대돌기",
+    "ko_old": "",
+    "display": "Vocal process of arytenoid cartilage_모뿔연골 성대돌기"
+   }
+  ],
+  "action": [
+   {
+    "en": "Vocal fold tension adjustment",
+    "ko": "성대주름 긴장 조절",
+    "ko_old": "긴장 조절",
+    "display": "Vocal fold tension adjustment_성대주름 긴장 조절(긴장 조절)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Recurrent laryngeal nerve",
+    "ko": "되돌이후두신경",
+    "ko_old": "반회후두신경",
+    "display": "Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)",
+    "id": "recurrent_laryngeal_nerve",
+    "roots": "X"
+   }
+  ],
+  "note": "방패모뿔근의 안쪽 부분",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA46592"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/01_머리와목/Vocalis_성대근/Vocalis_성대근_right_anterior.png",
+   "lateral": "02_근육/2D/01_머리와목/Vocalis_성대근/Vocalis_성대근_right_lateral.png",
+   "superior": "02_근육/2D/01_머리와목/Vocalis_성대근/Vocalis_성대근_right_superior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "02_근육/2D/01_머리와목/Vocalis_성대근/Vocalis_성대근_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/01_머리와목/Vocalis_성대근/Vocalis_성대근_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ2806)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "styloglossus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Styloglossus",
+   "ko": "붓혀근",
+   "ko_old": "경돌설근",
+   "display": "Styloglossus_붓혀근(경돌설근)"
+  },
+  "origin": [
+   {
+    "en": "Styloid process; stylomandibular ligament",
+    "ko": "붓돌기, 붓아래턱인대",
+    "ko_old": "경상돌기, 붓아래턱인대",
+    "display": "Styloid process; stylomandibular ligament_붓돌기, 붓아래턱인대(경상돌기, 붓아래턱인대)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Side and inferior surface of tongue",
+    "ko": "혀 옆면과 아랫면",
+    "ko_old": "",
+    "display": "Side and inferior surface of tongue_혀 옆면과 아랫면"
+   }
+  ],
+  "action": [
+   {
+    "en": "Tongue retraction",
+    "ko": "혀 뒤당김",
+    "ko_old": "후인",
+    "display": "Tongue retraction_혀 뒤당김(후인)"
+   },
+   {
+    "en": "Tongue elevation",
+    "ko": "혀 올림",
+    "ko_old": "거상",
+    "display": "Tongue elevation_혀 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Hypoglossal nerve",
+    "ko": "혀밑신경",
+    "ko_old": "설하신경",
+    "display": "Hypoglossal nerve_혀밑신경(설하신경)",
+    "id": "hypoglossal_nerve",
+    "roots": "XII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "palatoglossus",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Palatoglossus",
+   "ko": "입천장혀근",
+   "ko_old": "구개설근",
+   "display": "Palatoglossus_입천장혀근(구개설근)"
+  },
+  "origin": [
+   {
+    "en": "Palatine aponeurosis",
+    "ko": "입천장널힘줄",
+    "ko_old": "입천장건막",
+    "display": "Palatine aponeurosis_입천장널힘줄(입천장건막)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Side of tongue",
+    "ko": "혀 옆면",
+    "ko_old": "",
+    "display": "Side of tongue_혀 옆면"
+   }
+  ],
+  "action": [
+   {
+    "en": "Tongue elevation",
+    "ko": "혀 올림",
+    "ko_old": "거상",
+    "display": "Tongue elevation_혀 올림(거상)"
+   },
+   {
+    "en": "Soft palate depression",
+    "ko": "물렁입천장 내림",
+    "ko_old": "하강",
+    "display": "Soft palate depression_물렁입천장 내림(하강)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "혀 근육 가운데 유일하게 혀밑신경이 아닌 인두신경얼기(미주신경)가 지배",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "musculus_uvulae",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Musculus uvulae",
+   "ko": "목젖근",
+   "ko_old": "구개수근",
+   "display": "Musculus uvulae_목젖근(구개수근)"
+  },
+  "origin": [
+   {
+    "en": "Posterior nasal spine; palatine aponeurosis",
+    "ko": "뒤코가시, 입천장널힘줄",
+    "ko_old": "뒤코가시, 입천장건막",
+    "display": "Posterior nasal spine; palatine aponeurosis_뒤코가시, 입천장널힘줄(뒤코가시, 입천장건막)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Mucosa of uvula",
+    "ko": "목젖 점막",
+    "ko_old": "",
+    "display": "Mucosa of uvula_목젖 점막"
+   }
+  ],
+  "action": [
+   {
+    "en": "Uvula shortening and elevation",
+    "ko": "목젖 짧아짐과 올림",
+    "ko_old": "단축과 거상",
+    "display": "Uvula shortening and elevation_목젖 짧아짐과 올림(단축과 거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pharyngeal plexus",
+    "ko": "인두신경얼기",
+    "ko_old": "인두신경총",
+    "display": "Pharyngeal plexus_인두신경얼기(인두신경총)",
+    "id": "pharyngeal_plexus",
+    "roots": "X"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "stapedius",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Stapedius",
+   "ko": "등자근",
+   "ko_old": "등골근",
+   "display": "Stapedius_등자근(등골근)"
+  },
+  "origin": [
+   {
+    "en": "Pyramidal eminence of middle ear",
+    "ko": "가운데귀 피라미드융기",
+    "ko_old": "",
+    "display": "Pyramidal eminence of middle ear_가운데귀 피라미드융기"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Neck of stapes",
+    "ko": "등자뼈목",
+    "ko_old": "등척골목",
+    "display": "Neck of stapes_등자뼈목(등척골목)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Stapes damping of vibration",
+    "ko": "등자뼈 진동 줄임",
+    "ko_old": "진동 감쇠",
+    "display": "Stapes damping of vibration_등자뼈 진동 줄임(진동 감쇠)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Facial nerve",
+    "ko": "얼굴신경",
+    "ko_old": "안면신경",
+    "display": "Facial nerve_얼굴신경(안면신경)",
+    "id": "facial_nerve",
+    "roots": "VII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "tensor_tympani",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Tensor tympani",
+   "ko": "고막긴장근",
+   "ko_old": "고막장근",
+   "display": "Tensor tympani_고막긴장근(고막장근)"
+  },
+  "origin": [
+   {
+    "en": "Cartilage of auditory tube; greater wing of sphenoid bone; bony canal",
+    "ko": "귀관연골, 나비뼈 큰날개, 뼈관",
+    "ko_old": "귀관연골, 접형골 대익, 뼈관",
+    "display": "Cartilage of auditory tube; greater wing of sphenoid bone; bony canal_귀관연골, 나비뼈 큰날개, 뼈관(귀관연골, 접형골 대익, 뼈관)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Handle of malleus",
+    "ko": "망치뼈자루",
+    "ko_old": "",
+    "display": "Handle of malleus_망치뼈자루"
+   }
+  ],
+  "action": [
+   {
+    "en": "Tympanic membrane tensing",
+    "ko": "고막 당김",
+    "ko_old": "긴장",
+    "display": "Tympanic membrane tensing_고막 당김(긴장)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Mandibular nerve",
+    "ko": "아래턱신경",
+    "ko_old": "하악신경",
+    "display": "Mandibular nerve_아래턱신경(하악신경)",
+    "id": "mandibular_nerve",
+    "roots": "V3"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "auricularis_anterior",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Auricularis anterior",
+   "ko": "앞귓바퀴근",
+   "ko_old": "전이개근",
+   "display": "Auricularis anterior_앞귓바퀴근(전이개근)"
+  },
+  "origin": [
+   {
+    "en": "Lateral edge of galea aponeurotica",
+    "ko": "머리덮개널힘줄 가쪽",
+    "ko_old": "모상건막 외측",
+    "display": "Lateral edge of galea aponeurotica_머리덮개널힘줄 가쪽(모상건막 외측)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Helix of auricle",
+    "ko": "귓바퀴 귀둘레",
+    "ko_old": "",
+    "display": "Helix of auricle_귓바퀴 귀둘레"
+   }
+  ],
+  "action": [
+   {
+    "en": "Auricle protraction",
+    "ko": "귓바퀴 내밈",
+    "ko_old": "전인",
+    "display": "Auricle protraction_귓바퀴 내밈(전인)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Facial nerve",
+    "ko": "얼굴신경",
+    "ko_old": "안면신경",
+    "display": "Facial nerve_얼굴신경(안면신경)",
+    "id": "facial_nerve",
+    "roots": "VII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "auricularis_superior",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Auricularis superior",
+   "ko": "위귓바퀴근",
+   "ko_old": "상이개근",
+   "display": "Auricularis superior_위귓바퀴근(상이개근)"
+  },
+  "origin": [
+   {
+    "en": "Galea aponeurotica",
+    "ko": "머리덮개널힘줄",
+    "ko_old": "모상건막",
+    "display": "Galea aponeurotica_머리덮개널힘줄(모상건막)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Upper cranial surface of auricle",
+    "ko": "귓바퀴 뒷면 위쪽",
+    "ko_old": "귓바퀴 뒷면 상부",
+    "display": "Upper cranial surface of auricle_귓바퀴 뒷면 위쪽(귓바퀴 뒷면 상부)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Auricle elevation",
+    "ko": "귓바퀴 올림",
+    "ko_old": "거상",
+    "display": "Auricle elevation_귓바퀴 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Facial nerve",
+    "ko": "얼굴신경",
+    "ko_old": "안면신경",
+    "display": "Facial nerve_얼굴신경(안면신경)",
+    "id": "facial_nerve",
+    "roots": "VII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "auricularis_posterior",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Auricularis posterior",
+   "ko": "뒤귓바퀴근",
+   "ko_old": "후이개근",
+   "display": "Auricularis posterior_뒤귓바퀴근(후이개근)"
+  },
+  "origin": [
+   {
+    "en": "Mastoid process",
+    "ko": "꼭지돌기",
+    "ko_old": "유양돌기",
+    "display": "Mastoid process_꼭지돌기(유양돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Cranial surface of auricle",
+    "ko": "귓바퀴 뒷면",
+    "ko_old": "",
+    "display": "Cranial surface of auricle_귓바퀴 뒷면"
+   }
+  ],
+  "action": [
+   {
+    "en": "Auricle retraction",
+    "ko": "귓바퀴 뒤당김",
+    "ko_old": "후인",
+    "display": "Auricle retraction_귓바퀴 뒤당김(후인)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Facial nerve",
+    "ko": "얼굴신경",
+    "ko_old": "안면신경",
+    "display": "Facial nerve_얼굴신경(안면신경)",
+    "id": "facial_nerve",
+    "roots": "VII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "depressor_septi_nasi",
+  "category": "muscle",
+  "region": "01_머리와목",
+  "name": {
+   "en": "Depressor septi nasi",
+   "ko": "코중격내림근",
+   "ko_old": "비중격하체근",
+   "display": "Depressor septi nasi_코중격내림근(비중격하체근)"
+  },
+  "origin": [
+   {
+    "en": "Incisive fossa of maxilla",
+    "ko": "위턱뼈 앞니오목",
+    "ko_old": "상악골 절치와",
+    "display": "Incisive fossa of maxilla_위턱뼈 앞니오목(상악골 절치와)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Nasal septum; ala of nose",
+    "ko": "코중격, 콧방울",
+    "ko_old": "",
+    "display": "Nasal septum; ala of nose_코중격, 콧방울"
+   }
+  ],
+  "action": [
+   {
+    "en": "Nasal septum depression",
+    "ko": "코중격 내림",
+    "ko_old": "하강",
+    "display": "Nasal septum depression_코중격 내림(하강)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Facial nerve",
+    "ko": "얼굴신경",
+    "ko_old": "안면신경",
+    "display": "Facial nerve_얼굴신경(안면신경)",
+    "id": "facial_nerve",
+    "roots": "VII"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
  },
  {
   "id": "trapezius",
@@ -3971,7 +5733,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Trapezius",
-   "https://www.wikidata.org/entity/Q204113"
+   "https://www.wikidata.org/entity/Q204113",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4056,7 +5820,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
-   "https://www.wikidata.org/entity/Q617389"
+   "https://www.wikidata.org/entity/Q617389",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4139,7 +5905,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle",
-   "https://www.wikidata.org/entity/Q901538"
+   "https://www.wikidata.org/entity/Q901538",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4224,7 +5992,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
-   "https://www.wikidata.org/entity/Q755141"
+   "https://www.wikidata.org/entity/Q755141",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4295,7 +6064,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
-   "https://www.wikidata.org/entity/Q1085940"
+   "https://www.wikidata.org/entity/Q1085940",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4374,7 +6144,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle",
-   "https://www.wikidata.org/entity/Q920567"
+   "https://www.wikidata.org/entity/Q920567",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4450,7 +6221,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Iliocostalis"
+   "https://en.wikipedia.org/wiki/Iliocostalis",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4526,7 +6298,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Iliocostalis"
+   "https://en.wikipedia.org/wiki/Iliocostalis",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4602,7 +6375,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Iliocostalis"
+   "https://en.wikipedia.org/wiki/Iliocostalis",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4678,7 +6452,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Longissimus"
+   "https://en.wikipedia.org/wiki/Longissimus",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4754,7 +6530,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Longissimus"
+   "https://en.wikipedia.org/wiki/Longissimus",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4830,7 +6607,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Longissimus"
+   "https://en.wikipedia.org/wiki/Longissimus",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4900,7 +6678,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Spinalis"
+   "https://en.wikipedia.org/wiki/Spinalis",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -4956,6 +6735,12 @@
     "ko": "머리 폄",
     "ko_old": "신전",
     "display": "Head extension_머리 폄(신전)"
+   },
+   {
+    "en": "Head lateral flexion (same side)",
+    "ko": "머리 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Head lateral flexion (same side)_머리 같은쪽 가쪽굽힘(동측 측굴)"
    }
   ],
   "nerve": [
@@ -4968,10 +6753,12 @@
     "roots": "해당 분절"
    }
   ],
-  "note": "위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임",
+  "note": "위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임 / 한쪽만 쓸 때 머리를 돌리는 방향은 같은쪽 또는 반대쪽으로 교재마다 다름",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Semispinalis_muscles",
-   "https://www.wikidata.org/entity/Q1071881"
+   "https://www.wikidata.org/entity/Q1071881",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5047,7 +6834,8 @@
   ],
   "note": "위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5123,7 +6911,8 @@
   ],
   "note": "위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5214,7 +7003,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pectoralis_major",
-   "https://www.wikidata.org/entity/Q532798"
+   "https://www.wikidata.org/entity/Q532798",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5299,7 +7090,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pectoralis_minor",
-   "https://www.wikidata.org/entity/Q757083"
+   "https://www.wikidata.org/entity/Q757083",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5370,7 +7163,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Subclavius_muscle",
-   "https://www.wikidata.org/entity/Q130086"
+   "https://www.wikidata.org/entity/Q130086",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5447,7 +7242,9 @@
   "note": "기시: 제1–8 또는 제1–9갈비뼈로 자료마다 다름",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
-   "https://www.wikidata.org/entity/Q743294"
+   "https://www.wikidata.org/entity/Q743294",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5518,7 +7315,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle",
-   "https://www.wikidata.org/entity/Q936699"
+   "https://www.wikidata.org/entity/Q936699",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5563,9 +7361,9 @@
   "insertion": [
    {
     "en": "Upper border of rib below",
-    "ko": "아래 갈비뼈의 위모서리",
+    "ko": "아래 갈비뼈 위모서리",
     "ko_old": "아래 늑골의 상연",
-    "display": "Upper border of rib below_아래 갈비뼈의 위모서리(아래 늑골의 상연)"
+    "display": "Upper border of rib below_아래 갈비뼈 위모서리(아래 늑골의 상연)"
    }
   ],
   "action": [
@@ -5589,7 +7387,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/External_intercostal_muscles",
-   "https://www.wikidata.org/entity/Q834781"
+   "https://www.wikidata.org/entity/Q834781",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5626,9 +7426,9 @@
   "origin": [
    {
     "en": "Upper border of rib below",
-    "ko": "아래 갈비뼈의 위모서리",
+    "ko": "아래 갈비뼈 위모서리",
     "ko_old": "아래 늑골의 상연",
-    "display": "Upper border of rib below_아래 갈비뼈의 위모서리(아래 늑골의 상연)"
+    "display": "Upper border of rib below_아래 갈비뼈 위모서리(아래 늑골의 상연)"
    }
   ],
   "insertion": [
@@ -5660,7 +7460,9 @@
   "note": "기시와 정지를 반대로 적는 자료도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Internal_intercostal_muscles",
-   "https://www.wikidata.org/entity/Q1954132"
+   "https://www.wikidata.org/entity/Q1954132",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5730,7 +7532,9 @@
   ],
   "note": "감각은 아래쪽 갈비사이신경도 담당",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+   "https://en.wikipedia.org/wiki/Thoracic_diaphragm",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "midline",
@@ -5820,7 +7624,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+   "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5903,7 +7709,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
-   "https://www.wikidata.org/entity/Q283673"
+   "https://www.wikidata.org/entity/Q283673",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -5982,7 +7790,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle",
-   "https://www.wikidata.org/entity/Q275150"
+   "https://www.wikidata.org/entity/Q275150",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6088,7 +7898,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle"
+   "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6183,7 +7995,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle",
-   "https://www.wikidata.org/entity/Q1427665"
+   "https://www.wikidata.org/entity/Q1427665",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6260,7 +8074,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle",
-   "https://www.wikidata.org/entity/Q1426052"
+   "https://www.wikidata.org/entity/Q1426052",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6337,7 +8153,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Multifidus_muscle",
-   "https://www.wikidata.org/entity/Q371010"
+   "https://www.wikidata.org/entity/Q371010",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6408,7 +8225,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pyramidalis_muscle",
-   "https://www.wikidata.org/entity/Q1756826"
+   "https://www.wikidata.org/entity/Q1756826",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6431,6 +8249,1060 @@
   "image_source": "BodyParts3D 3.0 (FMA22346)",
   "image_license": "CC BY 4.0",
   "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "rotatores_cervicis",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Rotatores cervicis",
+   "ko": "목돌림근",
+   "ko_old": "경회선근",
+   "display": "Rotatores cervicis_목돌림근(경회선근)"
+  },
+  "origin": [
+   {
+    "en": "Articular processes of cervical vertebrae",
+    "ko": "목뼈 관절돌기",
+    "ko_old": "",
+    "display": "Articular processes of cervical vertebrae_목뼈 관절돌기"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Lamina and base of spinous process 1–2 levels above",
+    "ko": "한두 분절 위 척추뼈고리판과 가시돌기 뿌리",
+    "ko_old": "한두 분절 위 척추뼈고리판과 극돌기 뿌리",
+    "display": "Lamina and base of spinous process 1–2 levels above_한두 분절 위 척추뼈고리판과 가시돌기 뿌리(한두 분절 위 척추뼈고리판과 극돌기 뿌리)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Neck rotation (opposite side)",
+    "ko": "목 반대쪽 돌림",
+    "ko_old": "반대측 회전",
+    "display": "Neck rotation (opposite side)_목 반대쪽 돌림(반대측 회전)"
+   },
+   {
+    "en": "Neck extension",
+    "ko": "목 폄",
+    "ko_old": "신전",
+    "display": "Neck extension_목 폄(신전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "Gray(1918)는 돌림근이 등뼈에만 있다고 적음. 목과 허리의 돌림근은 뚜렷하지 않은 경우가 많음",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA81752"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Rotatores cervicis_목돌림근(경회선근)/Rotatores cervicis_목돌림근(경회선근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Rotatores cervicis_목돌림근(경회선근)/Rotatores cervicis_목돌림근(경회선근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Rotatores cervicis_목돌림근(경회선근)/Rotatores cervicis_목돌림근(경회선근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Rotatores cervicis_목돌림근(경회선근)/Rotatores cervicis_목돌림근(경회선근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Rotatores cervicis_목돌림근(경회선근)/Rotatores cervicis_목돌림근(경회선근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1524)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "rotatores_thoracis",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Rotatores thoracis",
+   "ko": "등돌림근",
+   "ko_old": "흉회선근",
+   "display": "Rotatores thoracis_등돌림근(흉회선근)"
+  },
+  "origin": [
+   {
+    "en": "Transverse processes of thoracic vertebrae",
+    "ko": "등뼈 가로돌기",
+    "ko_old": "흉추 횡돌기",
+    "display": "Transverse processes of thoracic vertebrae_등뼈 가로돌기(흉추 횡돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Lamina and base of spinous process 1–2 levels above",
+    "ko": "한두 분절 위 척추뼈고리판과 가시돌기 뿌리",
+    "ko_old": "한두 분절 위 척추뼈고리판과 극돌기 뿌리",
+    "display": "Lamina and base of spinous process 1–2 levels above_한두 분절 위 척추뼈고리판과 가시돌기 뿌리(한두 분절 위 척추뼈고리판과 극돌기 뿌리)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk rotation (opposite side)",
+    "ko": "몸통 반대쪽 돌림",
+    "ko_old": "반대측 회전",
+    "display": "Trunk rotation (opposite side)_몸통 반대쪽 돌림(반대측 회전)"
+   },
+   {
+    "en": "Trunk extension",
+    "ko": "몸통 폄",
+    "ko_old": "신전",
+    "display": "Trunk extension_몸통 폄(신전)"
+   },
+   {
+    "en": "Trunk stabilization",
+    "ko": "몸통 안정화",
+    "ko_old": "안정화",
+    "display": "Trunk stabilization_몸통 안정화(안정화)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA23083"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Rotatores thoracis_등돌림근(흉회선근)/Rotatores thoracis_등돌림근(흉회선근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Rotatores thoracis_등돌림근(흉회선근)/Rotatores thoracis_등돌림근(흉회선근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Rotatores thoracis_등돌림근(흉회선근)/Rotatores thoracis_등돌림근(흉회선근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Rotatores thoracis_등돌림근(흉회선근)/Rotatores thoracis_등돌림근(흉회선근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Rotatores thoracis_등돌림근(흉회선근)/Rotatores thoracis_등돌림근(흉회선근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1525)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "rotatores_lumborum",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Rotatores lumborum",
+   "ko": "허리돌림근",
+   "ko_old": "요회선근",
+   "display": "Rotatores lumborum_허리돌림근(요회선근)"
+  },
+  "origin": [
+   {
+    "en": "Mammillary processes of lumbar vertebrae",
+    "ko": "허리뼈 꼭지돌기",
+    "ko_old": "요추 유양돌기",
+    "display": "Mammillary processes of lumbar vertebrae_허리뼈 꼭지돌기(요추 유양돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Lamina and base of spinous process 1–2 levels above",
+    "ko": "한두 분절 위 척추뼈고리판과 가시돌기 뿌리",
+    "ko_old": "한두 분절 위 척추뼈고리판과 극돌기 뿌리",
+    "display": "Lamina and base of spinous process 1–2 levels above_한두 분절 위 척추뼈고리판과 가시돌기 뿌리(한두 분절 위 척추뼈고리판과 극돌기 뿌리)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk rotation (opposite side)",
+    "ko": "몸통 반대쪽 돌림",
+    "ko_old": "반대측 회전",
+    "display": "Trunk rotation (opposite side)_몸통 반대쪽 돌림(반대측 회전)"
+   },
+   {
+    "en": "Trunk extension",
+    "ko": "몸통 폄",
+    "ko_old": "신전",
+    "display": "Trunk extension_몸통 폄(신전)"
+   },
+   {
+    "en": "Trunk stabilization",
+    "ko": "몸통 안정화",
+    "ko_old": "안정화",
+    "display": "Trunk stabilization_몸통 안정화(안정화)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "Gray(1918)는 돌림근이 등뼈에만 있다고 적음. 목과 허리의 돌림근은 뚜렷하지 않은 경우가 많음",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA23089"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Rotatores lumborum_허리돌림근(요회선근)/Rotatores lumborum_허리돌림근(요회선근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Rotatores lumborum_허리돌림근(요회선근)/Rotatores lumborum_허리돌림근(요회선근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Rotatores lumborum_허리돌림근(요회선근)/Rotatores lumborum_허리돌림근(요회선근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Rotatores lumborum_허리돌림근(요회선근)/Rotatores lumborum_허리돌림근(요회선근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Rotatores lumborum_허리돌림근(요회선근)/Rotatores lumborum_허리돌림근(요회선근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1522)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "interspinales_cervicis",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Interspinales cervicis",
+   "ko": "목가시사이근",
+   "ko_old": "경극간근",
+   "display": "Interspinales cervicis_목가시사이근(경극간근)"
+  },
+  "origin": [
+   {
+    "en": "Spinous processes of C3–T1",
+    "ko": "제3목뼈–제1등뼈 가시돌기",
+    "ko_old": "제3목뼈–제1흉추 극돌기",
+    "display": "Spinous processes of C3–T1_제3목뼈–제1등뼈 가시돌기(제3목뼈–제1흉추 극돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Spinous process of vertebra above",
+    "ko": "바로 위 척추뼈 가시돌기",
+    "ko_old": "바로 위 척추뼈 극돌기",
+    "display": "Spinous process of vertebra above_바로 위 척추뼈 가시돌기(바로 위 척추뼈 극돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Neck extension",
+    "ko": "목 폄",
+    "ko_old": "신전",
+    "display": "Neck extension_목 폄(신전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA71309"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Interspinales cervicis_목가시사이근(경극간근)/Interspinales cervicis_목가시사이근(경극간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Interspinales cervicis_목가시사이근(경극간근)/Interspinales cervicis_목가시사이근(경극간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Interspinales cervicis_목가시사이근(경극간근)/Interspinales cervicis_목가시사이근(경극간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Interspinales cervicis_목가시사이근(경극간근)/Interspinales cervicis_목가시사이근(경극간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Interspinales cervicis_목가시사이근(경극간근)/Interspinales cervicis_목가시사이근(경극간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1552)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "interspinales_thoracis",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Interspinales thoracis",
+   "ko": "등가시사이근",
+   "ko_old": "흉극간근",
+   "display": "Interspinales thoracis_등가시사이근(흉극간근)"
+  },
+  "origin": [
+   {
+    "en": "Spinous processes of upper and lower thoracic vertebrae",
+    "ko": "위쪽과 아래쪽 등뼈 가시돌기",
+    "ko_old": "상부와 하부 흉추 극돌기",
+    "display": "Spinous processes of upper and lower thoracic vertebrae_위쪽과 아래쪽 등뼈 가시돌기(상부와 하부 흉추 극돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Spinous process of vertebra above",
+    "ko": "바로 위 척추뼈 가시돌기",
+    "ko_old": "바로 위 척추뼈 극돌기",
+    "display": "Spinous process of vertebra above_바로 위 척추뼈 가시돌기(바로 위 척추뼈 극돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk extension",
+    "ko": "몸통 폄",
+    "ko_old": "신전",
+    "display": "Trunk extension_몸통 폄(신전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "등 가운데 부분에는 보통 없음. 원본에는 위쪽 2개만 있음",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA22890"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Interspinales thoracis_등가시사이근(흉극간근)/Interspinales thoracis_등가시사이근(흉극간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Interspinales thoracis_등가시사이근(흉극간근)/Interspinales thoracis_등가시사이근(흉극간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Interspinales thoracis_등가시사이근(흉극간근)/Interspinales thoracis_등가시사이근(흉극간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Interspinales thoracis_등가시사이근(흉극간근)/Interspinales thoracis_등가시사이근(흉극간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Interspinales thoracis_등가시사이근(흉극간근)/Interspinales thoracis_등가시사이근(흉극간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1551)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "interspinales_lumborum",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Interspinales lumborum",
+   "ko": "허리가시사이근",
+   "ko_old": "요극간근",
+   "display": "Interspinales lumborum_허리가시사이근(요극간근)"
+  },
+  "origin": [
+   {
+    "en": "Spinous processes of lumbar vertebrae",
+    "ko": "허리뼈 가시돌기",
+    "ko_old": "요추 극돌기",
+    "display": "Spinous processes of lumbar vertebrae_허리뼈 가시돌기(요추 극돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Spinous process of vertebra above",
+    "ko": "바로 위 척추뼈 가시돌기",
+    "ko_old": "바로 위 척추뼈 극돌기",
+    "display": "Spinous process of vertebra above_바로 위 척추뼈 가시돌기(바로 위 척추뼈 극돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk extension",
+    "ko": "몸통 폄",
+    "ko_old": "신전",
+    "display": "Trunk extension_몸통 폄(신전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA71307"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Interspinales lumborum_허리가시사이근(요극간근)/Interspinales lumborum_허리가시사이근(요극간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Interspinales lumborum_허리가시사이근(요극간근)/Interspinales lumborum_허리가시사이근(요극간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Interspinales lumborum_허리가시사이근(요극간근)/Interspinales lumborum_허리가시사이근(요극간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Interspinales lumborum_허리가시사이근(요극간근)/Interspinales lumborum_허리가시사이근(요극간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Interspinales lumborum_허리가시사이근(요극간근)/Interspinales lumborum_허리가시사이근(요극간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1550)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "anterior_cervical_intertransversarii",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Anterior cervical intertransversarii",
+   "ko": "앞목가로돌기사이근",
+   "ko_old": "전경횡돌간근",
+   "display": "Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)"
+  },
+  "origin": [
+   {
+    "en": "Anterior tubercles of cervical transverse processes",
+    "ko": "목뼈 가로돌기 앞결절",
+    "ko_old": "목뼈 횡돌기 전결절",
+    "display": "Anterior tubercles of cervical transverse processes_목뼈 가로돌기 앞결절(목뼈 횡돌기 전결절)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Anterior tubercle of adjacent vertebra",
+    "ko": "이웃 목뼈 가로돌기 앞결절",
+    "ko_old": "이웃 목뼈 횡돌기 전결절",
+    "display": "Anterior tubercle of adjacent vertebra_이웃 목뼈 가로돌기 앞결절(이웃 목뼈 횡돌기 전결절)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Neck lateral flexion (same side)",
+    "ko": "목 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Neck lateral flexion (same side)_목 같은쪽 가쪽굽힘(동측 측굴)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Anterior rami of cervical nerves",
+    "ko": "목신경 앞가지",
+    "ko_old": "경신경 전지",
+    "display": "Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)",
+    "id": "anterior_rami_of_cervical_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA71442"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "02_근육/2D/02_몸통/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)/Anterior cervical intertransversarii_앞목가로돌기사이근(전경횡돌간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1549)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "posterior_cervical_intertransversarii",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Posterior cervical intertransversarii",
+   "ko": "뒤목가로돌기사이근",
+   "ko_old": "후경횡돌간근",
+   "display": "Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)"
+  },
+  "origin": [
+   {
+    "en": "Posterior tubercles of cervical transverse processes",
+    "ko": "목뼈 가로돌기 뒤결절",
+    "ko_old": "목뼈 횡돌기 후결절",
+    "display": "Posterior tubercles of cervical transverse processes_목뼈 가로돌기 뒤결절(목뼈 횡돌기 후결절)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Posterior tubercle of adjacent vertebra",
+    "ko": "이웃 목뼈 가로돌기 뒤결절",
+    "ko_old": "이웃 목뼈 횡돌기 후결절",
+    "display": "Posterior tubercle of adjacent vertebra_이웃 목뼈 가로돌기 뒤결절(이웃 목뼈 횡돌기 후결절)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Neck lateral flexion (same side)",
+    "ko": "목 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Neck lateral flexion (same side)_목 같은쪽 가쪽굽힘(동측 측굴)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Anterior rami of cervical nerves",
+    "ko": "목신경 앞가지",
+    "ko_old": "경신경 전지",
+    "display": "Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)",
+    "id": "anterior_rami_of_cervical_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "안쪽 부분은 척수신경 뒤가지가 지배한다고 적는 자료도 있음",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA71443"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)/Posterior cervical intertransversarii_뒤목가로돌기사이근(후경횡돌간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1553)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "medial_lumbar_intertransversarii",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Medial lumbar intertransversarii",
+   "ko": "안쪽허리가로돌기사이근",
+   "ko_old": "내측요횡돌간근",
+   "display": "Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)"
+  },
+  "origin": [
+   {
+    "en": "Accessory processes of lumbar vertebrae",
+    "ko": "허리뼈 덧돌기",
+    "ko_old": "요추 덧돌기",
+    "display": "Accessory processes of lumbar vertebrae_허리뼈 덧돌기(요추 덧돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Mammillary process of adjacent vertebra",
+    "ko": "이웃 허리뼈 꼭지돌기",
+    "ko_old": "이웃 요추 유양돌기",
+    "display": "Mammillary process of adjacent vertebra_이웃 허리뼈 꼭지돌기(이웃 요추 유양돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk lateral flexion (same side)",
+    "ko": "몸통 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Trunk lateral flexion (same side)_몸통 같은쪽 가쪽굽힘(동측 측굴)"
+   },
+   {
+    "en": "Trunk stabilization",
+    "ko": "몸통 안정화",
+    "ko_old": "안정화",
+    "display": "Trunk stabilization_몸통 안정화(안정화)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA22851"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)/Medial lumbar intertransversarii_안쪽허리가로돌기사이근(내측요횡돌간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1548)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lateral_lumbar_intertransversarii",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Lateral lumbar intertransversarii",
+   "ko": "가쪽허리가로돌기사이근",
+   "ko_old": "외측요횡돌간근",
+   "display": "Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)"
+  },
+  "origin": [
+   {
+    "en": "Transverse (costal) processes of lumbar vertebrae",
+    "ko": "허리뼈 갈비돌기(가로돌기)",
+    "ko_old": "요추 갈비돌기(횡돌기)",
+    "display": "Transverse (costal) processes of lumbar vertebrae_허리뼈 갈비돌기(가로돌기)(요추 갈비돌기(횡돌기))"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Transverse (costal) process of adjacent vertebra",
+    "ko": "이웃 허리뼈 갈비돌기(가로돌기)",
+    "ko_old": "이웃 요추 갈비돌기(횡돌기)",
+    "display": "Transverse (costal) process of adjacent vertebra_이웃 허리뼈 갈비돌기(가로돌기)(이웃 요추 갈비돌기(횡돌기))"
+   }
+  ],
+  "action": [
+   {
+    "en": "Trunk lateral flexion (same side)",
+    "ko": "몸통 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Trunk lateral flexion (same side)_몸통 같은쪽 가쪽굽힘(동측 측굴)"
+   },
+   {
+    "en": "Trunk stabilization",
+    "ko": "몸통 안정화",
+    "ko_old": "안정화",
+    "display": "Trunk stabilization_몸통 안정화(안정화)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Anterior rami of lumbar nerves",
+    "ko": "허리신경 앞가지",
+    "ko_old": "요신경 전지",
+    "display": "Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)",
+    "id": "anterior_rami_of_lumbar_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA22850"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)/Lateral lumbar intertransversarii_가쪽허리가로돌기사이근(외측요횡돌간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1547)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "levatores_costarum",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Levatores costarum",
+   "ko": "갈비올림근",
+   "ko_old": "늑골거근",
+   "display": "Levatores costarum_갈비올림근(늑골거근)"
+  },
+  "origin": [
+   {
+    "en": "Transverse processes C7–T11",
+    "ko": "제7목뼈–제11등뼈 가로돌기",
+    "ko_old": "제7목뼈–제11흉추 횡돌기",
+    "display": "Transverse processes C7–T11_제7목뼈–제11등뼈 가로돌기(제7목뼈–제11흉추 횡돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Rib below, between tubercle and angle",
+    "ko": "바로 아래 갈비뼈의 결절과 각 사이 바깥면",
+    "ko_old": "바로 아래 늑골의 결절과 각 사이 외면",
+    "display": "Rib below, between tubercle and angle_바로 아래 갈비뼈의 결절과 각 사이 바깥면(바로 아래 늑골의 결절과 각 사이 외면)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Rib elevation",
+    "ko": "갈비뼈 올림",
+    "ko_old": "거상",
+    "display": "Rib elevation_갈비뼈 올림(거상)"
+   },
+   {
+    "en": "Trunk lateral flexion (same side)",
+    "ko": "몸통 같은쪽 가쪽굽힘",
+    "ko_old": "동측 측굴",
+    "display": "Trunk lateral flexion (same side)_몸통 같은쪽 가쪽굽힘(동측 측굴)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "C8–T11"
+   }
+  ],
+  "note": "원본의 짧은갈비올림근과 긴갈비올림근을 함께 그림. 지배신경을 갈비사이신경으로 적는 자료도 있음",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA74077",
+   "FMA74075"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Levatores costarum_갈비올림근(늑골거근)/Levatores costarum_갈비올림근(늑골거근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Levatores costarum_갈비올림근(늑골거근)/Levatores costarum_갈비올림근(늑골거근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Levatores costarum_갈비올림근(늑골거근)/Levatores costarum_갈비올림근(늑골거근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "02_근육/2D/02_몸통/Levatores costarum_갈비올림근(늑골거근)/Levatores costarum_갈비올림근(늑골거근)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Levatores costarum_갈비올림근(늑골거근)/Levatores costarum_갈비올림근(늑골거근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1462, FJ1463)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "innermost_intercostal",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Innermost intercostal",
+   "ko": "맨속갈비사이근",
+   "ko_old": "최내늑간근",
+   "display": "Innermost intercostal_맨속갈비사이근(최내늑간근)"
+  },
+  "origin": [
+   {
+    "en": "Inner surface of rib above, along costal groove",
+    "ko": "위 갈비뼈 안쪽면 갈비뼈고랑 부위",
+    "ko_old": "위 늑골 내측면 늑골구 부위",
+    "display": "Inner surface of rib above, along costal groove_위 갈비뼈 안쪽면 갈비뼈고랑 부위(위 늑골 내측면 늑골구 부위)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Upper border of rib below",
+    "ko": "아래 갈비뼈 위모서리",
+    "ko_old": "아래 늑골 상연",
+    "display": "Upper border of rib below_아래 갈비뼈 위모서리(아래 늑골 상연)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Rib depression",
+    "ko": "갈비뼈 내림",
+    "ko_old": "하강",
+    "display": "Rib depression_갈비뼈 내림(하강)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Intercostal nerves",
+    "ko": "갈비사이신경",
+    "ko_old": "늑간신경",
+    "display": "Intercostal nerves_갈비사이신경(늑간신경)",
+    "id": "intercostal_nerves",
+    "roots": "T1–T11"
+   }
+  ],
+  "note": "속갈비사이근의 깊은 층으로 보는 자료도 있음",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "fma_id_side": [
+   "FMA9758"
+  ],
+  "images_2d": {
+   "anterior": "02_근육/2D/02_몸통/Innermost intercostal_맨속갈비사이근(최내늑간근)/Innermost intercostal_맨속갈비사이근(최내늑간근)_right_anterior.png",
+   "lateral": "02_근육/2D/02_몸통/Innermost intercostal_맨속갈비사이근(최내늑간근)/Innermost intercostal_맨속갈비사이근(최내늑간근)_right_lateral.png",
+   "posterior": "02_근육/2D/02_몸통/Innermost intercostal_맨속갈비사이근(최내늑간근)/Innermost intercostal_맨속갈비사이근(최내늑간근)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "02_근육/2D/02_몸통/Innermost intercostal_맨속갈비사이근(최내늑간근)/Innermost intercostal_맨속갈비사이근(최내늑간근)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "02_근육/3D/02_몸통/Innermost intercostal_맨속갈비사이근(최내늑간근)/Innermost intercostal_맨속갈비사이근(최내늑간근)_right.glb",
+   "obj_original": []
+  },
+  "has_images": true,
+  "image_source": "BodyParts3D 4.0 (FJ1454)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "spinalis_cervicis",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Spinalis cervicis",
+   "ko": "목가시근",
+   "ko_old": "경극근",
+   "display": "Spinalis cervicis_목가시근(경극근)"
+  },
+  "origin": [
+   {
+    "en": "Lower nuchal ligament; spinous processes C7 (T1–T2)",
+    "ko": "목덜미인대 아래쪽, 제7목뼈(제1–2등뼈) 가시돌기",
+    "ko_old": "항인대 하부, 제7목뼈(제1–2흉추) 극돌기",
+    "display": "Lower nuchal ligament; spinous processes C7 (T1–T2)_목덜미인대 아래쪽, 제7목뼈(제1–2등뼈) 가시돌기(항인대 하부, 제7목뼈(제1–2흉추) 극돌기)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Spinous process of C2 (C3–C4)",
+    "ko": "중쇠뼈(제3–4목뼈) 가시돌기",
+    "ko_old": "축추(제3–4목뼈) 극돌기",
+    "display": "Spinous process of C2 (C3–C4)_중쇠뼈(제3–4목뼈) 가시돌기(축추(제3–4목뼈) 극돌기)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Neck extension",
+    "ko": "목 폄",
+    "ko_old": "신전",
+    "display": "Neck extension_목 폄(신전)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Posterior rami of spinal nerves",
+    "ko": "척수신경 뒤가지",
+    "ko_old": "척수신경 후지",
+    "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)",
+    "id": "posterior_rami_of_spinal_nerves",
+    "roots": "해당 분절"
+   }
+  ],
+  "note": "없는 사람도 많은 변이성 근육",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "subcostales",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Subcostales",
+   "ko": "갈비밑근",
+   "ko_old": "늑하근",
+   "display": "Subcostales_갈비밑근(늑하근)"
+  },
+  "origin": [
+   {
+    "en": "Inner surface of lower ribs near angle",
+    "ko": "아래쪽 갈비뼈각 부근 안쪽면",
+    "ko_old": "하부 늑골각 부근 내측면",
+    "display": "Inner surface of lower ribs near angle_아래쪽 갈비뼈각 부근 안쪽면(하부 늑골각 부근 내측면)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Inner surface of second or third rib below",
+    "ko": "둘째 또는 셋째 아래 갈비뼈 안쪽면",
+    "ko_old": "둘째 또는 셋째 아래 늑골 내측면",
+    "display": "Inner surface of second or third rib below_둘째 또는 셋째 아래 갈비뼈 안쪽면(둘째 또는 셋째 아래 늑골 내측면)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Rib depression",
+    "ko": "갈비뼈 내림",
+    "ko_old": "하강",
+    "display": "Rib depression_갈비뼈 내림(하강)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Intercostal nerves",
+    "ko": "갈비사이신경",
+    "ko_old": "늑간신경",
+    "display": "Intercostal nerves_갈비사이신경(늑간신경)",
+    "id": "intercostal_nerves",
+    "roots": "T7–T11"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "cremaster",
+  "category": "muscle",
+  "region": "02_몸통",
+  "name": {
+   "en": "Cremaster",
+   "ko": "고환올림근",
+   "ko_old": "거고근",
+   "display": "Cremaster_고환올림근(거고근)"
+  },
+  "origin": [
+   {
+    "en": "Inguinal ligament; lower border of internal oblique",
+    "ko": "샅고랑인대, 배속빗근 아래모서리",
+    "ko_old": "서혜인대, 배속빗근 하연",
+    "display": "Inguinal ligament; lower border of internal oblique_샅고랑인대, 배속빗근 아래모서리(서혜인대, 배속빗근 하연)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Pubic tubercle; loops around spermatic cord",
+    "ko": "두덩뼈결절, 정삭을 감싸는 고리",
+    "ko_old": "치골결절, 정삭을 감싸는 고리",
+    "display": "Pubic tubercle; loops around spermatic cord_두덩뼈결절, 정삭을 감싸는 고리(치골결절, 정삭을 감싸는 고리)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Testis elevation",
+    "ko": "고환 올림",
+    "ko_old": "거상",
+    "display": "Testis elevation_고환 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Genitofemoral nerve",
+    "ko": "음부넙다리신경",
+    "ko_old": "음부대퇴신경",
+    "display": "Genitofemoral nerve_음부넙다리신경(음부대퇴신경)",
+    "id": "genitofemoral_nerve",
+    "roots": "L1–L2"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
  },
  {
   "id": "teres_major",
@@ -6491,7 +9363,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Teres_major_muscle",
-   "https://www.wikidata.org/entity/Q56658"
+   "https://www.wikidata.org/entity/Q56658",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6568,7 +9442,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
-   "https://www.wikidata.org/entity/Q730359"
+   "https://www.wikidata.org/entity/Q730359",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6647,7 +9522,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Brachialis_muscle",
-   "https://www.wikidata.org/entity/Q752441"
+   "https://www.wikidata.org/entity/Q752441",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6724,7 +9601,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Triceps",
-   "https://www.wikidata.org/entity/Q83379"
+   "https://www.wikidata.org/entity/Q83379",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6797,7 +9676,8 @@
   "note": "신경뿌리 범위는 자료마다 다름",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Anconeus_muscle",
-   "https://www.wikidata.org/entity/Q526403"
+   "https://www.wikidata.org/entity/Q526403",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6877,7 +9757,9 @@
   "checked_against": [
    "https://rad.washington.edu/muscle-atlas/supraspinatus/",
    "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -6960,7 +9842,9 @@
   "checked_against": [
    "https://rad.washington.edu/muscle-atlas/infraspinatus/",
    "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7056,7 +9940,9 @@
   "checked_against": [
    "https://rad.washington.edu/muscle-atlas/subscapularis/",
    "https://en.wikipedia.org/wiki/Subscapularis_muscle",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7138,7 +10024,9 @@
   "checked_against": [
    "https://rad.washington.edu/muscle-atlas/teres-minor/",
    "https://en.wikipedia.org/wiki/Teres_minor_muscle",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7250,7 +10138,9 @@
   "checked_against": [
    "https://rad.washington.edu/muscle-atlas/deltoid/",
    "https://en.wikipedia.org/wiki/Deltoid_muscle",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7349,7 +10239,9 @@
   "note": "긴갈래: 오목위결절 / 짧은갈래: 부리돌기. 신경뿌리를 C5–C6으로 적는 교재도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Biceps",
-   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+   "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7424,7 +10316,9 @@
   "note": "신경뿌리 범위는 자료마다 다름",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Brachioradialis",
-   "https://www.wikidata.org/entity/Q385484"
+   "https://www.wikidata.org/entity/Q385484",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7501,7 +10395,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pronator_teres_muscle",
-   "https://www.wikidata.org/entity/Q828232"
+   "https://www.wikidata.org/entity/Q828232",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7546,10 +10442,10 @@
   ],
   "insertion": [
    {
-    "en": "Base of second metacarpal",
-    "ko": "둘째손허리뼈 바닥",
-    "ko_old": "둘째중수골 저",
-    "display": "Base of second metacarpal_둘째손허리뼈 바닥(둘째중수골 저)"
+    "en": "Bases of second and third metacarpals",
+    "ko": "둘째와 셋째손허리뼈 바닥",
+    "ko_old": "둘째와 셋째중수골 저",
+    "display": "Bases of second and third metacarpals_둘째와 셋째손허리뼈 바닥(둘째와 셋째중수골 저)"
    }
   ],
   "action": [
@@ -7576,10 +10472,12 @@
     "roots": "C6–C7"
    }
   ],
-  "note": "정지: 셋째손허리뼈 바닥을 함께 적는 자료도 있음",
+  "note": "셋째손허리뼈 정지를 빼고 적는 교재도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle",
-   "https://www.wikidata.org/entity/Q914475"
+   "https://www.wikidata.org/entity/Q914475",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7650,7 +10548,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Palmaris_longus_muscle",
-   "https://www.wikidata.org/entity/Q672854"
+   "https://www.wikidata.org/entity/Q672854",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7727,7 +10627,9 @@
   "note": "신경뿌리: 위키백과는 C8–T1로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
-   "https://www.wikidata.org/entity/Q279039"
+   "https://www.wikidata.org/entity/Q279039",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7811,7 +10713,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
-   "https://www.wikidata.org/entity/Q847112"
+   "https://www.wikidata.org/entity/Q847112",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7880,6 +10784,12 @@
     "ko": "손목 굽힘",
     "ko_old": "굴곡",
     "display": "Wrist flexion_손목 굽힘(굴곡)"
+   },
+   {
+    "en": "Proximal interphalangeal flexion",
+    "ko": "몸쪽손가락뼈사이관절 굽힘",
+    "ko_old": "굴곡",
+    "display": "Proximal interphalangeal flexion_몸쪽손가락뼈사이관절 굽힘(굴곡)"
    }
   ],
   "nerve": [
@@ -7903,7 +10813,9 @@
   "note": "가쪽 절반은 앞뼈사이신경, 안쪽 절반은 자신경이 지배",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
-   "https://www.wikidata.org/entity/Q840592"
+   "https://www.wikidata.org/entity/Q840592",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -7948,9 +10860,9 @@
   "insertion": [
    {
     "en": "Distal phalanx of thumb",
-    "ko": "엄지 끝마디뼈",
+    "ko": "엄지손가락 끝마디뼈",
     "ko_old": "무지 말절골",
-    "display": "Distal phalanx of thumb_엄지 끝마디뼈(무지 말절골)"
+    "display": "Distal phalanx of thumb_엄지손가락 끝마디뼈(무지 말절골)"
    }
   ],
   "action": [
@@ -7971,10 +10883,12 @@
     "roots": "C8–T1"
    }
   ],
-  "note": "",
+  "note": "신경뿌리를 C7–C8로 적는 교재도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle",
-   "https://www.wikidata.org/entity/Q901571"
+   "https://www.wikidata.org/entity/Q901571",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8042,10 +10956,12 @@
     "roots": "C8–T1"
    }
   ],
-  "note": "",
+  "note": "신경뿌리를 C7–C8로 적는 교재도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
-   "https://www.wikidata.org/entity/Q840572"
+   "https://www.wikidata.org/entity/Q840572",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8122,7 +11038,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
-   "https://www.wikidata.org/entity/Q847092"
+   "https://www.wikidata.org/entity/Q847092",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8199,7 +11116,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q847458"
+   "https://www.wikidata.org/entity/Q847458",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8275,7 +11194,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+   "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8346,7 +11267,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle",
-   "https://www.wikidata.org/entity/Q19030"
+   "https://www.wikidata.org/entity/Q19030",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8423,7 +11346,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle",
-   "https://www.wikidata.org/entity/Q527634"
+   "https://www.wikidata.org/entity/Q527634",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8495,7 +11420,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Supinator_muscle",
-   "https://www.wikidata.org/entity/Q524064"
+   "https://www.wikidata.org/entity/Q524064",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8572,7 +11499,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle",
-   "https://www.wikidata.org/entity/Q915948"
+   "https://www.wikidata.org/entity/Q915948",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8617,9 +11546,9 @@
   "insertion": [
    {
     "en": "Proximal phalanx of thumb",
-    "ko": "엄지 첫마디뼈",
+    "ko": "엄지손가락 첫마디뼈",
     "ko_old": "무지 기절골",
-    "display": "Proximal phalanx of thumb_엄지 첫마디뼈(무지 기절골)"
+    "display": "Proximal phalanx of thumb_엄지손가락 첫마디뼈(무지 기절골)"
    }
   ],
   "action": [
@@ -8643,7 +11572,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q901116"
+   "https://www.wikidata.org/entity/Q901116",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8688,9 +11619,9 @@
   "insertion": [
    {
     "en": "Distal phalanx of thumb",
-    "ko": "엄지 끝마디뼈",
+    "ko": "엄지손가락 끝마디뼈",
     "ko_old": "무지 말절골",
-    "display": "Distal phalanx of thumb_엄지 끝마디뼈(무지 말절골)"
+    "display": "Distal phalanx of thumb_엄지손가락 끝마디뼈(무지 말절골)"
    }
   ],
   "action": [
@@ -8714,7 +11645,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
-   "https://www.wikidata.org/entity/Q574632"
+   "https://www.wikidata.org/entity/Q574632",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8785,7 +11718,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_indicis_muscle",
-   "https://www.wikidata.org/entity/Q932883"
+   "https://www.wikidata.org/entity/Q932883",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8830,9 +11765,9 @@
   "insertion": [
    {
     "en": "Lateral base of proximal phalanx of thumb",
-    "ko": "엄지 첫마디뼈 바닥 가쪽",
+    "ko": "엄지손가락 첫마디뼈 바닥 가쪽",
     "ko_old": "무지 기절골 저 외측",
-    "display": "Lateral base of proximal phalanx of thumb_엄지 첫마디뼈 바닥 가쪽(무지 기절골 저 외측)"
+    "display": "Lateral base of proximal phalanx of thumb_엄지손가락 첫마디뼈 바닥 가쪽(무지 기절골 저 외측)"
    }
   ],
   "action": [
@@ -8856,7 +11791,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q337824"
+   "https://www.wikidata.org/entity/Q337824",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -8901,9 +11838,9 @@
   "insertion": [
    {
     "en": "Base of proximal phalanx of thumb",
-    "ko": "엄지 첫마디뼈 바닥",
+    "ko": "엄지손가락 첫마디뼈 바닥",
     "ko_old": "무지 기절골 저",
-    "display": "Base of proximal phalanx of thumb_엄지 첫마디뼈 바닥(무지 기절골 저)"
+    "display": "Base of proximal phalanx of thumb_엄지손가락 첫마디뼈 바닥(무지 기절골 저)"
    }
   ],
   "action": [
@@ -8935,7 +11872,9 @@
   "note": "얕은갈래는 정중신경, 깊은갈래는 자신경이 지배",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q257609"
+   "https://www.wikidata.org/entity/Q257609",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9006,7 +11945,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
-   "https://www.wikidata.org/entity/Q931622"
+   "https://www.wikidata.org/entity/Q931622",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9051,9 +11992,9 @@
   "insertion": [
    {
     "en": "Medial base of proximal phalanx of thumb",
-    "ko": "엄지 첫마디뼈 바닥 안쪽",
+    "ko": "엄지손가락 첫마디뼈 바닥 안쪽",
     "ko_old": "무지 기절골 저 내측",
-    "display": "Medial base of proximal phalanx of thumb_엄지 첫마디뼈 바닥 안쪽(무지 기절골 저 내측)"
+    "display": "Medial base of proximal phalanx of thumb_엄지손가락 첫마디뼈 바닥 안쪽(무지 기절골 저 내측)"
    }
   ],
   "action": [
@@ -9077,7 +12018,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
-   "https://www.wikidata.org/entity/Q1065866"
+   "https://www.wikidata.org/entity/Q1065866",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9149,7 +12092,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand",
-   "https://www.wikidata.org/entity/Q659744"
+   "https://www.wikidata.org/entity/Q659744",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9220,7 +12165,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_hand",
-   "https://www.wikidata.org/entity/Q238607"
+   "https://www.wikidata.org/entity/Q238607",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9291,7 +12238,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand",
-   "https://www.wikidata.org/entity/Q1064676"
+   "https://www.wikidata.org/entity/Q1064676",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9353,6 +12302,12 @@
     "ko": "손허리손가락관절 굽힘",
     "ko_old": "굴곡",
     "display": "Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)"
+   },
+   {
+    "en": "Interphalangeal extension",
+    "ko": "가락뼈사이관절 폄",
+    "ko_old": "신전",
+    "display": "Interphalangeal extension_가락뼈사이관절 폄(신전)"
    }
   ],
   "nerve": [
@@ -9368,7 +12323,9 @@
   "note": "엄지 쪽 근육을 포함해 4개로 세는 자료도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Palmar_interossei_muscles",
-   "https://www.wikidata.org/entity/Q2608511"
+   "https://www.wikidata.org/entity/Q2608511",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9430,6 +12387,12 @@
     "ko": "손허리손가락관절 굽힘",
     "ko_old": "굴곡",
     "display": "Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)"
+   },
+   {
+    "en": "Interphalangeal extension",
+    "ko": "가락뼈사이관절 폄",
+    "ko_old": "신전",
+    "display": "Interphalangeal extension_가락뼈사이관절 폄(신전)"
    }
   ],
   "nerve": [
@@ -9445,7 +12408,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
-   "https://www.wikidata.org/entity/Q11277687"
+   "https://www.wikidata.org/entity/Q11277687",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9529,7 +12494,9 @@
   ],
   "note": "가쪽 2개는 정중신경, 안쪽 2개는 자신경이 지배",
   "checked_against": [
-   "https://www.wikidata.org/entity/Q1394547"
+   "https://www.wikidata.org/entity/Q1394547",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9554,6 +12521,61 @@
   "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
  },
  {
+  "id": "palmaris_brevis",
+  "category": "muscle",
+  "region": "05_손",
+  "name": {
+   "en": "Palmaris brevis",
+   "ko": "짧은손바닥근",
+   "ko_old": "단장근",
+   "display": "Palmaris brevis_짧은손바닥근(단장근)"
+  },
+  "origin": [
+   {
+    "en": "Palmar aponeurosis; flexor retinaculum",
+    "ko": "손바닥널힘줄, 굽힘근지지띠",
+    "ko_old": "수장건막, 굴근지대",
+    "display": "Palmar aponeurosis; flexor retinaculum_손바닥널힘줄, 굽힘근지지띠(수장건막, 굴근지대)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Skin of ulnar border of palm",
+    "ko": "손바닥 자쪽 모서리 피부",
+    "ko_old": "손저 자쪽 모서리 피부",
+    "display": "Skin of ulnar border of palm_손바닥 자쪽 모서리 피부(손저 자쪽 모서리 피부)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Palmar skin wrinkling",
+    "ko": "손바닥 피부 주름짓기",
+    "ko_old": "주름",
+    "display": "Palmar skin wrinkling_손바닥 피부 주름짓기(주름)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Ulnar nerve",
+    "ko": "자신경",
+    "ko_old": "척골신경",
+    "display": "Ulnar nerve_자신경(척골신경)",
+    "id": "ulnar_nerve",
+    "roots": "C8–T1"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
   "id": "psoas_major",
   "category": "muscle",
   "region": "06_골반과엉덩이",
@@ -9565,10 +12587,10 @@
   },
   "origin": [
    {
-    "en": "Bodies and transverse processes T12–L5",
-    "ko": "T12–L5 척추뼈몸통과 가로돌기",
-    "ko_old": "T12–L5 추체와 횡돌기",
-    "display": "Bodies and transverse processes T12–L5_T12–L5 척추뼈몸통과 가로돌기(T12–L5 추체와 횡돌기)"
+    "en": "Bodies of T12–L5; intervertebral disks; transverse processes of L1–L5",
+    "ko": "제12등뼈–제5허리뼈 몸통, 척추사이원반, 제1–5허리뼈 가로돌기",
+    "ko_old": "제12흉추–제5요추 체부, 척추사이원반, 제1–5요추 횡돌기",
+    "display": "Bodies of T12–L5; intervertebral disks; transverse processes of L1–L5_제12등뼈–제5허리뼈 몸통, 척추사이원반, 제1–5허리뼈 가로돌기(제12흉추–제5요추 체부, 척추사이원반, 제1–5요추 횡돌기)"
    }
   ],
   "insertion": [
@@ -9600,7 +12622,9 @@
   "note": "기시의 아래 한계를 L4 또는 L5로 적는 등 자료마다 다름",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Psoas_major_muscle",
-   "https://www.wikidata.org/entity/Q1550323"
+   "https://www.wikidata.org/entity/Q1550323",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9671,7 +12695,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Iliacus_muscle",
-   "https://www.wikidata.org/entity/Q1508879"
+   "https://www.wikidata.org/entity/Q1508879",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9748,7 +12774,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Gluteus_maximus",
-   "https://www.wikidata.org/entity/Q637545"
+   "https://www.wikidata.org/entity/Q637545",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9825,7 +12852,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Gluteus_medius",
-   "https://www.wikidata.org/entity/Q1126170"
+   "https://www.wikidata.org/entity/Q1126170",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9902,7 +12931,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Gluteus_minimus",
-   "https://www.wikidata.org/entity/Q523799"
+   "https://www.wikidata.org/entity/Q523799",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -9970,6 +13001,12 @@
     "ko": "엉덩관절 안쪽돌림",
     "ko_old": "내회전",
     "display": "Hip medial rotation_엉덩관절 안쪽돌림(내회전)"
+   },
+   {
+    "en": "Knee stabilization",
+    "ko": "무릎 안정화",
+    "ko_old": "안정화",
+    "display": "Knee stabilization_무릎 안정화(안정화)"
    }
   ],
   "nerve": [
@@ -9985,7 +13022,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
-   "https://www.wikidata.org/entity/Q1429453"
+   "https://www.wikidata.org/entity/Q1429453",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10062,7 +13100,9 @@
   "note": "신경뿌리: 위키백과는 L5–S2로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Piriformis_muscle",
-   "https://www.wikidata.org/entity/Q1144893"
+   "https://www.wikidata.org/entity/Q1144893",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10132,7 +13172,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+   "https://en.wikipedia.org/wiki/Gemelli_muscles",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10202,7 +13243,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+   "https://en.wikipedia.org/wiki/Gemelli_muscles",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10273,7 +13315,9 @@
   "note": "신경뿌리: 위키백과는 L5–S2로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Internal_obturator_muscle",
-   "https://www.wikidata.org/entity/Q1500758"
+   "https://www.wikidata.org/entity/Q1500758",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10344,7 +13388,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/External_obturator_muscle",
-   "https://www.wikidata.org/entity/Q1756762"
+   "https://www.wikidata.org/entity/Q1756762",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10415,7 +13460,8 @@
   "note": "신경뿌리: 위키백과는 L4–S1로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
-   "https://www.wikidata.org/entity/Q1428240"
+   "https://www.wikidata.org/entity/Q1428240",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10486,7 +13532,9 @@
   "note": "신경: 음부신경을 함께 적는 자료도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Coccygeus_muscle",
-   "https://www.wikidata.org/entity/Q1059818"
+   "https://www.wikidata.org/entity/Q1059818",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10564,7 +13612,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_ani"
+   "https://en.wikipedia.org/wiki/Levator_ani",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10642,7 +13692,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_ani"
+   "https://en.wikipedia.org/wiki/Levator_ani",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10720,7 +13772,8 @@
   ],
   "note": "",
   "checked_against": [
-   "https://en.wikipedia.org/wiki/Levator_ani"
+   "https://en.wikipedia.org/wiki/Levator_ani",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10791,7 +13844,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Psoas_minor_muscle",
-   "https://www.wikidata.org/entity/Q1850432"
+   "https://www.wikidata.org/entity/Q1850432",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10812,6 +13866,352 @@
   "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도",
   "image_license": "CC BY 4.0",
   "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "external_anal_sphincter",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "External anal sphincter",
+   "ko": "바깥항문조임근",
+   "ko_old": "외항문괄약근",
+   "display": "External anal sphincter_바깥항문조임근(외항문괄약근)"
+  },
+  "origin": [
+   {
+    "en": "Coccyx; anococcygeal ligament",
+    "ko": "꼬리뼈, 항문꼬리인대",
+    "ko_old": "미골, 항문미골인대",
+    "display": "Coccyx; anococcygeal ligament_꼬리뼈, 항문꼬리인대(미골, 항문미골인대)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Perineal body",
+    "ko": "샅힘줄중심",
+    "ko_old": "샅건중심",
+    "display": "Perineal body_샅힘줄중심(샅건중심)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Anal sphincter-like closure",
+    "ko": "항문 조임",
+    "ko_old": "괄약",
+    "display": "Anal sphincter-like closure_항문 조임(괄약)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "external_urethral_sphincter",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "External urethral sphincter",
+   "ko": "바깥요도조임근",
+   "ko_old": "외요도괄약근",
+   "display": "External urethral sphincter_바깥요도조임근(외요도괄약근)"
+  },
+  "origin": [
+   {
+    "en": "Ischiopubic ramus",
+    "ko": "궁둥두덩뼈가지",
+    "ko_old": "궁둥치골가지",
+    "display": "Ischiopubic ramus_궁둥두덩뼈가지(궁둥치골가지)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Encircles urethra",
+    "ko": "요도를 둘러쌈",
+    "ko_old": "",
+    "display": "Encircles urethra_요도를 둘러쌈"
+   }
+  ],
+  "action": [
+   {
+    "en": "Urethral sphincter-like closure",
+    "ko": "요도 조임",
+    "ko_old": "괄약",
+    "display": "Urethral sphincter-like closure_요도 조임(괄약)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "남녀의 모양이 다름",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "superficial_transverse_perineal_muscle",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "Superficial transverse perineal muscle",
+   "ko": "얕은샅가로근",
+   "ko_old": "천회음횡근",
+   "display": "Superficial transverse perineal muscle_얕은샅가로근(천회음횡근)"
+  },
+  "origin": [
+   {
+    "en": "Ischial tuberosity",
+    "ko": "궁둥뼈결절",
+    "ko_old": "좌골결절",
+    "display": "Ischial tuberosity_궁둥뼈결절(좌골결절)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Perineal body",
+    "ko": "샅힘줄중심",
+    "ko_old": "샅건중심",
+    "display": "Perineal body_샅힘줄중심(샅건중심)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Perineal support",
+    "ko": "샅 받침",
+    "ko_old": "지지",
+    "display": "Perineal support_샅 받침(지지)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "deep_transverse_perineal_muscle",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "Deep transverse perineal muscle",
+   "ko": "깊은샅가로근",
+   "ko_old": "심회음횡근",
+   "display": "Deep transverse perineal muscle_깊은샅가로근(심회음횡근)"
+  },
+  "origin": [
+   {
+    "en": "Ischial ramus",
+    "ko": "궁둥뼈가지",
+    "ko_old": "좌골지",
+    "display": "Ischial ramus_궁둥뼈가지(좌골지)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Perineal body",
+    "ko": "샅힘줄중심",
+    "ko_old": "샅건중심",
+    "display": "Perineal body_샅힘줄중심(샅건중심)"
+   }
+  ],
+  "action": [
+   {
+    "en": "Perineal support",
+    "ko": "샅 받침",
+    "ko_old": "지지",
+    "display": "Perineal support_샅 받침(지지)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "여성에서는 뚜렷하지 않은 경우가 많음",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "bulbospongiosus",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "Bulbospongiosus",
+   "ko": "망울해면체근",
+   "ko_old": "구해면체근",
+   "display": "Bulbospongiosus_망울해면체근(구해면체근)"
+  },
+  "origin": [
+   {
+    "en": "Perineal body; median raphe (male)",
+    "ko": "샅힘줄중심, 정중솔기(남성)",
+    "ko_old": "샅건중심, 정중솔기(남성)",
+    "display": "Perineal body; median raphe (male)_샅힘줄중심, 정중솔기(남성)(샅건중심, 정중솔기(남성))"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Perineal membrane; corpora cavernosa",
+    "ko": "샅막, 해면체",
+    "ko_old": "",
+    "display": "Perineal membrane; corpora cavernosa_샅막, 해면체"
+   }
+  ],
+  "action": [
+   {
+    "en": "Perineal support",
+    "ko": "샅 받침",
+    "ko_old": "지지",
+    "display": "Perineal support_샅 받침(지지)"
+   },
+   {
+    "en": "Urethral compression",
+    "ko": "요도 압박",
+    "ko_old": "압박",
+    "display": "Urethral compression_요도 압박(압박)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "남녀의 모양과 붙는 곳이 다름",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
+  "id": "ischiocavernosus",
+  "category": "muscle",
+  "region": "06_골반과엉덩이",
+  "name": {
+   "en": "Ischiocavernosus",
+   "ko": "궁둥해면체근",
+   "ko_old": "좌골해면체근",
+   "display": "Ischiocavernosus_궁둥해면체근(좌골해면체근)"
+  },
+  "origin": [
+   {
+    "en": "Ischial tuberosity and ramus",
+    "ko": "궁둥뼈결절과 궁둥뼈가지",
+    "ko_old": "좌골결절과 좌골지",
+    "display": "Ischial tuberosity and ramus_궁둥뼈결절과 궁둥뼈가지(좌골결절과 좌골지)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Crus of penis or clitoris",
+    "ko": "음경다리 또는 음핵다리",
+    "ko_old": "",
+    "display": "Crus of penis or clitoris_음경다리 또는 음핵다리"
+   }
+  ],
+  "action": [
+   {
+    "en": "Crus of corpus cavernosum compression",
+    "ko": "해면체다리 압박",
+    "ko_old": "압박",
+    "display": "Crus of corpus cavernosum compression_해면체다리 압박(압박)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Pudendal nerve",
+    "ko": "음부신경",
+    "ko_old": "음부신경",
+    "display": "Pudendal nerve_음부신경",
+    "id": "pudendal_nerve",
+    "roots": "S2–S4"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "OpenStax Anatomy and Physiology 2e, 11장"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
  },
  {
   "id": "sartorius",
@@ -10878,7 +14278,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Sartorius_muscle",
-   "https://www.wikidata.org/entity/Q740337"
+   "https://www.wikidata.org/entity/Q740337",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -10955,7 +14357,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Rectus_femoris_muscle",
-   "https://www.wikidata.org/entity/Q1633822"
+   "https://www.wikidata.org/entity/Q1633822",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11026,7 +14430,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle",
-   "https://www.wikidata.org/entity/Q975459"
+   "https://www.wikidata.org/entity/Q975459",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11097,7 +14503,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Vastus_medialis",
-   "https://www.wikidata.org/entity/Q1590935"
+   "https://www.wikidata.org/entity/Q1590935",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11168,7 +14576,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
-   "https://www.wikidata.org/entity/Q1812578"
+   "https://www.wikidata.org/entity/Q1812578",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11245,7 +14655,9 @@
   "note": "폐쇄신경이 함께 지배하는 경우도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Pectineus_muscle",
-   "https://www.wikidata.org/entity/Q1501677"
+   "https://www.wikidata.org/entity/Q1501677",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11316,7 +14728,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Adductor_longus_muscle",
-   "https://www.wikidata.org/entity/Q1428231"
+   "https://www.wikidata.org/entity/Q1428231",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11387,7 +14801,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Adductor_brevis_muscle",
-   "https://www.wikidata.org/entity/Q1551135"
+   "https://www.wikidata.org/entity/Q1551135",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11472,7 +14888,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Adductor_magnus_muscle",
-   "https://www.wikidata.org/entity/Q478040"
+   "https://www.wikidata.org/entity/Q478040",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11556,7 +14974,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Gracilis_muscle",
-   "https://www.wikidata.org/entity/Q1428669"
+   "https://www.wikidata.org/entity/Q1428669",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11647,7 +15067,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Biceps_femoris_muscle",
-   "https://www.wikidata.org/entity/Q601016"
+   "https://www.wikidata.org/entity/Q601016",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11731,7 +15153,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Semitendinosus_muscle",
-   "https://www.wikidata.org/entity/Q1163035"
+   "https://www.wikidata.org/entity/Q1163035",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11814,7 +15238,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Semimembranosus_muscle",
-   "https://www.wikidata.org/entity/Q1270633"
+   "https://www.wikidata.org/entity/Q1270633",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11839,6 +15264,63 @@
   "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
  },
  {
+  "id": "articularis_genus",
+  "category": "muscle",
+  "region": "07_넓적다리",
+  "name": {
+   "en": "Articularis genus",
+   "ko": "무릎관절근",
+   "ko_old": "슬관절근",
+   "display": "Articularis genus_무릎관절근(슬관절근)"
+  },
+  "origin": [
+   {
+    "en": "Anterior surface of distal femur",
+    "ko": "넙다리뼈 앞면 아래쪽",
+    "ko_old": "대퇴골 전면 하부",
+    "display": "Anterior surface of distal femur_넙다리뼈 앞면 아래쪽(대퇴골 전면 하부)"
+   }
+  ],
+  "insertion": [
+   {
+    "en": "Suprapatellar bursa of knee joint",
+    "ko": "무릎관절 무릎위주머니",
+    "ko_old": "",
+    "display": "Suprapatellar bursa of knee joint_무릎관절 무릎위주머니"
+   }
+  ],
+  "action": [
+   {
+    "en": "Knee joint capsule elevation",
+    "ko": "무릎관절주머니 올림",
+    "ko_old": "거상",
+    "display": "Knee joint capsule elevation_무릎관절주머니 올림(거상)"
+   }
+  ],
+  "nerve": [
+   {
+    "en": "Femoral nerve",
+    "ko": "넙다리신경",
+    "ko_old": "대퇴신경",
+    "display": "Femoral nerve_넙다리신경(대퇴신경)",
+    "id": "femoral_nerve",
+    "roots": "L2–L4"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
+  ],
+  "expert_reviewed": false,
+  "side": "right",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "has_images": false,
+  "image_type": "none",
+  "image_note": "원본 모델에 없어 글로만 정리함"
+ },
+ {
   "id": "tibialis_anterior",
   "category": "muscle",
   "region": "08_종아리",
@@ -11850,10 +15332,10 @@
   },
   "origin": [
    {
-    "en": "Lateral condyle and upper lateral surface of tibia",
-    "ko": "정강뼈 가쪽관절융기와 위가쪽면",
-    "ko_old": "경골 외측과와 상외측면",
-    "display": "Lateral condyle and upper lateral surface of tibia_정강뼈 가쪽관절융기와 위가쪽면(경골 외측과와 상외측면)"
+    "en": "Lateral condyle and upper lateral surface of tibia; interosseous membrane",
+    "ko": "정강뼈 가쪽관절융기와 가쪽면 위쪽, 뼈사이막",
+    "ko_old": "경골 외측과와 외측면 상부, 골간막",
+    "display": "Lateral condyle and upper lateral surface of tibia; interosseous membrane_정강뼈 가쪽관절융기와 가쪽면 위쪽, 뼈사이막(경골 외측과와 외측면 상부, 골간막)"
    }
   ],
   "insertion": [
@@ -11891,7 +15373,9 @@
   "note": "신경뿌리: 위키백과는 L5로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
-   "https://www.wikidata.org/entity/Q975054"
+   "https://www.wikidata.org/entity/Q975054",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -11968,7 +15452,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
-   "https://www.wikidata.org/entity/Q1446138"
+   "https://www.wikidata.org/entity/Q1446138",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12004,10 +15490,10 @@
   },
   "origin": [
    {
-    "en": "Lateral condyle of tibia; anterior surface of fibula",
-    "ko": "정강뼈 가쪽관절융기, 종아리뼈 앞면",
-    "ko_old": "경골 외측과, 비골 전면",
-    "display": "Lateral condyle of tibia; anterior surface of fibula_정강뼈 가쪽관절융기, 종아리뼈 앞면(경골 외측과, 비골 전면)"
+    "en": "Lateral condyle of tibia; upper anterior surface of fibula; interosseous membrane",
+    "ko": "정강뼈 가쪽관절융기, 종아리뼈 앞면 위쪽, 뼈사이막",
+    "ko_old": "경골 외측과, 비골 전면 상부, 골간막",
+    "display": "Lateral condyle of tibia; upper anterior surface of fibula; interosseous membrane_정강뼈 가쪽관절융기, 종아리뼈 앞면 위쪽, 뼈사이막(경골 외측과, 비골 전면 상부, 골간막)"
    }
   ],
   "insertion": [
@@ -12045,7 +15531,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
-   "https://www.wikidata.org/entity/Q1684283"
+   "https://www.wikidata.org/entity/Q1684283",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12122,7 +15610,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Fibularis_tertius",
-   "https://www.wikidata.org/entity/Q1757887"
+   "https://www.wikidata.org/entity/Q1757887",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12199,7 +15688,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Fibularis_longus",
-   "https://www.wikidata.org/entity/Q1386945"
+   "https://www.wikidata.org/entity/Q1386945",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12235,10 +15726,10 @@
   },
   "origin": [
    {
-    "en": "Lower lateral surface of fibula",
-    "ko": "종아리뼈 아래가쪽면",
-    "ko_old": "비골 하외측면",
-    "display": "Lower lateral surface of fibula_종아리뼈 아래가쪽면(비골 하외측면)"
+    "en": "Lower two-thirds of lateral surface of fibula",
+    "ko": "종아리뼈 가쪽면 아래 2/3",
+    "ko_old": "비골 외측면 아래 2/3",
+    "display": "Lower two-thirds of lateral surface of fibula_종아리뼈 가쪽면 아래 2/3(비골 외측면 아래 2/3)"
    }
   ],
   "insertion": [
@@ -12276,7 +15767,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Fibularis_brevis",
-   "https://www.wikidata.org/entity/Q1723682"
+   "https://www.wikidata.org/entity/Q1723682",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12353,7 +15845,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Gastrocnemius_muscle",
-   "https://www.wikidata.org/entity/Q943203"
+   "https://www.wikidata.org/entity/Q943203",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12390,10 +15884,10 @@
   },
   "origin": [
    {
-    "en": "Posterior head of fibula; soleal line of tibia",
-    "ko": "종아리뼈머리 뒤쪽, 정강뼈 가자미근선",
-    "ko_old": "비골두 후방부, 경골 가자미근선",
-    "display": "Posterior head of fibula; soleal line of tibia_종아리뼈머리 뒤쪽, 정강뼈 가자미근선(비골두 후방부, 경골 가자미근선)"
+    "en": "Posterior head and upper shaft of fibula; soleal line and medial border of tibia",
+    "ko": "종아리뼈머리와 몸통 위쪽 뒤면, 정강뼈 가자미근선과 안쪽모서리",
+    "ko_old": "비골두와 체부 상부 후면, 경골 가자미근선과 내측연",
+    "display": "Posterior head and upper shaft of fibula; soleal line and medial border of tibia_종아리뼈머리와 몸통 위쪽 뒤면, 정강뼈 가자미근선과 안쪽모서리(비골두와 체부 상부 후면, 경골 가자미근선과 내측연)"
    }
   ],
   "insertion": [
@@ -12425,7 +15919,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Soleus_muscle",
-   "https://www.wikidata.org/entity/Q1954164"
+   "https://www.wikidata.org/entity/Q1954164",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12502,7 +15998,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Plantaris_muscle",
-   "https://www.wikidata.org/entity/Q526239"
+   "https://www.wikidata.org/entity/Q526239",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12538,10 +16036,10 @@
   },
   "origin": [
    {
-    "en": "Lateral condyle of femur",
-    "ko": "넙다리뼈 가쪽관절융기",
-    "ko_old": "대퇴골 외측과",
-    "display": "Lateral condyle of femur_넙다리뼈 가쪽관절융기(대퇴골 외측과)"
+    "en": "Lateral condyle of femur; lateral meniscus",
+    "ko": "넙다리뼈 가쪽관절융기, 가쪽반달",
+    "ko_old": "대퇴골 외측과, 외측반달",
+    "display": "Lateral condyle of femur; lateral meniscus_넙다리뼈 가쪽관절융기, 가쪽반달(대퇴골 외측과, 외측반달)"
    }
   ],
   "insertion": [
@@ -12576,10 +16074,12 @@
     "roots": "L4–S1"
    }
   ],
-  "note": "",
+  "note": "편 무릎을 굽히기 시작할 때 잠김을 풂. 발이 고정된 상태에서는 넙다리뼈를 가쪽으로 돌림",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Popliteus_muscle",
-   "https://www.wikidata.org/entity/Q1308051"
+   "https://www.wikidata.org/entity/Q1308051",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12656,7 +16156,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
-   "https://www.wikidata.org/entity/Q1551145"
+   "https://www.wikidata.org/entity/Q1551145",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12733,7 +16235,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
-   "https://www.wikidata.org/entity/Q1892025"
+   "https://www.wikidata.org/entity/Q1892025",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12769,10 +16273,10 @@
   },
   "origin": [
    {
-    "en": "Lower posterior surface of fibula",
-    "ko": "종아리뼈 뒤면 아래쪽",
-    "ko_old": "비골 후면 하부",
-    "display": "Lower posterior surface of fibula_종아리뼈 뒤면 아래쪽(비골 후면 하부)"
+    "en": "Lower two-thirds of posterior surface of fibula; interosseous membrane",
+    "ko": "종아리뼈 뒤면 아래 2/3, 뼈사이막",
+    "ko_old": "비골 후면 아래 2/3, 골간막",
+    "display": "Lower two-thirds of posterior surface of fibula; interosseous membrane_종아리뼈 뒤면 아래 2/3, 뼈사이막(비골 후면 아래 2/3, 골간막)"
    }
   ],
   "insertion": [
@@ -12810,7 +16314,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_hallucis_longus_muscle",
-   "https://www.wikidata.org/entity/Q1500559"
+   "https://www.wikidata.org/entity/Q1500559",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12881,7 +16386,8 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_hallucis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q1330812"
+   "https://www.wikidata.org/entity/Q1330812",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -12958,7 +16464,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
-   "https://www.wikidata.org/entity/Q1475923"
+   "https://www.wikidata.org/entity/Q1475923",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13029,7 +16537,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
-   "https://www.wikidata.org/entity/Q1328793"
+   "https://www.wikidata.org/entity/Q1328793",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13106,7 +16616,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_foot",
-   "https://www.wikidata.org/entity/Q1089155"
+   "https://www.wikidata.org/entity/Q1089155",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13177,7 +16689,9 @@
   "note": "신경뿌리: 위키백과는 S1–S2로 표기",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle",
-   "https://www.wikidata.org/entity/Q1665277"
+   "https://www.wikidata.org/entity/Q1665277",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13262,7 +16776,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot",
-   "https://www.wikidata.org/entity/Q44161"
+   "https://www.wikidata.org/entity/Q44161",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13333,10 +16849,12 @@
     "roots": "S1–S2"
    }
   ],
-  "note": "",
+  "note": "신경뿌리를 S2–S3으로 적는 교재도 있음",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle",
-   "https://www.wikidata.org/entity/Q1719061"
+   "https://www.wikidata.org/entity/Q1719061",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13373,10 +16891,10 @@
   },
   "origin": [
    {
-    "en": "Bases of metatarsals 2–4; plantar ligaments of MTP joints 3–5",
-    "ko": "제2–4발허리뼈 바닥, 제3–5발허리발가락관절 바닥쪽인대",
-    "ko_old": "제2–4중족골 저, 제3–5중족지절관절 저측인대",
-    "display": "Bases of metatarsals 2–4; plantar ligaments of MTP joints 3–5_제2–4발허리뼈 바닥, 제3–5발허리발가락관절 바닥쪽인대(제2–4중족골 저, 제3–5중족지절관절 저측인대)"
+    "en": "Oblique head: bases of metatarsals 2–4 and sheath of fibularis longus tendon; transverse head: plantar ligaments of MTP joints 3–5",
+    "ko": "빗갈래: 둘째–넷째발허리뼈 바닥과 긴종아리근 힘줄집, 가로갈래: 셋째–다섯째발허리발가락관절 바닥쪽인대",
+    "ko_old": "빗갈래: 둘째–넷째중족골 저와 긴종아리근 건집, 가로갈래: 셋째–다섯째중족지절관절 저측인대",
+    "display": "Oblique head: bases of metatarsals 2–4 and sheath of fibularis longus tendon; transverse head: plantar ligaments of MTP joints 3–5_빗갈래: 둘째–넷째발허리뼈 바닥과 긴종아리근 힘줄집, 가로갈래: 셋째–다섯째발허리발가락관절 바닥쪽인대(빗갈래: 둘째–넷째중족골 저와 긴종아리근 건집, 가로갈래: 셋째–다섯째중족지절관절 저측인대)"
    }
   ],
   "insertion": [
@@ -13393,6 +16911,12 @@
     "ko": "엄지발가락 모음",
     "ko_old": "내전",
     "display": "Big toe adduction_엄지발가락 모음(내전)"
+   },
+   {
+    "en": "Big toe flexion",
+    "ko": "엄지발가락 굽힘",
+    "ko_old": "굴곡",
+    "display": "Big toe flexion_엄지발가락 굽힘(굴곡)"
    }
   ],
   "nerve": [
@@ -13408,7 +16932,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle",
-   "https://www.wikidata.org/entity/Q1954102"
+   "https://www.wikidata.org/entity/Q1954102",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13480,7 +17006,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_foot",
-   "https://www.wikidata.org/entity/Q476952"
+   "https://www.wikidata.org/entity/Q476952",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13542,6 +17070,12 @@
     "ko": "발허리발가락관절 굽힘",
     "ko_old": "굴곡",
     "display": "Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)"
+   },
+   {
+    "en": "Interphalangeal extension",
+    "ko": "가락뼈사이관절 폄",
+    "ko_old": "신전",
+    "display": "Interphalangeal extension_가락뼈사이관절 폄(신전)"
    }
   ],
   "nerve": [
@@ -13557,7 +17091,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Plantar_interossei_muscles",
-   "https://www.wikidata.org/entity/Q2360339"
+   "https://www.wikidata.org/entity/Q2360339",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13630,7 +17166,9 @@
   "note": "",
   "checked_against": [
    "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle",
-   "https://www.wikidata.org/entity/Q1688555"
+   "https://www.wikidata.org/entity/Q1688555",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",
@@ -13692,6 +17230,12 @@
     "ko": "발허리발가락관절 굽힘",
     "ko_old": "굴곡",
     "display": "Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)"
+   },
+   {
+    "en": "Interphalangeal extension",
+    "ko": "가락뼈사이관절 폄",
+    "ko_old": "신전",
+    "display": "Interphalangeal extension_가락뼈사이관절 폄(신전)"
    }
   ],
   "nerve": [
@@ -13706,7 +17250,9 @@
   ],
   "note": "",
   "checked_against": [
-   "https://www.wikidata.org/entity/Q2359065"
+   "https://www.wikidata.org/entity/Q2359065",
+   "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org",
+   "OpenStax Anatomy and Physiology 2e, 11장"
   ],
   "expert_reviewed": false,
   "side": "right",

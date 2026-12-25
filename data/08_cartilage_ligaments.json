@@ -423,7 +423,7 @@
    "display": "Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)"
   },
   "side": "right",
-  "function": "무릎이 안쪽으로 꺾이는 것(가쪽 벌어짐 힘)을 막음",
+  "function": "무릎에 가해지는 밖굽이(외반) 힘을 버텨 안쪽이 벌어지는 것을 막음",
   "images_2d": {
    "anterior": "08_연골과인대/2D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic_anterior.png",
    "medial": "08_연골과인대/2D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic_medial.png"
@@ -453,7 +453,7 @@
    "display": "Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)"
   },
   "side": "right",
-  "function": "무릎이 가쪽으로 꺾이는 것(안쪽 벌어짐 힘)을 막음",
+  "function": "무릎에 가해지는 안굽이(내반) 힘을 버텨 가쪽이 벌어지는 것을 막음",
   "images_2d": {
    "anterior": "08_연골과인대/2D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic_anterior.png",
    "lateral": "08_연골과인대/2D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic_lateral.png"
@@ -1070,6 +1070,532 @@
   "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "iliotibial_tract",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Iliotibial tract",
+   "ko": "엉덩정강띠",
+   "ko_old": "장경인대",
+   "display": "Iliotibial tract_엉덩정강띠(장경인대)"
+  },
+  "side": "right",
+  "function": "넙다리근막이 두꺼워진 띠. 큰볼기근과 넙다리근막긴장근이 붙어 엉덩관절과 무릎을 가쪽에서 안정시킴",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Iliotibial tract_엉덩정강띠(장경인대)/Iliotibial tract_엉덩정강띠(장경인대)_right_anterior.png",
+   "lateral": "08_연골과인대/2D/Iliotibial tract_엉덩정강띠(장경인대)/Iliotibial tract_엉덩정강띠(장경인대)_right_lateral.png",
+   "posterior": "08_연골과인대/2D/Iliotibial tract_엉덩정강띠(장경인대)/Iliotibial tract_엉덩정강띠(장경인대)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Iliotibial tract_엉덩정강띠(장경인대)/Iliotibial tract_엉덩정강띠(장경인대)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Iliotibial tract_엉덩정강띠(장경인대)/Iliotibial tract_엉덩정강띠(장경인대)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1423)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "calcaneal_tendon",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Calcaneal tendon",
+   "ko": "발꿈치힘줄",
+   "ko_old": "종골건",
+   "display": "Calcaneal tendon_발꿈치힘줄(종골건)"
+  },
+  "side": "right",
+  "function": "장딴지근과 가자미근의 힘을 발꿈치뼈로 전하는 가장 굵은 힘줄",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Calcaneal tendon_발꿈치힘줄(종골건)/Calcaneal tendon_발꿈치힘줄(종골건)_right_lateral.png",
+   "posterior": "08_연골과인대/2D/Calcaneal tendon_발꿈치힘줄(종골건)/Calcaneal tendon_발꿈치힘줄(종골건)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Calcaneal tendon_발꿈치힘줄(종골건)/Calcaneal tendon_발꿈치힘줄(종골건)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Calcaneal tendon_발꿈치힘줄(종골건)/Calcaneal tendon_발꿈치힘줄(종골건)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1405)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "linea_alba",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Linea alba",
+   "ko": "백색선",
+   "ko_old": "백선",
+   "display": "Linea alba_백색선(백선)"
+  },
+  "side": "whole",
+  "function": "좌우 배곧은근 사이에서 배벽 근육의 널힘줄이 만나는 정중선 띠",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Linea alba_백색선(백선)/Linea alba_백색선(백선)_anterior.png",
+   "lateral": "08_연골과인대/2D/Linea alba_백색선(백선)/Linea alba_백색선(백선)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Linea alba_백색선(백선)/Linea alba_백색선(백선)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Linea alba_백색선(백선)/Linea alba_백색선(백선).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1448)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "vocal_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Vocal ligament",
+   "ko": "성대인대",
+   "ko_old": "성대인대",
+   "display": "Vocal ligament_성대인대"
+  },
+  "side": "right",
+  "function": "성대주름의 속을 이루는 탄력인대. 떨리면서 목소리를 냄",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Vocal ligament_성대인대/Vocal ligament_성대인대_right_lateral.png",
+   "superior": "08_연골과인대/2D/Vocal ligament_성대인대/Vocal ligament_성대인대_right_superior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Vocal ligament_성대인대/Vocal ligament_성대인대_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Vocal ligament_성대인대/Vocal ligament_성대인대_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2805)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "conus_elasticus",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Conus elasticus",
+   "ko": "탄력원뿔",
+   "ko_old": "탄성원추",
+   "display": "Conus elasticus_탄력원뿔(탄성원추)"
+  },
+  "side": "right",
+  "function": "반지연골과 성대인대를 잇는 탄력막",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Conus elasticus_탄력원뿔(탄성원추)/Conus elasticus_탄력원뿔(탄성원추)_right_anterior.png",
+   "lateral": "08_연골과인대/2D/Conus elasticus_탄력원뿔(탄성원추)/Conus elasticus_탄력원뿔(탄성원추)_right_lateral.png",
+   "superior": "08_연골과인대/2D/Conus elasticus_탄력원뿔(탄성원추)/Conus elasticus_탄력원뿔(탄성원추)_right_superior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Conus elasticus_탄력원뿔(탄성원추)/Conus elasticus_탄력원뿔(탄성원추)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Conus elasticus_탄력원뿔(탄성원추)/Conus elasticus_탄력원뿔(탄성원추)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2794)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thyrohyoid_ligaments",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Thyrohyoid ligaments",
+   "ko": "방패목뿔인대",
+   "ko_old": "갑상설골인대",
+   "display": "Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)"
+  },
+  "side": "whole",
+  "function": "방패연골과 목뿔뼈를 잇는 정중·가쪽 인대",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)_anterior.png",
+   "lateral": "08_연골과인대/2D/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)_lateral.png",
+   "posterior": "08_연골과인대/2D/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)/Thyrohyoid ligaments_방패목뿔인대(갑상설골인대).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2790, FJ2779, FJ2797)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "stylohyoid_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Stylohyoid ligament",
+   "ko": "붓목뿔인대",
+   "ko_old": "경돌설골인대",
+   "display": "Stylohyoid ligament_붓목뿔인대(경돌설골인대)"
+  },
+  "side": "right",
+  "function": "관자뼈 붓돌기와 목뿔뼈 작은뿔을 이음. 뼈로 바뀌기도 함",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Stylohyoid ligament_붓목뿔인대(경돌설골인대)/Stylohyoid ligament_붓목뿔인대(경돌설골인대)_right_anterior.png",
+   "lateral": "08_연골과인대/2D/Stylohyoid ligament_붓목뿔인대(경돌설골인대)/Stylohyoid ligament_붓목뿔인대(경돌설골인대)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Stylohyoid ligament_붓목뿔인대(경돌설골인대)/Stylohyoid ligament_붓목뿔인대(경돌설골인대)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Stylohyoid ligament_붓목뿔인대(경돌설골인대)/Stylohyoid ligament_붓목뿔인대(경돌설골인대)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2764)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pterygomandibular_raphe",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Pterygomandibular raphe",
+   "ko": "날개아래턱솔기",
+   "ko_old": "익돌하악봉선",
+   "display": "Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)"
+  },
+  "side": "right",
+  "function": "날개갈고리와 아래턱뼈를 잇는 띠. 볼근과 위인두수축근이 만나는 곳",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)_right_anterior.png",
+   "lateral": "08_연골과인대/2D/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)/Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2756)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pharyngeal_raphe",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Pharyngeal raphe",
+   "ko": "인두솔기",
+   "ko_old": "인두봉선",
+   "display": "Pharyngeal raphe_인두솔기(인두봉선)"
+  },
+  "side": "whole",
+  "function": "인두 뒤벽 정중선에서 좌우 인두수축근이 만나는 솔기",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Pharyngeal raphe_인두솔기(인두봉선)/Pharyngeal raphe_인두솔기(인두봉선)_lateral.png",
+   "posterior": "08_연골과인대/2D/Pharyngeal raphe_인두솔기(인두봉선)/Pharyngeal raphe_인두솔기(인두봉선)_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Pharyngeal raphe_인두솔기(인두봉선)/Pharyngeal raphe_인두솔기(인두봉선)_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Pharyngeal raphe_인두솔기(인두봉선)/Pharyngeal raphe_인두솔기(인두봉선).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2749)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "glenohumeral_ligaments",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Glenohumeral ligaments",
+   "ko": "오목위팔인대",
+   "ko_old": "관절상완인대",
+   "display": "Glenohumeral ligaments_오목위팔인대(관절상완인대)"
+  },
+  "side": "whole",
+  "function": "어깨관절주머니 앞쪽을 보강해 위팔뼈머리가 앞으로 빠지는 것을 막음. 위·중간·아래 세 부분",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "glenoid_labrum",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Glenoid labrum",
+   "ko": "오목테두리",
+   "ko_old": "관절와순",
+   "display": "Glenoid labrum_오목테두리(관절와순)"
+  },
+  "side": "whole",
+  "function": "어깨뼈 접시오목 둘레를 깊게 하는 섬유연골 테",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "acetabular_labrum",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Acetabular labrum",
+   "ko": "절구테두리",
+   "ko_old": "관골구순",
+   "display": "Acetabular labrum_절구테두리(관골구순)"
+  },
+  "side": "whole",
+  "function": "절구 둘레를 깊게 하고 넙다리뼈머리를 잡아 주는 섬유연골 테",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ligamentum_flavum",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Ligamenta flava",
+   "ko": "황색인대",
+   "ko_old": "황색인대",
+   "display": "Ligamenta flava_황색인대"
+  },
+  "side": "whole",
+  "function": "이웃한 척추뼈고리판을 잇는 노란 탄력인대. 굽힌 척주를 펴는 것을 도움",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "interspinous_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Interspinous ligament",
+   "ko": "가시사이인대",
+   "ko_old": "극간인대",
+   "display": "Interspinous ligament_가시사이인대(극간인대)"
+  },
+  "side": "whole",
+  "function": "이웃한 가시돌기 사이를 이어 척주의 지나친 굽힘을 막음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "transverse_ligament_of_atlas",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Transverse ligament of atlas",
+   "ko": "고리뼈가로인대",
+   "ko_old": "환추횡인대",
+   "display": "Transverse ligament of atlas_고리뼈가로인대(환추횡인대)"
+  },
+  "side": "whole",
+  "function": "중쇠뼈 치아돌기를 뒤에서 잡아 척수를 보호",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pubofemoral_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Pubofemoral ligament",
+   "ko": "두덩넙다리인대",
+   "ko_old": "치골대퇴인대",
+   "display": "Pubofemoral ligament_두덩넙다리인대(치골대퇴인대)"
+  },
+  "side": "whole",
+  "function": "엉덩관절의 지나친 벌림과 폄을 막음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ischiofemoral_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Ischiofemoral ligament",
+   "ko": "궁둥넙다리인대",
+   "ko_old": "좌골대퇴인대",
+   "display": "Ischiofemoral ligament_궁둥넙다리인대(좌골대퇴인대)"
+  },
+  "side": "whole",
+  "function": "엉덩관절 뒤쪽을 보강하며 지나친 안쪽돌림을 막음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "plantar_aponeurosis",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Plantar aponeurosis",
+   "ko": "발바닥널힘줄",
+   "ko_old": "족저건막",
+   "display": "Plantar aponeurosis_발바닥널힘줄(족저건막)"
+  },
+  "side": "whole",
+  "function": "발꿈치뼈에서 발가락까지 이어져 세로발바닥활을 받치는 두꺼운 막",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "plantar_calcaneonavicular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Plantar calcaneonavicular ligament",
+   "ko": "바닥쪽발꿈치발배인대",
+   "ko_old": "저측종주인대",
+   "display": "Plantar calcaneonavicular ligament_바닥쪽발꿈치발배인대(저측종주인대)"
+  },
+  "side": "whole",
+  "function": "목말뼈머리를 아래에서 받쳐 안쪽세로발바닥활을 유지(용수철인대)",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "triangular_fibrocartilage",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Triangular fibrocartilage of wrist",
+   "ko": "손목 세모섬유연골",
+   "ko_old": "삼각섬유연골",
+   "display": "Triangular fibrocartilage of wrist_손목 세모섬유연골(삼각섬유연골)"
+  },
+  "side": "whole",
+  "function": "노뼈와 자뼈 먼쪽 끝을 잇고 자쪽 손목의 힘을 나누는 관절원반",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
   "checked_against": [],
   "expert_reviewed": false
  }

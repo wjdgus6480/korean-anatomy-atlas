@@ -1148,5 +1148,354 @@
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
   "expert_reviewed": false
+ },
+ {
+  "id": "uvula",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Uvula",
+   "ko": "목젖",
+   "ko_old": "구개수",
+   "display": "Uvula_목젖(구개수)"
+  },
+  "side": "whole",
+  "function": "물렁입천장 뒤끝의 돌출부. 삼킬 때 물렁입천장과 함께 올라가 코인두를 막는 것을 도움",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Uvula_목젖(구개수)/Uvula_목젖(구개수)_anterior.png",
+   "lateral": "06_내장기관/2D/Uvula_목젖(구개수)/Uvula_목젖(구개수)_lateral.png",
+   "posterior": "06_내장기관/2D/Uvula_목젖(구개수)/Uvula_목젖(구개수)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Uvula_목젖(구개수)/Uvula_목젖(구개수).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2762)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "testis",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Testis",
+   "ko": "고환",
+   "ko_old": "정소",
+   "display": "Testis_고환(정소)"
+  },
+  "side": "right",
+  "function": "정자와 남성호르몬(테스토스테론)을 만듦",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Testis_고환(정소)/Testis_고환(정소)_right_anterior.png",
+   "lateral": "06_내장기관/2D/Testis_고환(정소)/Testis_고환(정소)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Testis_고환(정소)/Testis_고환(정소)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3142)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "epididymis",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Epididymis",
+   "ko": "부고환",
+   "ko_old": "부정소",
+   "display": "Epididymis_부고환(부정소)"
+  },
+  "side": "right",
+  "function": "정자가 성숙하고 저장되는 곳",
+  "images_2d": {
+   "lateral": "06_내장기관/2D/Epididymis_부고환(부정소)/Epididymis_부고환(부정소)_right_lateral.png",
+   "posterior": "06_내장기관/2D/Epididymis_부고환(부정소)/Epididymis_부고환(부정소)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Epididymis_부고환(부정소)/Epididymis_부고환(부정소)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3141)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ductus_deferens",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Ductus deferens",
+   "ko": "정관",
+   "ko_old": "수정관",
+   "display": "Ductus deferens_정관(수정관)"
+  },
+  "side": "right",
+  "function": "정자를 부고환에서 사정관으로 운반",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Ductus deferens_정관(수정관)/Ductus deferens_정관(수정관)_right_anterior.png",
+   "lateral": "06_내장기관/2D/Ductus deferens_정관(수정관)/Ductus deferens_정관(수정관)_right_lateral.png",
+   "posterior": "06_내장기관/2D/Ductus deferens_정관(수정관)/Ductus deferens_정관(수정관)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Ductus deferens_정관(수정관)/Ductus deferens_정관(수정관)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3140)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "male_urethra",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Male urethra",
+   "ko": "남성 요도",
+   "ko_old": "남성 요도",
+   "display": "Male urethra_남성 요도"
+  },
+  "side": "whole",
+  "function": "소변과 정액이 몸 밖으로 나가는 관. 전립샘, 막, 해면체 부분으로 나뉨",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Male urethra_남성 요도/Male urethra_남성 요도_anterior.png",
+   "lateral": "06_내장기관/2D/Male urethra_남성 요도/Male urethra_남성 요도_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Male urethra_남성 요도/Male urethra_남성 요도.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3148)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pharynx",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Pharynx",
+   "ko": "인두",
+   "ko_old": "인두",
+   "display": "Pharynx_인두"
+  },
+  "side": "whole",
+  "function": "코안, 입안과 후두, 식도를 잇는 통로. 코인두, 입인두, 후두인두로 나뉨",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "벽을 이루는 인두수축근 그림은 02_근육에 있음",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "palatine_tonsil",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Palatine tonsil",
+   "ko": "입천장편도",
+   "ko_old": "구개편도",
+   "display": "Palatine tonsil_입천장편도(구개편도)"
+  },
+  "side": "whole",
+  "function": "입인두 옆벽의 림프조직. 입으로 들어온 병원체를 막음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "parathyroid_glands",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Parathyroid glands",
+   "ko": "부갑상샘",
+   "ko_old": "부갑상선",
+   "display": "Parathyroid glands_부갑상샘(부갑상선)"
+  },
+  "side": "whole",
+  "function": "갑상샘 뒤면의 작은 샘(보통 4개). 부갑상샘호르몬으로 혈액 칼슘을 높임",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "sigmoid_colon",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Sigmoid colon",
+   "ko": "구불창자",
+   "ko_old": "구불결장",
+   "display": "Sigmoid colon_구불창자(구불결장)"
+  },
+  "side": "whole",
+  "function": "내림창자와 곧창자를 잇는 S자 모양 큰창자",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "단독 그림은 없음. 큰창자 그림을 참고",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "anal_canal",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Anal canal",
+   "ko": "항문관",
+   "ko_old": "항문관",
+   "display": "Anal canal_항문관"
+  },
+  "side": "whole",
+  "function": "곧창자에서 항문까지의 큰창자 끝부분. 속·바깥항문조임근이 둘러쌈",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "left_lung",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Left lung",
+   "ko": "왼허파",
+   "ko_old": "좌폐",
+   "display": "Left lung_왼허파(좌폐)"
+  },
+  "side": "whole",
+  "function": "기체교환. 위엽과 아래엽으로 나뉘며 심장패임과 허파혀가 있음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "단독 그림은 없음. 허파 그림을 참고",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "penis",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Penis",
+   "ko": "음경",
+   "ko_old": "음경",
+   "display": "Penis_음경"
+  },
+  "side": "whole",
+  "function": "두 음경해면체와 요도해면체로 이루어진 남성 바깥생식기",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "female_urethra",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Female urethra",
+   "ko": "여성 요도",
+   "ko_old": "여성 요도",
+   "display": "Female urethra_여성 요도"
+  },
+  "side": "whole",
+  "function": "방광에서 몸 밖으로 소변을 내보내는 짧은 관(약 4 cm)",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "greater_omentum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Greater omentum",
+   "ko": "큰그물막",
+   "ko_old": "대망",
+   "display": "Greater omentum_큰그물막(대망)"
+  },
+  "side": "whole",
+  "function": "위의 큰굽이에서 앞치마처럼 늘어진 배막. 지방을 저장하고 염증 부위를 감쌈",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
  }
 ]

@@ -1,0 +1,28 @@
+Superior pharyngeal constrictor|Pterygoid hamulus; pterygomandibular raphe; mylohyoid line of mandible; side of tongue|날개갈고리, 날개아래턱솔기, 아래턱뼈 턱목뿔근선, 혀 옆면|Pharyngeal raphe; pharyngeal tubercle of occipital bone|인두솔기, 뒤통수뼈 인두결절|pharynx:constr|PHX:X
+Middle pharyngeal constrictor|Greater and lesser horns of hyoid bone; stylohyoid ligament|목뿔뼈 큰뿔과 작은뿔, 붓목뿔인대|Pharyngeal raphe|인두솔기|pharynx:constr|PHX:X
+Inferior pharyngeal constrictor|Oblique line of thyroid cartilage; side of cricoid cartilage|방패연골 빗선, 반지연골 옆면|Pharyngeal raphe|인두솔기|pharynx:constr|PHX:X
+Stylopharyngeus|Medial side of base of styloid process|붓돌기 뿌리 안쪽|Pharyngeal wall; posterior border of thyroid cartilage|인두벽, 방패연골 뒤모서리|pharynx:elev;larynx:elev|IX:IX
+Salpingopharyngeus|Cartilage of auditory tube|귀관연골|Blends with palatopharyngeus in pharyngeal wall|입천장인두근과 섞여 인두벽|pharynx:elev|PHX:X
+Palatopharyngeus|Soft palate|물렁입천장|Posterior border of thyroid cartilage; pharyngeal wall|방패연골 뒤모서리, 인두벽|pharynx:elev;softpal:dep|PHX:X
+Levator veli palatini|Petrous part of temporal bone; cartilage of auditory tube|관자뼈 바위부분, 귀관연골|Palatine aponeurosis|입천장널힘줄|softpal:elev|PHX:X
+Tensor veli palatini|Scaphoid fossa and spine of sphenoid bone; cartilage of auditory tube|나비뼈 배오목과 가시, 귀관연골|Palatine aponeurosis (around pterygoid hamulus)|날개갈고리를 돌아 입천장널힘줄|softpal:tense;tube:open|V3N:V3
+Cricothyroid|Anterior and lateral part of cricoid cartilage|반지연골 앞쪽과 가쪽|Inferior border and inferior horn of thyroid cartilage|방패연골 아래모서리와 아래뿔|vocal:tense|SLN:X
+Posterior cricoarytenoid|Posterior surface of lamina of cricoid cartilage|반지연골판 뒤면|Muscular process of arytenoid cartilage|모뿔연골 근육돌기|vocal:abd|RLN:X
+Lateral cricoarytenoid|Upper border of arch of cricoid cartilage|반지연골활 위모서리|Muscular process of arytenoid cartilage|모뿔연골 근육돌기|vocal:add|RLN:X
+Transverse arytenoid|Posterior surface of one arytenoid cartilage|한쪽 모뿔연골 뒤면|Posterior surface of opposite arytenoid cartilage|반대쪽 모뿔연골 뒤면|vocal:add|RLN:X
+Oblique arytenoid|Muscular process of arytenoid cartilage|모뿔연골 근육돌기|Apex of opposite arytenoid cartilage|반대쪽 모뿔연골 꼭대기|vocal:add;inlet:close|RLN:X
+Aryepiglotticus|Apex of arytenoid cartilage|모뿔연골 꼭대기|Margin of epiglottis|후두덮개 모서리|inlet:close|RLN:X
+Thyroarytenoid|Inner surface of angle of thyroid cartilage|방패연골각 안쪽면|Anterolateral surface of arytenoid cartilage|모뿔연골 앞가쪽면|vocal:relax,add|RLN:X
+Vocalis|Inner surface of angle of thyroid cartilage|방패연골각 안쪽면|Vocal process of arytenoid cartilage|모뿔연골 성대돌기|vocal:adj|RLN:X
+Rotatores cervicis|Articular processes of cervical vertebrae|목뼈 관절돌기|Lamina and base of spinous process 1–2 levels above|한두 분절 위 척추뼈고리판과 가시돌기 뿌리|neck:rotc,ext|DR:segmental
+Rotatores thoracis|Transverse processes of thoracic vertebrae|등뼈 가로돌기|Lamina and base of spinous process 1–2 levels above|한두 분절 위 척추뼈고리판과 가시돌기 뿌리|trunk:rotc,ext,stab|DR:segmental
+Rotatores lumborum|Mammillary processes of lumbar vertebrae|허리뼈 꼭지돌기|Lamina and base of spinous process 1–2 levels above|한두 분절 위 척추뼈고리판과 가시돌기 뿌리|trunk:rotc,ext,stab|DR:segmental
+Interspinales cervicis|Spinous processes of C3–T1|제3목뼈–제1등뼈 가시돌기|Spinous process of vertebra above|바로 위 척추뼈 가시돌기|neck:ext|DR:segmental
+Interspinales thoracis|Spinous processes of upper and lower thoracic vertebrae|위쪽과 아래쪽 등뼈 가시돌기|Spinous process of vertebra above|바로 위 척추뼈 가시돌기|trunk:ext|DR:segmental
+Interspinales lumborum|Spinous processes of lumbar vertebrae|허리뼈 가시돌기|Spinous process of vertebra above|바로 위 척추뼈 가시돌기|trunk:ext|DR:segmental
+Anterior cervical intertransversarii|Anterior tubercles of cervical transverse processes|목뼈 가로돌기 앞결절|Anterior tubercle of adjacent vertebra|이웃 목뼈 가로돌기 앞결절|neck:lfi|CVR:segmental
+Posterior cervical intertransversarii|Posterior tubercles of cervical transverse processes|목뼈 가로돌기 뒤결절|Posterior tubercle of adjacent vertebra|이웃 목뼈 가로돌기 뒤결절|neck:lfi|CVR:segmental
+Medial lumbar intertransversarii|Accessory processes of lumbar vertebrae|허리뼈 덧돌기|Mammillary process of adjacent vertebra|이웃 허리뼈 꼭지돌기|trunk:lfi,stab|DR:segmental
+Lateral lumbar intertransversarii|Transverse (costal) processes of lumbar vertebrae|허리뼈 갈비돌기(가로돌기)|Transverse (costal) process of adjacent vertebra|이웃 허리뼈 갈비돌기(가로돌기)|trunk:lfi,stab|LVR:segmental
+Levatores costarum|Transverse processes C7–T11|제7목뼈–제11등뼈 가로돌기|Rib below, between tubercle and angle|바로 아래 갈비뼈의 결절과 각 사이 바깥면|ribs:elev;trunk:lfi|DR:C8–T11
+Innermost intercostal|Inner surface of rib above, along costal groove|위 갈비뼈 안쪽면 갈비뼈고랑 부위|Upper border of rib below|아래 갈비뼈 위모서리|ribs:dep|IC:T1–T11

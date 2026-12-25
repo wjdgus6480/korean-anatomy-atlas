@@ -35,7 +35,7 @@ h1{font-size:21px;line-height:1.2;margin:0 0 12px;font-weight:700}
 .rh .sw,.it .sw{width:34px;height:20px;border-radius:10px}.rh .sw::after,.it .sw::after{width:14px;height:14px}.rh .sw[aria-checked=true]::after,.it .sw[aria-checked=true]::after{transform:translateX(14px)}.rh .sw[aria-checked=mixed]::after,.it .sw[aria-checked=mixed]::after{transform:translateX(7px)}
 .it{display:flex;align-items:center;padding-inline-start:26px;border-radius:6px}.it:hover{background:var(--pan2)}
 .it .pick{flex:1;padding:6px 6px;min-height:44px;line-height:1.3}.it .pick small{display:block;color:var(--dim);font-size:13px}
-.it.on{background:var(--acc);color:var(--accink)}.it.on .pick small{color:var(--accink)}.it.on .sw{background:#0b5f5a}
+.tx{color:var(--dim);font-size:13px;padding-inline-end:6px}.it.on .tx{color:var(--accink)}.it.on{background:var(--acc);color:var(--accink)}.it.on .pick small{color:var(--accink)}.it.on .sw{background:#0b5f5a}
 #stage{position:relative;min-height:0;background:radial-gradient(circle at 50% 38%,#3b4046,#1a1c1f 75%)}
 canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}canvas:active{cursor:grabbing}
 .bar{position:absolute;display:flex;gap:4px;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:4px}
@@ -75,7 +75,7 @@ const load=$('load');
 // ---------- 목록 ----------
 const st=a=>{let n=0;for(const g of a)n+=vis[g];return n===0?'false':n===a.length?'true':'mixed'};
 const sw=(k,v,n)=>`<button class="sw" role="switch" data-k="${k}" data-v="${v}" aria-label="${esc(n)} 켜기 또는 끄기"></button>`;
-const row=i=>`<div class="it" data-i="${i}"><button class="pick" data-p="${i}">${esc(I[i].ko)}<small>${esc(I[i].en)}${I[i].old&&I[i].old!==I[i].ko?' · '+esc(I[i].old):''}</small></button>${sw('i',i,I[i].ko)}</div>`;
+const row=i=>`<div class="it" data-i="${i}"><button class="pick" data-p="${i}">${esc(I[i].ko)}<small>${esc(I[i].en)}${I[i].old&&I[i].old!==I[i].ko?' · '+esc(I[i].old):''}</small></button>${I[i].no?'<small class="tx">글만</small>':sw('i',i,I[i].ko)}</div>`;
 const open=new Set();const R=[];L.forEach((l,k)=>{l.r=[];I.forEach((o,i)=>{if(o.l!==k)return;let r=l.r.find(r=>r.n===o.r);if(!r){r={n:o.r,i:[],k:R.length};l.r.push(r);R.push(r)}r.i.push(i)})});R.forEach(r=>r.g=[...new Set(r.i.flatMap(i=>own[i].length?own[i]:I[i].g))]);
 function tree(){const q=$('q').value.trim().toLowerCase().replace(/\s+/g,'');
  if(q){const h=I.map((o,i)=>i).filter(i=>(I[i].ko+'|'+I[i].old+'|'+I[i].en).toLowerCase().replace(/\s+/g,'').includes(q));$('tree').innerHTML=h.length?h.map(row).join(''):'<p style="padding:8px">찾는 구조가 없습니다. 다른 이름으로 찾아보세요.</p>'}
@@ -97,11 +97,11 @@ const VW={앞:[0,0],뒤:[Math.PI,0],오른쪽:[-Math.PI/2,0],왼쪽:[Math.PI/2,0
 const lk=(id,t)=>id in byId?`<button class="lk" data-g="${id}">${esc(t)}</button>`:esc(t);
 function info(){const f=$('info');if(!sel.length){f.classList.remove('open');return}const i=sel[0],o=I[i],d=o.d||{};let h=`<button id="x" aria-label="선택 해제">×</button><h2>${esc(o.ko)}</h2><p class="en">${esc(o.en)}${o.old&&o.old!==o.ko?`<br>구용어 ${esc(o.old)}`:''}</p>`;
  const li=(t,a)=>a?.length?`<h3>${t}</h3><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'',nm=a=>a?.map(([k,e])=>`${esc(k)} <small>${esc(e)}</small>`);
- if(d.f)h+=`<h3>하는 일</h3><p>${esc(d.f)}</p>`;h+=li('기시 (Origin)',nm(d.o))+li('정지 (Insertion)',nm(d.i))+li('작용 (Action)',nm(d.a))+li('신경 (Nerve)',d.n?.map(([id,k,r])=>lk(id,k)+(r?` <small>${esc(r)}</small>`:'')));
- if(d.r)h+=`<h3>신경뿌리</h3><p>${esc(d.r)}</p>`;if(d.p)h+=`<h3>신경얼기 위치</h3><p>${esc(d.p)}</p>`;h+=li('지배 근육',d.m?.map(([id,k])=>lk(id,k)));if(d.s)h+=`<h3>그 밖의 지배 영역</h3><p>${esc(d.s)}</p>`;
+ if(d.e)h+=`<h3>설명</h3><p>${esc(d.e)}</p>`;h+=li('관절하는 뼈',d.j?.map(esc))+li('표지점 (Landmarks)',nm(d.k));if(d.f)h+=`<h3>하는 일</h3><p>${esc(d.f)}</p>`;h+=li('기시 (Origin)',nm(d.o))+li('정지 (Insertion)',nm(d.i))+li('작용 (Action)',nm(d.a))+li('신경 (Nerve)',d.n?.map(([id,k,r])=>lk(id,k)+(r?` <small>${esc(r)}</small>`:'')));
+ if(d.r)h+=`<h3>신경뿌리</h3><p>${esc(d.r)}</p>`;if(d.p)h+=`<h3>신경얼기 또는 어미 신경</h3><p>${esc(d.p)}</p>`;h+=li('지배 근육',d.m?.map(([id,k])=>lk(id,k)));if(d.s)h+=`<h3>감각과 그 밖의 지배 영역</h3><p>${esc(d.s)}</p>`;
  const rel=[...(d.n||[]),...(d.m||[])].map(x=>x[0]).filter(x=>x in byId);if(rel.length)h+=`<div class="acts"><button class="b" id="rel">${d.n?'지배 신경':'지배 근육'}과 함께 보기</button></div>`;
- const s=new Set(o.g),up=I.map((_,k)=>k).filter(k=>k!==i&&I[k].g.length>o.g.length&&o.g.every(g=>I[k].g.includes(g)));if(up.length)h+=`<h3>포함된 구조</h3><div class="acts">${up.map(k=>`<button class="b" data-g="${I[k].id}">${esc(I[k].ko)}</button>`).join('')}</div>`;
- if(o.sch)h+=`<p class="warn">${o.l===2?'모식 경로입니다. 뼈와 근육 위치를 기준으로 그린 그림이며 실제 굵기와 가지 위치는 다를 수 있습니다.':'모식도입니다. 원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 그렸으며 실제 크기와 모양은 다를 수 있습니다.'}</p>`;if(d.t&&!(o.sch&&d.t.startsWith('원본 모델에 없어')&&!d.t.includes('남성')))h+=`<h3>비고</h3><p>${esc(d.t)}</p>`;
+ const up=!o.g.length?[]:I.map((_,k)=>k).filter(k=>k!==i&&I[k].g.length>o.g.length&&o.g.every(g=>I[k].g.includes(g)));if(up.length)h+=`<h3>포함된 구조</h3><div class="acts">${up.map(k=>`<button class="b" data-g="${I[k].id}">${esc(I[k].ko)}</button>`).join('')}</div>`;
+ if(o.no)h+='<p class="warn">그림과 3D 모형이 없어 글로만 정리한 항목입니다.</p>';if(o.sch)h+=`<p class="warn">${o.l===2?'모식 경로입니다. 뼈와 근육 위치를 기준으로 그린 그림이며 실제 굵기와 가지 위치는 다를 수 있습니다.':'모식도입니다. 원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 그렸으며 실제 크기와 모양은 다를 수 있습니다.'}</p>`;if(d.t&&!(o.sch&&d.t.startsWith('원본 모델에 없어')&&!d.t.includes('남성')))h+=`<h3>비고</h3><p>${esc(d.t)}</p>`;
  if(PICS&&d.g?.length)h+=`<h3>2D 그림</h3><div id="pics">${d.g.map(p=>{const u=p.split('/').map(encodeURIComponent).join('/');return `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="" onerror="const b=this.closest('#pics');this.parentNode.remove();if(b&&!b.children.length){b.previousElementSibling.remove();b.remove()}"></a>`}).join('')}</div>`;
  h+=`<p class="src">${esc(d.c||'')}<br>전문가 검수 전 자료입니다.</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
  f.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick([byId[b.dataset.g]],true))}
@@ -114,7 +114,7 @@ function to(o){if(o.y!==undefined){o.y=C.y+Math.atan2(Math.sin(o.y-C.y),Math.cos
 const box=a=>{const b=[1e9,1e9,1e9,-1e9,-1e9,-1e9];for(const i of a)for(const g of I[i].g)for(const m of G[g].m){const q=m.b;for(const mi of insts(g,1)){const x=mi?[-q[3],-q[0]]:[q[0],q[3]];b[0]=Math.min(b[0],x[0]);b[3]=Math.max(b[3],x[1]);for(const k of[1,2]){b[k]=Math.min(b[k],q[k]);b[k+3]=Math.max(b[k+3],q[k+3])}}}return b};
 const mid=b=>[(b[0]+b[3])/2,(b[1]+b[4])/2,(b[2]+b[5])/2];
 function focus(a){const b=box(a);if(b[0]>b[3])return;to({t:mid(b),d:Math.max(fit(b)*1.35,120)})}
-function view(v){const[y,p]=VW[v];const b=sel.length?box(sel):TOP;const o={y,p};const s=C.p;C.p=p;o.d=fit(b,y)*(sel.length?1.35:1);C.p=s;o.t=mid(b);to(o)}
+function view(v){const[y,p]=VW[v];const b=has()?box(sel):TOP;const o={y,p};const s=C.p;C.p=p;o.d=fit(b,y)*(has()?1.35:1);C.p=s;o.t=mid(b);to(o)}
 // 좌우 필터: 거울상(1)은 왼쪽
 const insts=(g,f)=>{const s=G[g].s,o=[];if(side==='B'||s==='M'||s===side)o.push(0);if(G[g].x&&side!=='R')o.push(1);if(f&&!o.length)o.push(0);return o};
 // ---------- WebGL ----------
@@ -148,12 +148,12 @@ function build(raw){const nv=M.reduce((a,m)=>a+m.v,0),nf=M.reduce((a,m)=>a+m.f,0
  const vao=gl.createVertexArray();gl.bindVertexArray(vao);[[pos,4,gl.UNSIGNED_SHORT],[nor,4,gl.BYTE],[fib,4,gl.SHORT]].forEach(([d,n,t],i)=>{gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,false,0,0)});gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);total=nf}
 function cam(){const cp=Math.cos(C.p),sp=Math.sin(C.p),sy=Math.sin(C.y),cy=Math.cos(C.y),f=[sy*cp,-cy*cp,sp],r=[cy,sy,0],u=[-sy*sp,cy*sp,cp],e=C.t.map((v,i)=>v+f[i]*C.d),n=Math.max(C.d-1100,C.d*.05,2),z=C.d+1900,k=1/Math.tan(FOV/2),a=cv.clientWidth/Math.max(1,cv.clientHeight),ox=inset()/cv.clientWidth,D=(x,y)=>x[0]*y[0]+x[1]*y[1]+x[2]*y[2],q=(z+n)/(n-z),w=2*z*n/(n-z);
  const row=[r,u,f].map(v=>[...v,-D(v,e)]),m=[row[0].map((v,i)=>v*k/a+row[2][i]*ox),row[1].map((v,i)=>v*k-row[2][i]*low()),row[2].map((v,i)=>v*q+(i===3?w:0)),row[2].map(v=>-v)],V=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)V[j*4+i]=m[i][j];return{V,e,r,u,f}}
-const shown=()=>{const S=new Set(sel.flatMap(i=>I[i].g)),a=[],b=[];G.forEach((g,i)=>{if(S.has(i))a.push(i);else if(vis[i]&&!(sel.length&&mode==='solo'))b.push(i)});return{a,b}};
+const has=()=>sel.some(i=>I[i].g.length);const shown=()=>{const S=new Set(sel.flatMap(i=>I[i].g)),a=[],b=[];G.forEach((g,i)=>{if(S.has(i))a.push(i);else if(vis[i]&&!(has()&&mode==='solo'))b.push(i)});return{a,b}};
 const lin=h=>[1,3,5].map(i=>(parseInt(h.slice(i,i+2),16)/255)**2.2),ACC=lin('#35d0c6');
 function pass(pr,list,fn,q){const u=pr.u;for(const g of list){const k=K[G[g].k];if(fn(g,k)===false)continue;for(const mi of insts(g))for(const m of G[g].m){gl.uniform4f(u.O,m.o[0],m.o[1],m.o[2],m.s);gl.uniform1f(u.X,mi?-1:1);if(q){const d=m.id*2+mi+1;gl.uniform3f(u.D,(d&255)/255,(d>>8&255)/255,(d>>16)/255)}gl.drawElements(gl.TRIANGLES,m.f*3,gl.UNSIGNED_INT,m.i0*4)}}}
 const LENS=g=>I[G[g].p].id==='lens',CLEAR=g=>I[G[g].p].id==='cornea';
 function render(){dirty=false;pickOK=false;const dpr=Math.min(devicePixelRatio||1,2),W=Math.round(cv.clientWidth*dpr),H=Math.round(cv.clientHeight*dpr);if(!W||!H)return;if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
- const c=cam(),pr=P.m,u=pr.u,{a,b}=shown(),gh=sel.length&&mode==='ghost';gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(16640);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.useProgram(pr.p);gl.uniformMatrix4fv(u.V,false,c.V);gl.uniform3fv(u.E,c.e);gl.uniform3fv(u.U,c.u);gl.uniform3fv(u.Rr,c.r);
+ const c=cam(),pr=P.m,u=pr.u,{a,b}=shown(),gh=has()&&mode==='ghost';gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(16640);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.useProgram(pr.p);gl.uniformMatrix4fv(u.V,false,c.V);gl.uniform3fv(u.E,c.e);gl.uniform3fv(u.U,c.u);gl.uniform3fv(u.Rr,c.r);
  const mat=al=>(g,k)=>{const dk=LENS(g)&&!(sel.length===1&&I[sel[0]].id==='lens');gl.uniform3fv(u.A,dk?[.012,.01,.01]:k[0]);gl.uniform3fv(u.B,dk?[.008,.006,.006]:k[1]);gl.uniform1i(u.T,G[g].k==='muscle'?1:0);gl.uniform1f(u.S,Math.min(1.6,Math.max(.1,G[g].z/170)));if(al!==null)gl.uniform4f(u.H,...al)},op=mat(null);
  const hl=mode==='mark'?.75:0;gl.uniform4f(u.H,...ACC,hl);pass(pr,a,op);gl.uniform4f(u.H,0,0,0,0);const cl=b.filter(CLEAR),so=gh?b:b.filter(g=>!CLEAR(g));
  if(!gh)pass(pr,so,op);

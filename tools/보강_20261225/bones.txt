@@ -1,0 +1,64 @@
+frontal_bone|이마와 눈확 지붕을 이루는 납작뼈|나비뼈, 벌집뼈, 마루뼈 2, 코뼈 2, 위턱뼈 2, 눈물뼈 2, 광대뼈 2|Frontal sinus/이마굴/전두동;Supraorbital margin/눈확위모서리/안와상연;Supraorbital foramen/눈확위구멍/안와상공;Glabella/미간/미간;Zygomatic process/광대돌기/관골돌기;Superciliary arch/눈썹활/미궁
+parietal_bone|머리뼈 지붕과 옆벽을 이루는 네모난 납작뼈|반대쪽 마루뼈, 뒤통수뼈, 이마뼈, 관자뼈, 나비뼈|Parietal tuber/마루뼈융기/두정결절;Superior temporal line/위관자선/상측두선;Inferior temporal line/아래관자선/하측두선;Groove for middle meningeal artery/중간뇌막동맥고랑/중경막동맥구
+temporal_bone|머리 옆면과 바닥에 있으며 귀의 기관을 담는 뼈|뒤통수뼈, 마루뼈, 나비뼈, 아래턱뼈, 광대뼈|Mastoid process/꼭지돌기/유양돌기;Styloid process/붓돌기/경상돌기;Zygomatic process/광대돌기/관골돌기;Mandibular fossa/턱관절오목/하악와;External acoustic opening/바깥귀구멍/외이공;Petrous part/바위부분/추체부;Stylomastoid foramen/붓꼭지구멍/경유돌공;Internal acoustic opening/속귀구멍/내이공
+occipital_bone|머리 뒤와 바닥을 이루며 척수가 지나는 큰구멍이 있는 뼈|마루뼈 2, 관자뼈 2, 나비뼈, 고리뼈|Foramen magnum/큰구멍/대후두공;Occipital condyle/뒤통수뼈관절융기/후두과;External occipital protuberance/바깥뒤통수뼈융기/외후두융기;Superior nuchal line/위목덜미선/상항선;Inferior nuchal line/아래목덜미선/하항선;Hypoglossal canal/혀밑신경관/설하신경관;Pharyngeal tubercle/인두결절/인두결절
+sphenoid_bone|머리뼈바닥 가운데에서 여러 머리뼈를 이어 주는 나비 모양 뼈|보습뼈, 벌집뼈, 이마뼈, 뒤통수뼈, 마루뼈 2, 관자뼈 2, 광대뼈 2, 입천장뼈 2|Sella turcica/안장/터키안;Greater wing/큰날개/대익;Lesser wing/작은날개/소익;Medial pterygoid plate/안쪽날개판/내측익돌판;Lateral pterygoid plate/가쪽날개판/외측익돌판;Optic canal/시각신경관/시신경관;Superior orbital fissure/위눈확틈새/상안와열;Foramen rotundum/원형구멍/정원공;Foramen ovale/타원구멍/난원공;Foramen spinosum/뇌막동맥구멍/극공
+ethmoid|두 눈확 사이에서 코안 위벽과 코사이막 위쪽을 이루는 가벼운 뼈|이마뼈, 나비뼈, 코뼈 2, 위턱뼈 2, 눈물뼈 2, 입천장뼈 2, 아래코선반 2, 보습뼈|Cribriform plate/체판/사판;Crista galli/볏돌기/계관;Perpendicular plate/수직판/수직판;Superior nasal concha/위코선반/상비갑개;Middle nasal concha/중간코선반/중비갑개;Ethmoidal cells/벌집굴/사골동
+vomer|코사이막의 아래뒤쪽을 이루는 얇은 뼈|나비뼈, 벌집뼈, 위턱뼈 2, 입천장뼈 2 (코사이막연골과도 닿음)|Ala of vomer/보습뼈날개/서골익
+mandible|아래 치아를 지탱하고 턱관절에서 움직이는 얼굴의 가장 큰 뼈|관자뼈 2|Body of mandible/아래턱뼈몸통/하악체;Ramus of mandible/아래턱뼈가지/하악지;Angle of mandible/턱뼈각/하악각;Condylar process/관절돌기/관절돌기;Coronoid process/근육돌기/근돌기;Mental foramen/턱끝구멍/이공;Mandibular foramen/턱뼈구멍/하악공;Mylohyoid line/턱목뿔근선/악설골근선;Mental protuberance/턱끝융기/이융기;Alveolar part/이틀부분/치조부
+maxilla|위 치아를 지탱하고 눈확 바닥, 코안 옆벽, 단단입천장을 이루는 뼈|이마뼈, 벌집뼈, 코뼈, 광대뼈, 눈물뼈, 아래코선반, 입천장뼈, 보습뼈, 반대쪽 위턱뼈|Maxillary sinus/위턱굴/상악동;Infraorbital foramen/눈확아래구멍/안와하공;Frontal process/이마돌기/전두돌기;Zygomatic process/광대돌기/관골돌기;Alveolar process/이틀돌기/치조돌기;Palatine process/입천장돌기/구개돌기;Maxillary tuberosity/위턱뼈융기/상악결절
+zygomatic_bone|뺨의 튀어나온 부분과 눈확 가쪽을 이루는 뼈|이마뼈, 나비뼈, 관자뼈, 위턱뼈|Frontal process/이마돌기/전두돌기;Temporal process/관자돌기/측두돌기;Zygomaticofacial foramen/광대얼굴구멍/관골안면공
+nasal_bone|콧등 위쪽을 이루는 작은 뼈|이마뼈, 벌집뼈, 반대쪽 코뼈, 위턱뼈|Ethmoidal groove/벌집뼈고랑/사골구
+lacrimal_bone|눈확 안쪽벽 앞부분의 가장 작고 얇은 얼굴뼈|이마뼈, 벌집뼈, 위턱뼈, 아래코선반|Posterior lacrimal crest/뒤눈물능선/후누골릉;Lacrimal groove/눈물고랑/누골구
+palatine_bone|단단입천장 뒤쪽과 코안 옆벽 일부를 이루는 L자 모양 뼈|나비뼈, 벌집뼈, 위턱뼈, 아래코선반, 보습뼈, 반대쪽 입천장뼈|Horizontal plate/수평판/수평판;Perpendicular plate/수직판/수직판;Pyramidal process/피라미드돌기/추체돌기;Posterior nasal spine/뒤코가시/후비극;Greater palatine foramen/큰입천장구멍/대구개공
+inferior_nasal_concha|코안 옆벽 아래쪽에서 말려 있는 독립된 뼈|벌집뼈, 위턱뼈, 눈물뼈, 입천장뼈|Lacrimal process/눈물돌기/누골돌기;Maxillary process/위턱돌기/상악돌기
+hyoid_bone|다른 뼈와 관절하지 않고 목 앞쪽에 근육과 인대로 매달린 뼈|없음 (붓목뿔인대와 근육으로 매달림)|Body of hyoid bone/목뿔뼈몸통/설골체;Greater horn/큰뿔/대각;Lesser horn/작은뿔/소각
+c1_atlas|몸통과 가시돌기가 없는 고리 모양의 첫째 목뼈|뒤통수뼈, 중쇠뼈|Anterior arch/앞고리/전궁;Posterior arch/뒤고리/후궁;Lateral mass/가쪽덩이/외측괴;Superior articular facet/위관절면/상관절와;Transverse foramen/가로구멍/횡돌공;Groove for vertebral artery/척추동맥고랑/추골동맥구
+c2_axis|치아돌기를 축으로 고리뼈가 돌게 하는 둘째 목뼈|고리뼈, 셋째목뼈|Dens/치아돌기/치돌기;Spinous process/가시돌기/극돌기;Transverse foramen/가로구멍/횡돌공;Superior articular facet/위관절면/상관절와
+@C|작은 몸통과 가로구멍이 있는 전형적인 목뼈|위아래 목뼈|Vertebral body/척추뼈몸통/추체;Transverse foramen/가로구멍/횡돌공;Anterior tubercle of transverse process/가로돌기 앞결절/횡돌기 전결절;Posterior tubercle of transverse process/가로돌기 뒤결절/횡돌기 후결절;Uncinate process/갈고리돌기/구상돌기;Bifid spinous process/갈라진 가시돌기/이분극돌기
+c7_vertebra|긴 가시돌기가 피부 아래에서 만져지는 솟을뼈|여섯째목뼈, 첫째등뼈|Long spinous process/긴 가시돌기/장극돌기;Transverse process/가로돌기/횡돌기;Transverse foramen/가로구멍/횡돌공
+@T|갈비뼈와 관절하는 등뼈|위아래 척추뼈, 갈비뼈|Vertebral body/척추뼈몸통/추체;Costal facet/갈비오목/늑골와;Transverse process/가로돌기/횡돌기;Transverse costal facet/가로돌기갈비오목/횡돌늑골와;Spinous process/가시돌기/극돌기;Lamina of vertebral arch/척추뼈고리판/추궁판
+@L|큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈|위아래 척추뼈|Vertebral body/척추뼈몸통/추체;Costal process/갈비돌기/늑골돌기;Mammillary process/꼭지돌기/유두돌기;Accessory process/덧돌기/부돌기;Spinous process/가시돌기/극돌기;Pedicle of vertebral arch/척추뼈고리뿌리/추궁근
+sacrum|다섯 엉치척추뼈가 붙어 골반 뒤벽을 이루는 뼈|다섯째허리뼈, 꼬리뼈, 볼기뼈 2|Base of sacrum/엉치뼈바닥/천골저;Promontory/엉치뼈곶/갑각;Auricular surface/귓바퀴면/이상면;Anterior sacral foramina/앞엉치뼈구멍/전천골공;Posterior sacral foramina/뒤엉치뼈구멍/후천골공;Median sacral crest/정중엉치뼈능선/정중천골릉;Sacral hiatus/엉치뼈틈새/천골열공
+manubrium_of_sternum|복장뼈의 위쪽 부분|빗장뼈 2, 첫째·둘째갈비연골, 복장뼈몸통|Jugular notch/목아래패임/경절흔;Clavicular notch/빗장패임/쇄골절흔;Sternal angle/복장뼈각/흉골각
+body_of_sternum|가슴우리 앞벽 가운데의 긴 부분|복장뼈자루, 칼돌기, 둘째–일곱째갈비연골|Costal notches/갈비패임/늑골절흔;Sternal angle/복장뼈각/흉골각
+xiphoid_process|복장뼈 아래 끝의 작은 돌기로 나이가 들며 뼈가 됨|복장뼈몸통, 일곱째갈비연골(일부)|Xiphisternal joint/칼몸통결합/검흉결합
+rib_01|가장 짧고 넓으며 굽이가 큰 참갈비뼈|첫째등뼈, 첫째갈비연골|Scalene tubercle/앞목갈비근결절/전사각근결절;Groove for subclavian artery/빗장밑동맥고랑/쇄골하동맥구;Groove for subclavian vein/빗장밑정맥고랑/쇄골하정맥구;Head of rib/갈비뼈머리/늑골두;Tubercle of rib/갈비뼈결절/늑골결절
+@R|척추에서 가슴우리 옆벽을 둘러싸는 굽은 뼈|등뼈, 갈비연골|Head of rib/갈비뼈머리/늑골두;Neck of rib/갈비뼈목/늑골경;Tubercle of rib/갈비뼈결절/늑골결절;Angle of rib/갈비뼈각/늑골각;Costal groove/갈비뼈고랑/늑골구
+@F|앞쪽 끝이 복장뼈에 이어지지 않는 뜬갈비뼈|등뼈|Head of rib/갈비뼈머리/늑골두
+clavicle|팔을 몸통뼈대에 이어 주는 S자 모양 뼈|복장뼈, 첫째갈비연골, 어깨뼈봉우리|Sternal end/복장끝/흉골단;Acromial end/봉우리끝/견봉단;Conoid tubercle/원뿔인대결절/원추인대결절;Trapezoid line/마름모인대선/능형인대선;Subclavian groove/빗장밑근고랑/쇄골하근구
+scapula|가슴우리 뒤에 놓여 위팔뼈머리를 받는 세모난 납작뼈|위팔뼈, 빗장뼈|Glenoid cavity/접시오목/관절와;Superior angle/위각/상각;Inferior angle/아래각/하각;Medial border/안쪽모서리/내측연;Infraglenoid tubercle/오목아래결절/관절하결절;Suprascapular notch/어깨뼈패임/견갑절흔
+humerus|어깨에서 팔꿉까지 이어지는 위팔의 긴뼈|어깨뼈, 노뼈, 자뼈|Head of humerus/위팔뼈머리/상완골두;Anatomical neck/해부목/해부경;Surgical neck/외과목/외과경;Greater tubercle/큰결절/대결절;Lesser tubercle/작은결절/소결절;Intertubercular sulcus/결절사이고랑/결절간구;Deltoid tuberosity/세모근거친면/삼각근조면;Radial groove/노신경고랑/요골신경구;Medial epicondyle/안쪽위관절융기/내측상과;Lateral epicondyle/가쪽위관절융기/외측상과;Capitulum/작은머리/소두;Trochlea/도르래/활차;Olecranon fossa/팔꿈치오목/주두와
+radius|아래팔 엄지 쪽에서 엎침과 뒤침 때 자뼈 둘레를 도는 뼈|위팔뼈, 자뼈, 손배뼈, 반달뼈|Head of radius/노뼈머리/요골두;Neck of radius/노뼈목/요골경;Radial tuberosity/노뼈거친면/요골조면;Styloid process/붓돌기/경상돌기;Dorsal tubercle/등쪽결절/배측결절;Ulnar notch/자패임/척골절흔
+ulna|아래팔 새끼손가락 쪽에서 팔꿉관절의 경첩을 이루는 뼈|위팔뼈, 노뼈|Olecranon/팔꿈치머리/주두;Coronoid process/갈고리돌기/구상돌기;Trochlear notch/도르래패임/활차절흔;Radial notch/노패임/요골절흔;Ulnar tuberosity/자뼈거친면/척골조면;Head of ulna/자뼈머리/척골두;Styloid process/붓돌기/경상돌기
+scaphoid|손목뼈 가운데 가장 잘 부러지는 몸쪽 줄의 뼈|노뼈, 반달뼈, 알머리뼈, 큰마름뼈, 작은마름뼈|Tubercle of scaphoid/손배뼈결절/주상골결절;Waist of scaphoid/손배뼈허리/주상골요부
+lunate|몸쪽 줄 가운데의 반달 모양 손목뼈|노뼈, 손배뼈, 세모뼈, 알머리뼈, 갈고리뼈|Radial articular surface/노뼈쪽 관절면/요골측 관절면
+triquetral|몸쪽 줄 자쪽의 피라미드 모양 손목뼈|반달뼈, 콩알뼈, 갈고리뼈 (관절원반을 사이에 두고 자뼈와 마주함)|Facet for pisiform/콩알뼈관절면/두상골관절면
+pisiform|자쪽손목굽힘근 힘줄 속에 있는 콩 모양 종자뼈|세모뼈|Facet for triquetral/세모뼈관절면/삼각골관절면
+trapezium|엄지의 안장관절을 이루는 먼쪽 줄의 손목뼈|손배뼈, 작은마름뼈, 첫째·둘째손허리뼈|Tubercle of trapezium/큰마름뼈결절/대능형골결절;Groove for flexor carpi radialis/노쪽손목굽힘근고랑/요측수근굴근구
+trapezoid|둘째손허리뼈를 받치는 쐐기 모양 손목뼈|손배뼈, 큰마름뼈, 알머리뼈, 둘째손허리뼈|Facet for second metacarpal/둘째손허리뼈관절면/제2중수골관절면
+capitate|손목 가운데에 있는 가장 큰 손목뼈|손배뼈, 반달뼈, 작은마름뼈, 갈고리뼈, 둘째–넷째손허리뼈|Head of capitate/알머리뼈머리/유두골두
+hamate|손바닥 쪽으로 갈고리가 나온 먼쪽 줄 자쪽의 손목뼈|반달뼈, 세모뼈, 알머리뼈, 넷째·다섯째손허리뼈|Hook of hamate/갈고리뼈갈고리/유구골구
+metacarpal_1|엄지의 짧고 굵은 손허리뼈|큰마름뼈, 엄지 첫마디뼈|@MC
+metacarpal_2|집게손가락 쪽의 가장 긴 손허리뼈|큰마름뼈, 작은마름뼈, 알머리뼈, 셋째손허리뼈, 집게손가락 첫마디뼈|@MC
+metacarpal_3|바닥 등쪽에 붓돌기가 있는 가운데 손허리뼈|알머리뼈, 둘째·넷째손허리뼈, 가운뎃손가락 첫마디뼈|Styloid process/붓돌기/경상돌기;@MC
+metacarpal_4|반지손가락 쪽 손허리뼈|알머리뼈, 갈고리뼈, 셋째·다섯째손허리뼈, 반지손가락 첫마디뼈|@MC
+metacarpal_5|새끼손가락 쪽 손허리뼈|갈고리뼈, 넷째손허리뼈, 새끼손가락 첫마디뼈|@MC
+hip_bone|엉덩뼈, 궁둥뼈, 두덩뼈가 절구에서 붙어 골반을 이루는 뼈|엉치뼈, 넙다리뼈, 반대쪽 볼기뼈|Iliac crest/엉덩뼈능선/장골릉;Anterior superior iliac spine/위앞엉덩뼈가시/전상장골극;Anterior inferior iliac spine/아래앞엉덩뼈가시/전하장골극;Posterior superior iliac spine/위뒤엉덩뼈가시/후상장골극;Acetabulum/절구/관골구;Ischial tuberosity/궁둥뼈결절/좌골결절;Ischial spine/궁둥뼈가시/좌골극;Greater sciatic notch/큰궁둥패임/대좌골절흔;Pubic symphysis/두덩결합/치골결합;Pubic tubercle/두덩뼈결절/치골결절;Obturator foramen/폐쇄구멍/폐쇄공
+femur|몸에서 가장 길고 튼튼한 넙다리의 뼈|볼기뼈, 무릎뼈, 정강뼈|Head of femur/넙다리뼈머리/대퇴골두;Neck of femur/넙다리뼈목/대퇴골경;Greater trochanter/큰돌기/대전자;Lesser trochanter/작은돌기/소전자;Intertrochanteric line/돌기사이선/전자간선;Gluteal tuberosity/볼기근거친면/둔근조면;Linea aspera/거친선/조선;Adductor tubercle/모음근결절/내전근결절;Medial condyle/안쪽관절융기/내측과;Lateral condyle/가쪽관절융기/외측과;Intercondylar fossa/융기사이오목/과간와
+patella|넙다리네갈래근 힘줄 속에 있는 가장 큰 종자뼈|넙다리뼈|Base of patella/무릎뼈바닥/슬개골저;Apex of patella/무릎뼈끝/슬개골첨;Articular surface/관절면/관절면
+tibia|체중을 발목으로 전하는 종아리 안쪽의 굵은 뼈|넙다리뼈, 종아리뼈, 목말뼈|Medial condyle/안쪽관절융기/내측과;Lateral condyle/가쪽관절융기/외측과;Intercondylar eminence/융기사이융기/과간융기;Tibial tuberosity/정강뼈거친면/경골조면;Anterior border/앞모서리/전연;Soleal line/가자미근선/가자미근선;Medial malleolus/안쪽복사/내과;Fibular notch/종아리패임/비골절흔
+fibula|근육이 붙고 발목 가쪽을 안정시키는 종아리 가쪽의 가는 뼈|정강뼈, 목말뼈|Head of fibula/종아리뼈머리/비골두;Neck of fibula/종아리뼈목/비골경;Lateral malleolus/가쪽복사/외과;Malleolar fossa/가쪽복사오목/외과와
+talus|근육이 붙지 않고 발목관절을 이루는 뼈|정강뼈, 종아리뼈, 발꿈치뼈, 발배뼈|Trochlea of talus/목말뼈도르래/거골활차;Head of talus/목말뼈머리/거골두;Neck of talus/목말뼈목/거골경;Sulcus tali/목말뼈고랑/거골구
+calcaneus|발꿈치를 이루는 가장 큰 발목뼈|목말뼈, 입방뼈|Calcaneal tuberosity/발꿈치뼈융기/종골융기;Sustentaculum tali/목말받침돌기/재거돌기;Medial process/안쪽돌기/내측돌기;Lateral process/가쪽돌기/외측돌기
+navicular|안쪽세로발활의 정점에 있는 배 모양 뼈|목말뼈, 쐐기뼈 3 (때로 입방뼈)|Tuberosity of navicular/발배뼈거친면/주상골조면
+cuboid|발 가쪽의 입방 모양 발목뼈|발꿈치뼈, 가쪽쐐기뼈, 넷째·다섯째발허리뼈 (때로 발배뼈)|Groove for fibularis longus tendon/긴종아리근힘줄고랑/장비골근건구;Tuberosity of cuboid/입방뼈거친면/입방골조면
+medial_cuneiform|쐐기뼈 가운데 가장 큰 뼈|발배뼈, 중간쐐기뼈, 첫째·둘째발허리뼈|Facet for first metatarsal/첫째발허리뼈관절면/제1중족골관절면
+intermediate_cuneiform|쐐기뼈 가운데 가장 작은 뼈|발배뼈, 안쪽·가쪽쐐기뼈, 둘째발허리뼈|Facet for second metatarsal/둘째발허리뼈관절면/제2중족골관절면
+lateral_cuneiform|발등 가운데의 쐐기뼈|발배뼈, 중간쐐기뼈, 입방뼈, 둘째–넷째발허리뼈|Facet for third metatarsal/셋째발허리뼈관절면/제3중족골관절면
+sesamoid_bones_of_foot|짧은엄지굽힘근 힘줄 속에서 첫째발허리뼈머리 밑에 놓인 작은 종자뼈|첫째발허리뼈머리|Medial sesamoid/안쪽종자뼈/내측종자골;Lateral sesamoid/가쪽종자뼈/외측종자골
+metatarsal_1|가장 짧고 굵으며 걸을 때 체중을 많이 받는 발허리뼈|안쪽쐐기뼈, 엄지발가락 첫마디뼈, 종자뼈|@MT
+metatarsal_2|바닥이 세 쐐기뼈 사이에 끼인 가장 긴 발허리뼈|쐐기뼈 3, 셋째발허리뼈, 둘째발가락 첫마디뼈|@MT
+metatarsal_3|가운데 발허리뼈|가쪽쐐기뼈, 둘째·넷째발허리뼈, 셋째발가락 첫마디뼈|@MT
+metatarsal_4|넷째발가락 쪽 발허리뼈|입방뼈, 가쪽쐐기뼈, 셋째·다섯째발허리뼈, 넷째발가락 첫마디뼈|@MT
+metatarsal_5|바닥 가쪽에 큰 거친면이 있는 발허리뼈|입방뼈, 넷째발허리뼈, 새끼발가락 첫마디뼈|Tuberosity of fifth metatarsal/다섯째발허리뼈거친면/제5중족골조면;@MT

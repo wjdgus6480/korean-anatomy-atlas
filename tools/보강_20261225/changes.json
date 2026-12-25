@@ -1,0 +1,210 @@
+[
+ {
+  "id": "flexor_digitorum_profundus",
+  "name": "Flexor digitorum profundus_깊은손가락굽힘근(심지굴근)",
+  "field": "action",
+  "why": "OpenStax와 Gray: 손가락 전체를 굽히는데 몸쪽손가락뼈사이관절이 빠져 있었음",
+  "before": "[{\"en\": \"Distal interphalangeal flexion\", \"ko\": \"먼쪽손가락뼈사이관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Distal interphalangeal flexion_먼쪽손가락뼈사이관절 굽힘(굴곡)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}, {\"en\": \"Wrist flexion\", \"ko\": \"손목 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Wrist flexion_손목 굽힘(굴곡)\"}]",
+  "after": "[{\"en\": \"Distal interphalangeal flexion\", \"ko\": \"먼쪽손가락뼈사이관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Distal interphalangeal flexion_먼쪽손가락뼈사이관절 굽힘(굴곡)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}, {\"en\": \"Wrist flexion\", \"ko\": \"손목 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Wrist flexion_손목 굽힘(굴곡)\"}, {\"en\": \"Proximal interphalangeal flexion\", \"ko\": \"몸쪽손가락뼈사이관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Proximal interphalangeal flexion_몸쪽손가락뼈사이관절 굽힘(굴곡)\"}]"
+ },
+ {
+  "id": "palmar_interossei",
+  "name": "Palmar interossei_바닥쪽뼈사이근(장측골간근)",
+  "field": "action",
+  "why": "OpenStax: 손가락뼈사이관절 폄이 빠져 있었음(폄근널힘줄에 정지)",
+  "before": "[{\"en\": \"Finger adduction\", \"ko\": \"손가락 모음\", \"ko_old\": \"내전\", \"display\": \"Finger adduction_손가락 모음(내전)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}]",
+  "after": "[{\"en\": \"Finger adduction\", \"ko\": \"손가락 모음\", \"ko_old\": \"내전\", \"display\": \"Finger adduction_손가락 모음(내전)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}, {\"en\": \"Interphalangeal extension\", \"ko\": \"가락뼈사이관절 폄\", \"ko_old\": \"신전\", \"display\": \"Interphalangeal extension_가락뼈사이관절 폄(신전)\"}]"
+ },
+ {
+  "id": "dorsal_interossei_hand",
+  "name": "Dorsal interossei (hand)_등쪽뼈사이근(배측골간근)",
+  "field": "action",
+  "why": "OpenStax: 손가락뼈사이관절 폄이 빠져 있었음(폄근널힘줄에 정지)",
+  "before": "[{\"en\": \"Finger abduction\", \"ko\": \"손가락 벌림\", \"ko_old\": \"외전\", \"display\": \"Finger abduction_손가락 벌림(외전)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}]",
+  "after": "[{\"en\": \"Finger abduction\", \"ko\": \"손가락 벌림\", \"ko_old\": \"외전\", \"display\": \"Finger abduction_손가락 벌림(외전)\"}, {\"en\": \"Metacarpophalangeal flexion\", \"ko\": \"손허리손가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metacarpophalangeal flexion_손허리손가락관절 굽힘(굴곡)\"}, {\"en\": \"Interphalangeal extension\", \"ko\": \"가락뼈사이관절 폄\", \"ko_old\": \"신전\", \"display\": \"Interphalangeal extension_가락뼈사이관절 폄(신전)\"}]"
+ },
+ {
+  "id": "plantar_interossei",
+  "name": "Plantar interossei_바닥쪽뼈사이근(척측골간근)",
+  "field": "action",
+  "why": "OpenStax: 발가락뼈사이관절 폄이 빠져 있었음",
+  "before": "[{\"en\": \"Toe adduction\", \"ko\": \"발가락 모음\", \"ko_old\": \"내전\", \"display\": \"Toe adduction_발가락 모음(내전)\"}, {\"en\": \"Metatarsophalangeal flexion\", \"ko\": \"발허리발가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)\"}]",
+  "after": "[{\"en\": \"Toe adduction\", \"ko\": \"발가락 모음\", \"ko_old\": \"내전\", \"display\": \"Toe adduction_발가락 모음(내전)\"}, {\"en\": \"Metatarsophalangeal flexion\", \"ko\": \"발허리발가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)\"}, {\"en\": \"Interphalangeal extension\", \"ko\": \"가락뼈사이관절 폄\", \"ko_old\": \"신전\", \"display\": \"Interphalangeal extension_가락뼈사이관절 폄(신전)\"}]"
+ },
+ {
+  "id": "dorsal_interossei_foot",
+  "name": "Dorsal interossei (foot)_발등쪽뼈사이근(족배측골간근)",
+  "field": "action",
+  "why": "OpenStax: 발가락뼈사이관절 폄이 빠져 있었음",
+  "before": "[{\"en\": \"Toe abduction\", \"ko\": \"발가락 벌림\", \"ko_old\": \"외전\", \"display\": \"Toe abduction_발가락 벌림(외전)\"}, {\"en\": \"Metatarsophalangeal flexion\", \"ko\": \"발허리발가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)\"}]",
+  "after": "[{\"en\": \"Toe abduction\", \"ko\": \"발가락 벌림\", \"ko_old\": \"외전\", \"display\": \"Toe abduction_발가락 벌림(외전)\"}, {\"en\": \"Metatarsophalangeal flexion\", \"ko\": \"발허리발가락관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Metatarsophalangeal flexion_발허리발가락관절 굽힘(굴곡)\"}, {\"en\": \"Interphalangeal extension\", \"ko\": \"가락뼈사이관절 폄\", \"ko_old\": \"신전\", \"display\": \"Interphalangeal extension_가락뼈사이관절 폄(신전)\"}]"
+ },
+ {
+  "id": "adductor_hallucis",
+  "name": "Adductor hallucis_엄지발가락모음근(족무지내전근)",
+  "field": "action",
+  "why": "OpenStax: 엄지발가락 굽힘을 함께 적음",
+  "before": "[{\"en\": \"Big toe adduction\", \"ko\": \"엄지발가락 모음\", \"ko_old\": \"내전\", \"display\": \"Big toe adduction_엄지발가락 모음(내전)\"}]",
+  "after": "[{\"en\": \"Big toe adduction\", \"ko\": \"엄지발가락 모음\", \"ko_old\": \"내전\", \"display\": \"Big toe adduction_엄지발가락 모음(내전)\"}, {\"en\": \"Big toe flexion\", \"ko\": \"엄지발가락 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Big toe flexion_엄지발가락 굽힘(굴곡)\"}]"
+ },
+ {
+  "id": "semispinalis_capitis",
+  "name": "Semispinalis capitis_머리반가시근(두반극근)",
+  "field": "action",
+  "why": "OpenStax: 한쪽만 쓰면 가쪽굽힘",
+  "before": "[{\"en\": \"Head extension\", \"ko\": \"머리 폄\", \"ko_old\": \"신전\", \"display\": \"Head extension_머리 폄(신전)\"}]",
+  "after": "[{\"en\": \"Head extension\", \"ko\": \"머리 폄\", \"ko_old\": \"신전\", \"display\": \"Head extension_머리 폄(신전)\"}, {\"en\": \"Head lateral flexion (same side)\", \"ko\": \"머리 같은쪽 가쪽굽힘\", \"ko_old\": \"동측 측굴\", \"display\": \"Head lateral flexion (same side)_머리 같은쪽 가쪽굽힘(동측 측굴)\"}]"
+ },
+ {
+  "id": "semispinalis_capitis",
+  "name": "Semispinalis capitis_머리반가시근(두반극근)",
+  "field": "note",
+  "why": "돌림 방향이 교재마다 달라 비고로 남김",
+  "before": "\"위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임\"",
+  "after": "\"위키백과는 신경을 큰뒤통수신경(greater occipital nerve)으로 적지만, 큰뒤통수신경은 둘째목신경 뒤가지임 / 한쪽만 쓸 때 머리를 돌리는 방향은 같은쪽 또는 반대쪽으로 교재마다 다름\""
+ },
+ {
+  "id": "tensor_fasciae_latae",
+  "name": "Tensor fasciae latae_넙다리근막긴장근(대퇴근막장근)",
+  "field": "action",
+  "why": "OpenStax: 엉덩정강띠를 당겨 무릎을 안정시킴",
+  "before": "[{\"en\": \"Hip flexion\", \"ko\": \"엉덩관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Hip flexion_엉덩관절 굽힘(굴곡)\"}, {\"en\": \"Hip abduction\", \"ko\": \"엉덩관절 벌림\", \"ko_old\": \"외전\", \"display\": \"Hip abduction_엉덩관절 벌림(외전)\"}, {\"en\": \"Hip medial rotation\", \"ko\": \"엉덩관절 안쪽돌림\", \"ko_old\": \"내회전\", \"display\": \"Hip medial rotation_엉덩관절 안쪽돌림(내회전)\"}]",
+  "after": "[{\"en\": \"Hip flexion\", \"ko\": \"엉덩관절 굽힘\", \"ko_old\": \"굴곡\", \"display\": \"Hip flexion_엉덩관절 굽힘(굴곡)\"}, {\"en\": \"Hip abduction\", \"ko\": \"엉덩관절 벌림\", \"ko_old\": \"외전\", \"display\": \"Hip abduction_엉덩관절 벌림(외전)\"}, {\"en\": \"Hip medial rotation\", \"ko\": \"엉덩관절 안쪽돌림\", \"ko_old\": \"내회전\", \"display\": \"Hip medial rotation_엉덩관절 안쪽돌림(내회전)\"}, {\"en\": \"Knee stabilization\", \"ko\": \"무릎 안정화\", \"ko_old\": \"안정화\", \"display\": \"Knee stabilization_무릎 안정화(안정화)\"}]"
+ },
+ {
+  "id": "psoas_major",
+  "name": "Psoas major_큰허리근(대요근)",
+  "field": "origin",
+  "why": "Gray: 가로돌기 기시는 허리뼈에만 있는데 T12까지 포함되어 있었음",
+  "before": "[{\"en\": \"Bodies and transverse processes T12–L5\", \"ko\": \"T12–L5 척추뼈몸통과 가로돌기\", \"ko_old\": \"T12–L5 추체와 횡돌기\", \"display\": \"Bodies and transverse processes T12–L5_T12–L5 척추뼈몸통과 가로돌기(T12–L5 추체와 횡돌기)\"}]",
+  "after": "[{\"en\": \"Bodies of T12–L5; intervertebral disks; transverse processes of L1–L5\", \"ko\": \"제12등뼈–제5허리뼈 몸통, 척추사이원반, 제1–5허리뼈 가로돌기\", \"ko_old\": \"제12흉추–제5요추 체부, 척추사이원반, 제1–5요추 횡돌기\", \"display\": \"Bodies of T12–L5; intervertebral disks; transverse processes of L1–L5_제12등뼈–제5허리뼈 몸통, 척추사이원반, 제1–5허리뼈 가로돌기(제12흉추–제5요추 체부, 척추사이원반, 제1–5요추 횡돌기)\"}]"
+ },
+ {
+  "id": "medial_pterygoid",
+  "name": "Medial pterygoid_안쪽날개근(내측익돌근)",
+  "field": "origin",
+  "why": "Gray: 입천장뼈 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Medial surface of lateral pterygoid plate; tuberosity of maxilla\", \"ko\": \"가쪽날개판 안쪽면, 위턱뼈융기\", \"ko_old\": \"외측익돌판 내측면, 상악결절\", \"display\": \"Medial surface of lateral pterygoid plate; tuberosity of maxilla_가쪽날개판 안쪽면, 위턱뼈융기(외측익돌판 내측면, 상악결절)\"}]",
+  "after": "[{\"en\": \"Medial surface of lateral pterygoid plate; pyramidal process of palatine bone; tuberosity of maxilla\", \"ko\": \"가쪽날개판 안쪽면, 입천장뼈 피라미드돌기, 위턱뼈융기\", \"ko_old\": \"외측익돌판 내측면, 입천장뼈 피라미드돌기, 상악결절\", \"display\": \"Medial surface of lateral pterygoid plate; pyramidal process of palatine bone; tuberosity of maxilla_가쪽날개판 안쪽면, 입천장뼈 피라미드돌기, 위턱뼈융기(외측익돌판 내측면, 입천장뼈 피라미드돌기, 상악결절)\"}]"
+ },
+ {
+  "id": "flexor_carpi_radialis",
+  "name": "Flexor carpi radialis_노쪽손목굽힘근(요측수근굴근)",
+  "field": "insertion",
+  "why": "Gray: 셋째손허리뼈로도 힘줄 가닥을 보냄",
+  "before": "[{\"en\": \"Base of second metacarpal\", \"ko\": \"둘째손허리뼈 바닥\", \"ko_old\": \"둘째중수골 저\", \"display\": \"Base of second metacarpal_둘째손허리뼈 바닥(둘째중수골 저)\"}]",
+  "after": "[{\"en\": \"Bases of second and third metacarpals\", \"ko\": \"둘째와 셋째손허리뼈 바닥\", \"ko_old\": \"둘째와 셋째중수골 저\", \"display\": \"Bases of second and third metacarpals_둘째와 셋째손허리뼈 바닥(둘째와 셋째중수골 저)\"}]"
+ },
+ {
+  "id": "flexor_carpi_radialis",
+  "name": "Flexor carpi radialis_노쪽손목굽힘근(요측수근굴근)",
+  "field": "note",
+  "why": "정지를 고치며 비고도 맞춤",
+  "before": "\"정지: 셋째손허리뼈 바닥을 함께 적는 자료도 있음\"",
+  "after": "\"셋째손허리뼈 정지를 빼고 적는 교재도 있음\""
+ },
+ {
+  "id": "tibialis_anterior",
+  "name": "Tibialis anterior_앞정강근(전경골근)",
+  "field": "origin",
+  "why": "Gray와 OpenStax: 뼈사이막 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Lateral condyle and upper lateral surface of tibia\", \"ko\": \"정강뼈 가쪽관절융기와 위가쪽면\", \"ko_old\": \"경골 외측과와 상외측면\", \"display\": \"Lateral condyle and upper lateral surface of tibia_정강뼈 가쪽관절융기와 위가쪽면(경골 외측과와 상외측면)\"}]",
+  "after": "[{\"en\": \"Lateral condyle and upper lateral surface of tibia; interosseous membrane\", \"ko\": \"정강뼈 가쪽관절융기와 가쪽면 위쪽, 뼈사이막\", \"ko_old\": \"경골 외측과와 외측면 상부, 골간막\", \"display\": \"Lateral condyle and upper lateral surface of tibia; interosseous membrane_정강뼈 가쪽관절융기와 가쪽면 위쪽, 뼈사이막(경골 외측과와 외측면 상부, 골간막)\"}]"
+ },
+ {
+  "id": "extensor_digitorum_longus",
+  "name": "Extensor digitorum longus_긴발가락폄근(장족지신근)",
+  "field": "origin",
+  "why": "Gray와 OpenStax: 뼈사이막 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Lateral condyle of tibia; anterior surface of fibula\", \"ko\": \"정강뼈 가쪽관절융기, 종아리뼈 앞면\", \"ko_old\": \"경골 외측과, 비골 전면\", \"display\": \"Lateral condyle of tibia; anterior surface of fibula_정강뼈 가쪽관절융기, 종아리뼈 앞면(경골 외측과, 비골 전면)\"}]",
+  "after": "[{\"en\": \"Lateral condyle of tibia; upper anterior surface of fibula; interosseous membrane\", \"ko\": \"정강뼈 가쪽관절융기, 종아리뼈 앞면 위쪽, 뼈사이막\", \"ko_old\": \"경골 외측과, 비골 전면 상부, 골간막\", \"display\": \"Lateral condyle of tibia; upper anterior surface of fibula; interosseous membrane_정강뼈 가쪽관절융기, 종아리뼈 앞면 위쪽, 뼈사이막(경골 외측과, 비골 전면 상부, 골간막)\"}]"
+ },
+ {
+  "id": "flexor_hallucis_longus",
+  "name": "Flexor hallucis longus_긴엄지발가락굽힘근(장족무지굴근)",
+  "field": "origin",
+  "why": "Gray와 OpenStax: 뼈사이막 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Lower posterior surface of fibula\", \"ko\": \"종아리뼈 뒤면 아래쪽\", \"ko_old\": \"비골 후면 하부\", \"display\": \"Lower posterior surface of fibula_종아리뼈 뒤면 아래쪽(비골 후면 하부)\"}]",
+  "after": "[{\"en\": \"Lower two-thirds of posterior surface of fibula; interosseous membrane\", \"ko\": \"종아리뼈 뒤면 아래 2/3, 뼈사이막\", \"ko_old\": \"비골 후면 아래 2/3, 골간막\", \"display\": \"Lower two-thirds of posterior surface of fibula; interosseous membrane_종아리뼈 뒤면 아래 2/3, 뼈사이막(비골 후면 아래 2/3, 골간막)\"}]"
+ },
+ {
+  "id": "soleus",
+  "name": "Soleus_가자미근(넙치근)",
+  "field": "origin",
+  "why": "Gray: 종아리뼈몸통과 정강뼈 안쪽모서리 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Posterior head of fibula; soleal line of tibia\", \"ko\": \"종아리뼈머리 뒤쪽, 정강뼈 가자미근선\", \"ko_old\": \"비골두 후방부, 경골 가자미근선\", \"display\": \"Posterior head of fibula; soleal line of tibia_종아리뼈머리 뒤쪽, 정강뼈 가자미근선(비골두 후방부, 경골 가자미근선)\"}]",
+  "after": "[{\"en\": \"Posterior head and upper shaft of fibula; soleal line and medial border of tibia\", \"ko\": \"종아리뼈머리와 몸통 위쪽 뒤면, 정강뼈 가자미근선과 안쪽모서리\", \"ko_old\": \"비골두와 체부 상부 후면, 경골 가자미근선과 내측연\", \"display\": \"Posterior head and upper shaft of fibula; soleal line and medial border of tibia_종아리뼈머리와 몸통 위쪽 뒤면, 정강뼈 가자미근선과 안쪽모서리(비골두와 체부 상부 후면, 경골 가자미근선과 내측연)\"}]"
+ },
+ {
+  "id": "adductor_hallucis",
+  "name": "Adductor hallucis_엄지발가락모음근(족무지내전근)",
+  "field": "origin",
+  "why": "Gray와 OpenStax: 두 갈래를 나누고 힘줄집 기시를 더함",
+  "before": "[{\"en\": \"Bases of metatarsals 2–4; plantar ligaments of MTP joints 3–5\", \"ko\": \"제2–4발허리뼈 바닥, 제3–5발허리발가락관절 바닥쪽인대\", \"ko_old\": \"제2–4중족골 저, 제3–5중족지절관절 저측인대\", \"display\": \"Bases of metatarsals 2–4; plantar ligaments of MTP joints 3–5_제2–4발허리뼈 바닥, 제3–5발허리발가락관절 바닥쪽인대(제2–4중족골 저, 제3–5중족지절관절 저측인대)\"}]",
+  "after": "[{\"en\": \"Oblique head: bases of metatarsals 2–4 and sheath of fibularis longus tendon; transverse head: plantar ligaments of MTP joints 3–5\", \"ko\": \"빗갈래: 둘째–넷째발허리뼈 바닥과 긴종아리근 힘줄집, 가로갈래: 셋째–다섯째발허리발가락관절 바닥쪽인대\", \"ko_old\": \"빗갈래: 둘째–넷째중족골 저와 긴종아리근 건집, 가로갈래: 셋째–다섯째중족지절관절 저측인대\", \"display\": \"Oblique head: bases of metatarsals 2–4 and sheath of fibularis longus tendon; transverse head: plantar ligaments of MTP joints 3–5_빗갈래: 둘째–넷째발허리뼈 바닥과 긴종아리근 힘줄집, 가로갈래: 셋째–다섯째발허리발가락관절 바닥쪽인대(빗갈래: 둘째–넷째중족골 저와 긴종아리근 건집, 가로갈래: 셋째–다섯째중족지절관절 저측인대)\"}]"
+ },
+ {
+  "id": "popliteus",
+  "name": "Popliteus_오금근(슬와근)",
+  "field": "origin",
+  "why": "OpenStax: 가쪽반달 기시가 빠져 있었음",
+  "before": "[{\"en\": \"Lateral condyle of femur\", \"ko\": \"넙다리뼈 가쪽관절융기\", \"ko_old\": \"대퇴골 외측과\", \"display\": \"Lateral condyle of femur_넙다리뼈 가쪽관절융기(대퇴골 외측과)\"}]",
+  "after": "[{\"en\": \"Lateral condyle of femur; lateral meniscus\", \"ko\": \"넙다리뼈 가쪽관절융기, 가쪽반달\", \"ko_old\": \"대퇴골 외측과, 외측반달\", \"display\": \"Lateral condyle of femur; lateral meniscus_넙다리뼈 가쪽관절융기, 가쪽반달(대퇴골 외측과, 외측반달)\"}]"
+ },
+ {
+  "id": "popliteus",
+  "name": "Popliteus_오금근(슬와근)",
+  "field": "note",
+  "why": "무릎 잠김 풀기 설명이 없었음",
+  "before": "\"\"",
+  "after": "\"편 무릎을 굽히기 시작할 때 잠김을 풂. 발이 고정된 상태에서는 넙다리뼈를 가쪽으로 돌림\""
+ },
+ {
+  "id": "fibularis_brevis",
+  "name": "Fibularis brevis_짧은종아리근(단비골근)",
+  "field": "origin",
+  "why": "Gray: 범위를 분명히 적음",
+  "before": "[{\"en\": \"Lower lateral surface of fibula\", \"ko\": \"종아리뼈 아래가쪽면\", \"ko_old\": \"비골 하외측면\", \"display\": \"Lower lateral surface of fibula_종아리뼈 아래가쪽면(비골 하외측면)\"}]",
+  "after": "[{\"en\": \"Lower two-thirds of lateral surface of fibula\", \"ko\": \"종아리뼈 가쪽면 아래 2/3\", \"ko_old\": \"비골 외측면 아래 2/3\", \"display\": \"Lower two-thirds of lateral surface of fibula_종아리뼈 가쪽면 아래 2/3(비골 외측면 아래 2/3)\"}]"
+ },
+ {
+  "id": "flexor_pollicis_longus",
+  "name": "Flexor pollicis longus_긴엄지굽힘근(장무지굴근)",
+  "field": "note",
+  "why": "신경뿌리가 교재마다 다름",
+  "before": "\"\"",
+  "after": "\"신경뿌리를 C7–C8로 적는 교재도 있음\""
+ },
+ {
+  "id": "pronator_quadratus",
+  "name": "Pronator quadratus_네모엎침근(방형회내근)",
+  "field": "note",
+  "why": "신경뿌리가 교재마다 다름",
+  "before": "\"\"",
+  "after": "\"신경뿌리를 C7–C8로 적는 교재도 있음\""
+ },
+ {
+  "id": "flexor_hallucis_brevis",
+  "name": "Flexor hallucis brevis_짧은엄지발가락굽힘근(단족무지굴근)",
+  "field": "note",
+  "why": "신경뿌리가 교재마다 다름",
+  "before": "\"\"",
+  "after": "\"신경뿌리를 S2–S3으로 적는 교재도 있음\""
+ },
+ {
+  "id": "medial_collateral_ligament_of_knee",
+  "name": "Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)",
+  "field": "function",
+  "why": "힘의 방향 설명이 뒤섞여 있어 고침",
+  "before": "무릎이 안쪽으로 꺾이는 것(가쪽 벌어짐 힘)을 막음",
+  "after": "무릎에 가해지는 밖굽이(외반) 힘을 버텨 안쪽이 벌어지는 것을 막음"
+ },
+ {
+  "id": "lateral_collateral_ligament_of_knee",
+  "name": "Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)",
+  "field": "function",
+  "why": "힘의 방향 설명이 뒤섞여 있어 고침",
+  "before": "무릎이 가쪽으로 꺾이는 것(안쪽 벌어짐 힘)을 막음",
+  "after": "무릎에 가해지는 안굽이(내반) 힘을 버텨 가쪽이 벌어지는 것을 막음"
+ }
+]

@@ -1,0 +1,20 @@
+01_머리와목|Styloglossus|붓혀근|경돌설근|Styloid process; stylomandibular ligament|붓돌기, 붓아래턱인대|Side and inferior surface of tongue|혀 옆면과 아랫면|tongue:retr,elev|XII:XII
+01_머리와목|Palatoglossus|입천장혀근|구개설근|Palatine aponeurosis|입천장널힘줄|Side of tongue|혀 옆면|tongue:elev;softpal:dep|PHX:X
+01_머리와목|Musculus uvulae|목젖근|구개수근|Posterior nasal spine; palatine aponeurosis|뒤코가시, 입천장널힘줄|Mucosa of uvula|목젖 점막|uvula:short|PHX:X
+01_머리와목|Stapedius|등자근|등골근|Pyramidal eminence of middle ear|가운데귀 피라미드융기|Neck of stapes|등자뼈목|stapes:damp|VII:VII
+01_머리와목|Tensor tympani|고막긴장근|고막장근|Cartilage of auditory tube; greater wing of sphenoid bone; bony canal|귀관연골, 나비뼈 큰날개, 뼈관|Handle of malleus|망치뼈자루|eardrum:tense|V3N:V3
+01_머리와목|Auricularis anterior|앞귓바퀴근|전이개근|Lateral edge of galea aponeurotica|머리덮개널힘줄 가쪽|Helix of auricle|귓바퀴 귀둘레|auricle:prot|VII:VII
+01_머리와목|Auricularis superior|위귓바퀴근|상이개근|Galea aponeurotica|머리덮개널힘줄|Upper cranial surface of auricle|귓바퀴 뒷면 위쪽|auricle:elev|VII:VII
+01_머리와목|Auricularis posterior|뒤귓바퀴근|후이개근|Mastoid process|꼭지돌기|Cranial surface of auricle|귓바퀴 뒷면|auricle:retr|VII:VII
+01_머리와목|Depressor septi nasi|코중격내림근|비중격하체근|Incisive fossa of maxilla|위턱뼈 앞니오목|Nasal septum; ala of nose|코중격, 콧방울|noseseptum:dep|VII:VII
+02_몸통|Spinalis cervicis|목가시근|경극근|Lower nuchal ligament; spinous processes C7 (T1–T2)|목덜미인대 아래쪽, 제7목뼈(제1–2등뼈) 가시돌기|Spinous process of C2 (C3–C4)|중쇠뼈(제3–4목뼈) 가시돌기|neck:ext|DR:segmental
+02_몸통|Subcostales|갈비밑근|늑하근|Inner surface of lower ribs near angle|아래쪽 갈비뼈각 부근 안쪽면|Inner surface of second or third rib below|둘째 또는 셋째 아래 갈비뼈 안쪽면|ribs:dep|IC:T7–T11
+02_몸통|Cremaster|고환올림근|거고근|Inguinal ligament; lower border of internal oblique|샅고랑인대, 배속빗근 아래모서리|Pubic tubercle; loops around spermatic cord|두덩뼈결절, 정삭을 감싸는 고리|testis:elev|GF:L1–L2
+05_손|Palmaris brevis|짧은손바닥근|단장근|Palmar aponeurosis; flexor retinaculum|손바닥널힘줄, 굽힘근지지띠|Skin of ulnar border of palm|손바닥 자쪽 모서리 피부|palmskin:wrinkle|UL:C8–T1
+06_골반과엉덩이|External anal sphincter|바깥항문조임근|외항문괄약근|Coccyx; anococcygeal ligament|꼬리뼈, 항문꼬리인대|Perineal body|샅힘줄중심|anus:contin|PUD:S2–S4
+06_골반과엉덩이|External urethral sphincter|바깥요도조임근|외요도괄약근|Ischiopubic ramus|궁둥두덩뼈가지|Encircles urethra|요도를 둘러쌈|urethra:contin|PUD:S2–S4
+06_골반과엉덩이|Superficial transverse perineal muscle|얕은샅가로근|천회음횡근|Ischial tuberosity|궁둥뼈결절|Perineal body|샅힘줄중심|perineum:support|PUD:S2–S4
+06_골반과엉덩이|Deep transverse perineal muscle|깊은샅가로근|심회음횡근|Ischial ramus|궁둥뼈가지|Perineal body|샅힘줄중심|perineum:support|PUD:S2–S4
+06_골반과엉덩이|Bulbospongiosus|망울해면체근|구해면체근|Perineal body; median raphe (male)|샅힘줄중심, 정중솔기(남성)|Perineal membrane; corpora cavernosa|샅막, 해면체|perineum:support;urethra:comp|PUD:S2–S4
+06_골반과엉덩이|Ischiocavernosus|궁둥해면체근|좌골해면체근|Ischial tuberosity and ramus|궁둥뼈결절과 궁둥뼈가지|Crus of penis or clitoris|음경다리 또는 음핵다리|crus:comp|PUD:S2–S4
+07_넓적다리|Articularis genus|무릎관절근|슬관절근|Anterior surface of distal femur|넙다리뼈 앞면 아래쪽|Suprapatellar bursa of knee joint|무릎관절 무릎위주머니|kneecapsule:elev|FEM:L2–L4

@@ -49,6 +49,7 @@ for o in O:
         if o.get('drawn'): r='right' in o['suffix'];add(p,o['id'],k,'R' if r else 'M',r);continue
         if o['id']=='heart' and Path(p).stem not in HEART30: continue
         s=side(l)
+        if o['id']=='tentorium_cerebelli': add(p,o['id'],k,'R',True);continue
         if o['id']=='optic_nerve': s='M'
         if '3.0'==o['release'] and s=='M' and o['id'] in('lungs','right_lung'): s='R'
         lm=o['region']=='05_심장과혈관' and s!='M' and limb(p) or o['region']=='05_심장과혈관' and limb(p)

@@ -1,37 +1,57 @@
-﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,전문가 검수
-Costal cartilages_갈비연골(늑연골),갈비뼈를 복장뼈에 이어 가슴우리의 탄력을 유지,"anterior, lateral",있음,있음,원본 모델,원본에는 제1–7갈비연골만 있음,BodyParts3D 4.0 (14개 파일),미완료
-Thyroid cartilage_방패연골(갑상연골),후두에서 가장 큰 연골. 앞쪽 돌출부가 후두융기,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2808),미완료
-Cricoid cartilage_반지연골(윤상연골),기도를 완전한 고리로 둘러싸는 연골,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2440, FJ2769)",미완료
-Arytenoid cartilage_모뿔연골(피열연골),성대주름을 벌리고 모으는 데 관여,"lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2792),미완료
-Epiglottis_후두덮개(후두개),삼킬 때 후두 입구를 덮음,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2770),미완료
-Nasal cartilages_코연골(비연골),바깥코 모양과 콧구멍 유지,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2554, FJ2555, FJ2556, FJ2557, FJ2558)",미완료
-Intervertebral disks_척추사이원반(추간판),척추뼈 사이의 충격 흡수와 움직임. 섬유테와 속질핵으로 구성,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (23개 파일),미완료
-Interosseous membrane of forearm_아래팔뼈사이막(전완골간막),노뼈와 자뼈를 잇고 힘을 전달하며 깊은근육이 붙음,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1476),미완료
-Interosseous membrane of leg_종아리뼈사이막(하퇴골간막),정강뼈와 종아리뼈를 잇고 앞칸과 뒤칸을 나눔,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1392),미완료
-Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대),손목굴의 지붕. 아래로 정중신경과 굽힘근 힘줄이 지나감,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1471),미완료
-Long plantar ligament_긴발바닥인대(장족저인대),가쪽세로발바닥활 지지,"inferior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1424),미완료
-Inguinal ligament_샅고랑인대(서혜인대),위앞엉덩뼈가시와 두덩뼈결절을 잇는 인대. 아래로 넙다리 혈관과 신경이 지나감,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 3.0 (FMA21964),미완료
-Anterior cruciate ligament_앞십자인대(전방십자인대),정강뼈가 앞으로 밀리는 것과 지나친 안쪽돌림을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Posterior cruciate ligament_뒤십자인대(후방십자인대),정강뼈가 뒤로 밀리는 것을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대),무릎이 안쪽으로 꺾이는 것(가쪽 벌어짐 힘)을 막음,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대),무릎이 가쪽으로 꺾이는 것(안쪽 벌어짐 힘)을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Patellar ligament_무릎인대(슬개인대),넙다리네갈래근의 힘을 정강뼈거친면에 전달,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Medial meniscus_안쪽반달(내측반월판),정강뼈 안쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. C자 모양,"anterior, medial, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Lateral meniscus_가쪽반달(외측반월판),정강뼈 가쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. O자에 가까운 모양,"anterior, lateral, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Anterior talofibular ligament_앞목말종아리인대(전거비인대),목말뼈가 앞으로 밀리는 것과 안쪽번짐을 막음. 발목을 삘 때 가장 잘 다침,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Posterior talofibular ligament_뒤목말종아리인대(후거비인대),목말뼈가 뒤로 밀리는 것을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Calcaneofibular ligament_발꿈치종아리인대(종비인대),발목의 안쪽번짐을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Deltoid ligament_세모인대(삼각인대),발목 안쪽을 받치고 가쪽번짐을 막음,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),미완료
-Coracoacromial ligament_부리봉우리인대(오훼견봉인대),위팔뼈머리 위를 덮는 지붕을 이룸,"anterior, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대),봉우리빗장관절의 앞뒤 흔들림을 막음,"anterior, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Coracoclavicular ligament_부리빗장인대(오훼쇄골인대),빗장뼈가 위로 들리는 것을 막음. 마름모인대와 원뿔인대로 이루어짐,"anterior, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),미완료
-Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대),팔꿉이 벌어지는 힘(밖굽이 힘)을 버팀,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대),팔꿉이 모이는 힘(안굽이 힘)을 버팀,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Annular ligament of radius_노뼈머리띠인대(요골윤상인대),노뼈머리를 감싸 엎침과 뒤침 때 제자리에 잡아 둠,"anterior, lateral, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대),엉덩관절의 지나친 폄을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Sacrotuberous ligament_엉치결절인대(천골결절인대),엉치뼈 아래쪽이 뒤로 들리는 것을 막고 작은궁둥구멍을 이룸,"medial, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Sacrospinous ligament_엉치가시인대(천골극인대),큰궁둥구멍과 작은궁둥구멍을 나눔,"medial, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Anterior longitudinal ligament_앞세로인대(전종인대),척주의 지나친 폄을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Posterior longitudinal ligament_뒤세로인대(후종인대),척주의 지나친 굽힘과 척추사이원반이 뒤로 밀리는 것을 막음,"lateral, posterior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Supraspinous ligament_가시끝인대(극상인대),가시돌기 끝을 이어 척주의 지나친 굽힘을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Nuchal ligament_목덜미인대(항인대),머리를 뒤에서 받치고 목 근육이 붙는 자리가 됨,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
+﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,대조한 자료,전문가 검수
+Costal cartilages_갈비연골(늑연골),갈비뼈를 복장뼈에 이어 가슴우리의 탄력을 유지,"anterior, lateral",있음,있음,원본 모델,원본에는 제1–7갈비연골만 있음,BodyParts3D 4.0 (14개 파일),,미완료
+Thyroid cartilage_방패연골(갑상연골),후두에서 가장 큰 연골. 앞쪽 돌출부가 후두융기,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2808),,미완료
+Cricoid cartilage_반지연골(윤상연골),기도를 완전한 고리로 둘러싸는 연골,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2440, FJ2769)",,미완료
+Arytenoid cartilage_모뿔연골(피열연골),성대주름을 벌리고 모으는 데 관여,"lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2792),,미완료
+Epiglottis_후두덮개(후두개),삼킬 때 후두 입구를 덮음,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2770),,미완료
+Nasal cartilages_코연골(비연골),바깥코 모양과 콧구멍 유지,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2554, FJ2555, FJ2556, FJ2557, FJ2558)",,미완료
+Intervertebral disks_척추사이원반(추간판),척추뼈 사이의 충격 흡수와 움직임. 섬유테와 속질핵으로 구성,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (23개 파일),,미완료
+Interosseous membrane of forearm_아래팔뼈사이막(전완골간막),노뼈와 자뼈를 잇고 힘을 전달하며 깊은근육이 붙음,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1476),,미완료
+Interosseous membrane of leg_종아리뼈사이막(하퇴골간막),정강뼈와 종아리뼈를 잇고 앞칸과 뒤칸을 나눔,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1392),,미완료
+Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대),손목굴의 지붕. 아래로 정중신경과 굽힘근 힘줄이 지나감,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1471),,미완료
+Long plantar ligament_긴발바닥인대(장족저인대),가쪽세로발바닥활 지지,"inferior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1424),,미완료
+Inguinal ligament_샅고랑인대(서혜인대),위앞엉덩뼈가시와 두덩뼈결절을 잇는 인대. 아래로 넙다리 혈관과 신경이 지나감,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 3.0 (FMA21964),,미완료
+Anterior cruciate ligament_앞십자인대(전방십자인대),정강뼈가 앞으로 밀리는 것과 지나친 안쪽돌림을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Posterior cruciate ligament_뒤십자인대(후방십자인대),정강뼈가 뒤로 밀리는 것을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대),무릎에 가해지는 밖굽이(외반) 힘을 버텨 안쪽이 벌어지는 것을 막음,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대),무릎에 가해지는 안굽이(내반) 힘을 버텨 가쪽이 벌어지는 것을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Patellar ligament_무릎인대(슬개인대),넙다리네갈래근의 힘을 정강뼈거친면에 전달,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Medial meniscus_안쪽반달(내측반월판),정강뼈 안쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. C자 모양,"anterior, medial, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Lateral meniscus_가쪽반달(외측반월판),정강뼈 가쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. O자에 가까운 모양,"anterior, lateral, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Anterior talofibular ligament_앞목말종아리인대(전거비인대),목말뼈가 앞으로 밀리는 것과 안쪽번짐을 막음. 발목을 삘 때 가장 잘 다침,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Posterior talofibular ligament_뒤목말종아리인대(후거비인대),목말뼈가 뒤로 밀리는 것을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Calcaneofibular ligament_발꿈치종아리인대(종비인대),발목의 안쪽번짐을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Deltoid ligament_세모인대(삼각인대),발목 안쪽을 받치고 가쪽번짐을 막음,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),,미완료
+Coracoacromial ligament_부리봉우리인대(오훼견봉인대),위팔뼈머리 위를 덮는 지붕을 이룸,"anterior, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대),봉우리빗장관절의 앞뒤 흔들림을 막음,"anterior, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Coracoclavicular ligament_부리빗장인대(오훼쇄골인대),빗장뼈가 위로 들리는 것을 막음. 마름모인대와 원뿔인대로 이루어짐,"anterior, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),,미완료
+Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대),팔꿉이 벌어지는 힘(밖굽이 힘)을 버팀,"anterior, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대),팔꿉이 모이는 힘(안굽이 힘)을 버팀,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Annular ligament of radius_노뼈머리띠인대(요골윤상인대),노뼈머리를 감싸 엎침과 뒤침 때 제자리에 잡아 둠,"anterior, lateral, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대),엉덩관절의 지나친 폄을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Sacrotuberous ligament_엉치결절인대(천골결절인대),엉치뼈 아래쪽이 뒤로 들리는 것을 막고 작은궁둥구멍을 이룸,"medial, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Sacrospinous ligament_엉치가시인대(천골극인대),큰궁둥구멍과 작은궁둥구멍을 나눔,"medial, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Anterior longitudinal ligament_앞세로인대(전종인대),척주의 지나친 폄을 막음,"anterior, lateral",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Posterior longitudinal ligament_뒤세로인대(후종인대),척주의 지나친 굽힘과 척추사이원반이 뒤로 밀리는 것을 막음,"lateral, posterior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Supraspinous ligament_가시끝인대(극상인대),가시돌기 끝을 이어 척주의 지나친 굽힘을 막음,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Nuchal ligament_목덜미인대(항인대),머리를 뒤에서 받치고 목 근육이 붙는 자리가 됨,"lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Iliotibial tract_엉덩정강띠(장경인대),넙다리근막이 두꺼워진 띠. 큰볼기근과 넙다리근막긴장근이 붙어 엉덩관절과 무릎을 가쪽에서 안정시킴,"anterior, lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1423),,미완료
+Calcaneal tendon_발꿈치힘줄(종골건),장딴지근과 가자미근의 힘을 발꿈치뼈로 전하는 가장 굵은 힘줄,"lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1405),,미완료
+Linea alba_백색선(백선),좌우 배곧은근 사이에서 배벽 근육의 널힘줄이 만나는 정중선 띠,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1448),,미완료
+Vocal ligament_성대인대,성대주름의 속을 이루는 탄력인대. 떨리면서 목소리를 냄,"lateral, superior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2805),,미완료
+Conus elasticus_탄력원뿔(탄성원추),반지연골과 성대인대를 잇는 탄력막,"anterior, lateral, superior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2794),,미완료
+Thyrohyoid ligaments_방패목뿔인대(갑상설골인대),방패연골과 목뿔뼈를 잇는 정중·가쪽 인대,"anterior, lateral, posterior",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2790, FJ2779, FJ2797)",,미완료
+Stylohyoid ligament_붓목뿔인대(경돌설골인대),관자뼈 붓돌기와 목뿔뼈 작은뿔을 이음. 뼈로 바뀌기도 함,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2764),,미완료
+Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선),날개갈고리와 아래턱뼈를 잇는 띠. 볼근과 위인두수축근이 만나는 곳,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2756),,미완료
+Pharyngeal raphe_인두솔기(인두봉선),인두 뒤벽 정중선에서 좌우 인두수축근이 만나는 솔기,"lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2749),,미완료
+Glenohumeral ligaments_오목위팔인대(관절상완인대),어깨관절주머니 앞쪽을 보강해 위팔뼈머리가 앞으로 빠지는 것을 막음. 위·중간·아래 세 부분,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Glenoid labrum_오목테두리(관절와순),어깨뼈 접시오목 둘레를 깊게 하는 섬유연골 테,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Acetabular labrum_절구테두리(관골구순),절구 둘레를 깊게 하고 넙다리뼈머리를 잡아 주는 섬유연골 테,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Ligamenta flava_황색인대,이웃한 척추뼈고리판을 잇는 노란 탄력인대. 굽힌 척주를 펴는 것을 도움,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Interspinous ligament_가시사이인대(극간인대),이웃한 가시돌기 사이를 이어 척주의 지나친 굽힘을 막음,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Transverse ligament of atlas_고리뼈가로인대(환추횡인대),중쇠뼈 치아돌기를 뒤에서 잡아 척수를 보호,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Pubofemoral ligament_두덩넙다리인대(치골대퇴인대),엉덩관절의 지나친 벌림과 폄을 막음,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Ischiofemoral ligament_궁둥넙다리인대(좌골대퇴인대),엉덩관절 뒤쪽을 보강하며 지나친 안쪽돌림을 막음,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Plantar aponeurosis_발바닥널힘줄(족저건막),발꿈치뼈에서 발가락까지 이어져 세로발바닥활을 받치는 두꺼운 막,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Plantar calcaneonavicular ligament_바닥쪽발꿈치발배인대(저측종주인대),목말뼈머리를 아래에서 받쳐 안쪽세로발바닥활을 유지(용수철인대),,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Triangular fibrocartilage of wrist_손목 세모섬유연골(삼각섬유연골),노뼈와 자뼈 먼쪽 끝을 잇고 자쪽 손목의 힘을 나누는 관절원반,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료

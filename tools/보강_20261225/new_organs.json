@@ -1,0 +1,1049 @@
+[
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Frontal nerve",
+  "ko": "이마신경",
+  "old": "전두신경",
+  "name": "Frontal nerve_이마신경(전두신경)",
+  "id": "frontal_nerve",
+  "suffix": "_right",
+  "views": [
+   "superior",
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1341",
+    "nerve",
+    "right frontal nerve"
+   ],
+   [
+    "FJ1376",
+    "nerve",
+    "right supra-orbital nerve"
+   ],
+   [
+    "FJ1377",
+    "nerve",
+    "right supratrochlear nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Supraorbital nerve",
+  "ko": "눈확위신경",
+  "old": "안와상신경",
+  "name": "Supraorbital nerve_눈확위신경(안와상신경)",
+  "id": "supraorbital_nerve",
+  "suffix": "_right",
+  "views": [
+   "superior",
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1376",
+    "nerve",
+    "right supra-orbital nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Supratrochlear nerve",
+  "ko": "도르래위신경",
+  "old": "활차상신경",
+  "name": "Supratrochlear nerve_도르래위신경(활차상신경)",
+  "id": "supratrochlear_nerve",
+  "suffix": "_right",
+  "views": [
+   "superior",
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1377",
+    "nerve",
+    "right supratrochlear nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Lacrimal nerve",
+  "ko": "눈물샘신경",
+  "old": "누선신경",
+  "name": "Lacrimal nerve_눈물샘신경(누선신경)",
+  "id": "lacrimal_nerve",
+  "suffix": "_right",
+  "views": [
+   "superior",
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1351",
+    "nerve",
+    "right lacrimal nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Nasociliary nerve",
+  "ko": "코섬모체신경",
+  "old": "비모양체신경",
+  "name": "Nasociliary nerve_코섬모체신경(비모양체신경)",
+  "id": "nasociliary_nerve",
+  "suffix": "_right",
+  "views": [
+   "superior",
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1361",
+    "nerve",
+    "right nasociliary nerve"
+   ],
+   [
+    "FJ1347",
+    "nerve",
+    "right infratrochlear nerve"
+   ],
+   [
+    "FJ1333",
+    "nerve",
+    "right anterior ethmoidal nerve"
+   ],
+   [
+    "FJ1366",
+    "nerve",
+    "right posterior ethmoidal nerve"
+   ],
+   [
+    "FJ1369",
+    "nerve",
+    "right long ciliary nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "nerve",
+  "region": "03_신경/01_뇌신경",
+  "en": "Ciliary ganglion and short ciliary nerves",
+  "ko": "섬모체신경절과 짧은섬모체신경",
+  "old": "모양체신경절과 단모양체신경",
+  "name": "Ciliary ganglion and short ciliary nerves_섬모체신경절과 짧은섬모체신경(모양체신경절과 단모양체신경)",
+  "id": "ciliary_ganglion_and_short_ciliary_nerves",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "superior",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1339",
+    "nerve",
+    "right ciliary ganglion"
+   ],
+   [
+    "FJ1370",
+    "nerve",
+    "short ciliary nerve"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Anterior commissure",
+  "ko": "앞맞교차",
+  "old": "전교련",
+  "name": "Anterior commissure_앞맞교차(전교련)",
+  "id": "anterior_commissure",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ1734",
+    "white",
+    "anterior commissure"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Mammillary bodies",
+  "ko": "유두체",
+  "old": "유두체",
+  "name": "Mammillary bodies_유두체",
+  "id": "mammillary_bodies",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "inferior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1768",
+    "brain",
+    "mammillary body"
+   ],
+   [
+    "FJ1815",
+    "brain",
+    "mammillary body"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Geniculate bodies",
+  "ko": "무릎체",
+  "old": "슬상체",
+  "name": "Geniculate bodies_무릎체(슬상체)",
+  "id": "geniculate_bodies",
+  "suffix": "",
+  "views": [
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ1766",
+    "brain",
+    "left lateral geniculate body"
+   ],
+   [
+    "FJ1813",
+    "brain",
+    "right lateral geniculate body"
+   ],
+   [
+    "FJ1816",
+    "brain",
+    "right medial geniculate body"
+   ],
+   [
+    "FJ1816M",
+    "brain",
+    "left medial geniculate body"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Superior and inferior colliculi",
+  "ko": "위·아래둔덕",
+  "old": "상·하구",
+  "name": "Superior and inferior colliculi_위·아래둔덕(상·하구)",
+  "id": "superior_and_inferior_colliculi",
+  "suffix": "",
+  "views": [
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ1779",
+    "brain",
+    "left superior colliculus"
+   ],
+   [
+    "FJ1826",
+    "brain",
+    "right superior colliculus"
+   ],
+   [
+    "FJ1762",
+    "brain",
+    "left inferior colliculus"
+   ],
+   [
+    "FJ1810",
+    "brain",
+    "right inferior colliculus"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Choroid plexus of lateral ventricles",
+  "ko": "가쪽뇌실 맥락얼기",
+  "old": "측뇌실 맥락총",
+  "name": "Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총)",
+  "id": "choroid_plexus_of_lateral_ventricles",
+  "suffix": "",
+  "views": [
+   "lateral",
+   "superior",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ1755",
+    "gland",
+    "choroid plexus of cerebral hemisphere"
+   ],
+   [
+    "FJ1803",
+    "gland",
+    "choroid plexus of cerebral hemisphere"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "04_뇌와척수",
+  "en": "Tentorium cerebelli",
+  "ko": "소뇌천막",
+  "old": "소뇌천막",
+  "name": "Tentorium cerebelli_소뇌천막",
+  "id": "tentorium_cerebelli",
+  "suffix": "",
+  "views": [
+   "superior",
+   "lateral",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ1843",
+    "ligament",
+    "tentorium cerebelli"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Common carotid artery",
+  "ko": "온목동맥",
+  "old": "총경동맥",
+  "name": "Common carotid artery_온목동맥(총경동맥)",
+  "id": "common_carotid_artery",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3483",
+    "artery",
+    "common carotid artery"
+   ],
+   [
+    "FJ3564",
+    "artery",
+    "common carotid artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Brachiocephalic trunk",
+  "ko": "팔머리동맥",
+  "old": "완두동맥",
+  "name": "Brachiocephalic trunk_팔머리동맥(완두동맥)",
+  "id": "brachiocephalic_trunk",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3417",
+    "artery",
+    "brachiocephalic artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Vertebral artery",
+  "ko": "척추동맥",
+  "old": "추골동맥",
+  "name": "Vertebral artery_척추동맥(추골동맥)",
+  "id": "vertebral_artery",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "lateral",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ1725",
+    "artery",
+    "vertebral artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Internal thoracic artery",
+  "ko": "속가슴동맥",
+  "old": "내흉동맥",
+  "name": "Internal thoracic artery_속가슴동맥(내흉동맥)",
+  "id": "internal_thoracic_artery",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1937",
+    "artery",
+    "internal thoracic artery"
+   ],
+   [
+    "FJ1972",
+    "artery",
+    "internal thoracic artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Superficial palmar arch",
+  "ko": "얕은손바닥동맥활",
+  "old": "천장동맥궁",
+  "name": "Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)",
+  "id": "superficial_palmar_arch",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "inferior"
+  ],
+  "parts": [
+   [
+    "FJ2300",
+    "artery",
+    "right superficial palmar arterial arch"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Deep palmar arch",
+  "ko": "깊은손바닥동맥활",
+  "old": "심장동맥궁",
+  "name": "Deep palmar arch_깊은손바닥동맥활(심장동맥궁)",
+  "id": "deep_palmar_arch",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "inferior"
+  ],
+  "parts": [
+   [
+    "FJ2279",
+    "artery",
+    "right deep palmar arch"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "External iliac artery",
+  "ko": "바깥엉덩동맥",
+  "old": "외장골동맥",
+  "name": "External iliac artery_바깥엉덩동맥(외장골동맥)",
+  "id": "external_iliac_artery",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3466",
+    "artery",
+    "external iliac artery"
+   ],
+   [
+    "FJ3567",
+    "artery",
+    "external iliac artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Internal iliac artery",
+  "ko": "속엉덩동맥",
+  "old": "내장골동맥",
+  "name": "Internal iliac artery_속엉덩동맥(내장골동맥)",
+  "id": "internal_iliac_artery",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3569",
+    "artery",
+    "right internal iliac artery"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Internal jugular vein",
+  "ko": "속목정맥",
+  "old": "내경정맥",
+  "name": "Internal jugular vein_속목정맥(내경정맥)",
+  "id": "internal_jugular_vein",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3585",
+    "vein",
+    "right internal jugular vein"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Brachiocephalic veins",
+  "ko": "팔머리정맥",
+  "old": "완두정맥",
+  "name": "Brachiocephalic veins_팔머리정맥(완두정맥)",
+  "id": "brachiocephalic_veins",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3583",
+    "vein",
+    "brachiocephalic vein"
+   ],
+   [
+    "FJ3482",
+    "vein",
+    "left brachiocephalic vein"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Superior mesenteric vein",
+  "ko": "위창자간막정맥",
+  "old": "상장간막정맥",
+  "name": "Superior mesenteric vein_위창자간막정맥(상장간막정맥)",
+  "id": "superior_mesenteric_vein",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3647",
+    "vein",
+    "superior mesenteric vein"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Inferior mesenteric vein",
+  "ko": "아래창자간막정맥",
+  "old": "하장간막정맥",
+  "name": "Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)",
+  "id": "inferior_mesenteric_vein",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3443",
+    "vein",
+    "inferior mesenteric vein"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "05_심장과혈관",
+  "en": "Splenic vein",
+  "ko": "지라정맥",
+  "old": "비정맥",
+  "name": "Splenic vein_지라정맥(비정맥)",
+  "id": "splenic_vein",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3641",
+    "vein",
+    "splenic vein"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "06_내장기관",
+  "en": "Uvula",
+  "ko": "목젖",
+  "old": "구개수",
+  "name": "Uvula_목젖(구개수)",
+  "id": "uvula",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2762",
+    "tongue",
+    "uvula"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "06_내장기관",
+  "en": "Testis",
+  "ko": "고환",
+  "old": "정소",
+  "name": "Testis_고환(정소)",
+  "id": "testis",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3142",
+    "gland",
+    "right testis"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "06_내장기관",
+  "en": "Epididymis",
+  "ko": "부고환",
+  "old": "부정소",
+  "name": "Epididymis_부고환(부정소)",
+  "id": "epididymis",
+  "suffix": "_right",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3141",
+    "gland",
+    "right epididymis"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "06_내장기관",
+  "en": "Ductus deferens",
+  "ko": "정관",
+  "old": "수정관",
+  "name": "Ductus deferens_정관(수정관)",
+  "id": "ductus_deferens",
+  "suffix": "_right",
+  "views": [
+   "anterior",
+   "lateral",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ3140",
+    "gut",
+    "right deferent duct"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "06_내장기관",
+  "en": "Male urethra",
+  "ko": "남성 요도",
+  "old": "남성 요도",
+  "name": "Male urethra_남성 요도",
+  "id": "male_urethra",
+  "suffix": "",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ3148",
+    "gut",
+    "urethra"
+   ]
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Iliotibial tract",
+  "ko": "엉덩정강띠",
+  "old": "장경인대",
+  "name": "Iliotibial tract_엉덩정강띠(장경인대)",
+  "id": "iliotibial_tract",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "anterior",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ1423",
+    "ligament",
+    "right iliotibial tract"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Calcaneal tendon",
+  "ko": "발꿈치힘줄",
+  "old": "종골건",
+  "name": "Calcaneal tendon_발꿈치힘줄(종골건)",
+  "id": "calcaneal_tendon",
+  "suffix": "_right",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1405",
+    "tendon",
+    "right calcaneal tendon"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "tibia",
+   "fibula",
+   "calcaneus",
+   "talus",
+   "navicular",
+   "cuboid"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Linea alba",
+  "ko": "백색선",
+  "old": "백선",
+  "name": "Linea alba_백색선(백선)",
+  "id": "linea_alba",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1448",
+    "ligament",
+    "linea alba"
+   ]
+  ],
+  "ctx": 20
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Vocal ligament",
+  "ko": "성대인대",
+  "old": "성대인대",
+  "name": "Vocal ligament_성대인대",
+  "id": "vocal_ligament",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ2805",
+    "ligament",
+    "right vocal ligament"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "cricoid_cartilage",
+   "arytenoid_cartilage"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Conus elasticus",
+  "ko": "탄력원뿔",
+  "old": "탄성원추",
+  "name": "Conus elasticus_탄력원뿔(탄성원추)",
+  "id": "conus_elasticus",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "superior",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ2794",
+    "ligament",
+    "right conus elasticus"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "cricoid_cartilage",
+   "arytenoid_cartilage"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Thyrohyoid ligaments",
+  "ko": "방패목뿔인대",
+  "old": "갑상설골인대",
+  "name": "Thyrohyoid ligaments_방패목뿔인대(갑상설골인대)",
+  "id": "thyrohyoid_ligaments",
+  "suffix": "",
+  "views": [
+   "anterior",
+   "lateral",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ2790",
+    "ligament",
+    "median thyrohyoid ligament"
+   ],
+   [
+    "FJ2779",
+    "ligament",
+    "left lateral thyrohyoid ligament"
+   ],
+   [
+    "FJ2797",
+    "ligament",
+    "right lateral thyrohyoid ligament"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "thyroid_cartilage",
+   "cricoid_cartilage",
+   "hyoid_bone"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Stylohyoid ligament",
+  "ko": "붓목뿔인대",
+  "old": "경돌설골인대",
+  "name": "Stylohyoid ligament_붓목뿔인대(경돌설골인대)",
+  "id": "stylohyoid_ligament",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ2764",
+    "ligament",
+    "right stylohyoid ligament"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "temporal_bone",
+   "hyoid_bone",
+   "mandible",
+   "sphenoid_bone",
+   "occipital_bone"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Pterygomandibular raphe",
+  "ko": "날개아래턱솔기",
+  "old": "익돌하악봉선",
+  "name": "Pterygomandibular raphe_날개아래턱솔기(익돌하악봉선)",
+  "id": "pterygomandibular_raphe",
+  "suffix": "_right",
+  "views": [
+   "lateral",
+   "anterior"
+  ],
+  "parts": [
+   [
+    "FJ2756",
+    "ligament",
+    "right pterygomandibular raphe"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "mandible",
+   "sphenoid_bone",
+   "palatine_bone",
+   "maxilla"
+  ]
+ },
+ {
+  "release": "4.0",
+  "kind": "organ",
+  "region": "08_연골과인대",
+  "en": "Pharyngeal raphe",
+  "ko": "인두솔기",
+  "old": "인두봉선",
+  "name": "Pharyngeal raphe_인두솔기(인두봉선)",
+  "id": "pharyngeal_raphe",
+  "suffix": "",
+  "views": [
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2749",
+    "ligament",
+    "pharyngeal raphe"
+   ]
+  ],
+  "ctx": 20,
+  "bones": [
+   "occipital_bone",
+   "sphenoid_bone",
+   "temporal_bone",
+   "mandible",
+   "hyoid_bone",
+   "thyroid_cartilage",
+   "cricoid_cartilage"
+  ]
+ }
+]

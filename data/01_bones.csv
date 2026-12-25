@@ -1,120 +1,120 @@
-﻿부위,뼈,2D 방향,3D,전문가 검수
-01_머리뼈,Frontal bone_이마뼈(전두골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Parietal bone_마루뼈(두정골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Temporal bone_관자뼈(측두골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Occipital bone_뒤통수뼈(후두골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Sphenoid bone_나비뼈(접형골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Ethmoid_벌집뼈(사골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Vomer_보습뼈(서골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Mandible_아래턱뼈(하악골),"anterior, lateral, posterior, superior",있음,미완료
-01_머리뼈,Maxilla_위턱뼈(상악골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Zygomatic bone_광대뼈(협골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Nasal bone_코뼈(비골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Lacrimal bone_눈물뼈(누골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Palatine bone_입천장뼈(구개골),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Inferior nasal concha_아래코선반(하비갑개),"anterior, lateral, medial, posterior",있음,미완료
-01_머리뼈,Hyoid bone_목뿔뼈(설골),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C1 Atlas_고리뼈(환추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C2 Axis_중쇠뼈(축추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C3 vertebra_셋째목뼈(제3경추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C4 vertebra_넷째목뼈(제4경추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C5 vertebra_다섯째목뼈(제5경추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C6 vertebra_여섯째목뼈(제6경추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,C7 vertebra_일곱째목뼈(제7경추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T1 vertebra_첫째등뼈(제1흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T2 vertebra_둘째등뼈(제2흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T3 vertebra_셋째등뼈(제3흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T4 vertebra_넷째등뼈(제4흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T5 vertebra_다섯째등뼈(제5흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T6 vertebra_여섯째등뼈(제6흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T7 vertebra_일곱째등뼈(제7흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T8 vertebra_여덟째등뼈(제8흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T9 vertebra_아홉째등뼈(제9흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T10 vertebra_열째등뼈(제10흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T11 vertebra_열한째등뼈(제11흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,T12 vertebra_열두째등뼈(제12흉추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,L1 vertebra_첫째허리뼈(제1요추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,L2 vertebra_둘째허리뼈(제2요추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,L3 vertebra_셋째허리뼈(제3요추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,L4 vertebra_넷째허리뼈(제4요추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,L5 vertebra_다섯째허리뼈(제5요추),"anterior, lateral, posterior, superior",있음,미완료
-02_척추,Sacrum_엉치뼈(천골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Manubrium of sternum_복장뼈자루(흉골병),"anterior, lateral, posterior",있음,미완료
-03_가슴,Body of sternum_복장뼈몸통(흉골체),"anterior, lateral, posterior",있음,미완료
-03_가슴,Xiphoid process_칼돌기(검상돌기),"anterior, lateral, posterior",있음,미완료
-03_가슴,Rib 01_첫째갈비뼈(제1늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 02_둘째갈비뼈(제2늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 03_셋째갈비뼈(제3늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 04_넷째갈비뼈(제4늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 05_다섯째갈비뼈(제5늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 06_여섯째갈비뼈(제6늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 07_일곱째갈비뼈(제7늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 08_여덟째갈비뼈(제8늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 09_아홉째갈비뼈(제9늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 10_열째갈비뼈(제10늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 11_열한째갈비뼈(제11늑골),"anterior, lateral, posterior, superior",있음,미완료
-03_가슴,Rib 12_열두째갈비뼈(제12늑골),"anterior, lateral, posterior, superior",있음,미완료
-04_팔,Clavicle_빗장뼈(쇄골),"anterior, inferior, posterior, superior",있음,미완료
-04_팔,Scapula_어깨뼈(견갑골),"anterior, lateral, medial, posterior",있음,미완료
-04_팔,Humerus_위팔뼈(상완골),"anterior, lateral, medial, posterior",있음,미완료
-04_팔,Radius_노뼈(요골),"anterior, lateral, medial, posterior",있음,미완료
-04_팔,Ulna_자뼈(척골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Scaphoid_손배뼈(주상골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Lunate_반달뼈(월상골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Triquetral_세모뼈(삼각골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Pisiform_콩알뼈(두상골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Trapezium_큰마름뼈(대능형골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Trapezoid_작은마름뼈(소능형골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Capitate_알머리뼈(유두골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Hamate_갈고리뼈(유구골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Metacarpal 1_첫째손허리뼈(제1중수골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Metacarpal 2_둘째손허리뼈(제2중수골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Metacarpal 3_셋째손허리뼈(제3중수골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Metacarpal 4_넷째손허리뼈(제4중수골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Metacarpal 5_다섯째손허리뼈(제5중수골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
-05_손,Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
-06_다리,Hip bone_볼기뼈(관골),"anterior, lateral, medial, posterior",있음,미완료
-06_다리,Femur_넙다리뼈(대퇴골),"anterior, lateral, medial, posterior",있음,미완료
-06_다리,Patella_무릎뼈(슬개골),"anterior, lateral, medial, posterior",있음,미완료
-06_다리,Tibia_정강뼈(경골),"anterior, lateral, medial, posterior",있음,미완료
-06_다리,Fibula_종아리뼈(비골),"anterior, lateral, medial, posterior",있음,미완료
-07_발,Talus_목말뼈(거골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Calcaneus_발꿈치뼈(종골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Navicular_발배뼈(족주상골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Cuboid_입방뼈(입방골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Medial cuneiform_안쪽쐐기뼈(내측설상골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Intermediate cuneiform_중간쐐기뼈(중간설상골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Lateral cuneiform_가쪽쐐기뼈(외측설상골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Sesamoid bones of foot_발종자뼈(족종자골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Metatarsal 1_첫째발허리뼈(제1중족골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Metatarsal 2_둘째발허리뼈(제2중족골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Metatarsal 3_셋째발허리뼈(제3중족골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Metatarsal 4_넷째발허리뼈(제4중족골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Metatarsal 5_다섯째발허리뼈(제5중족골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골),"inferior, lateral, medial, superior",있음,미완료
-07_발,Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골),"inferior, lateral, medial, superior",있음,미완료
+﻿부위,뼈,설명,관절하는 뼈,표지점 (Landmarks),2D 방향,3D,대조한 자료,전문가 검수
+01_머리뼈,Frontal bone_이마뼈(전두골),이마와 눈확 지붕을 이루는 납작뼈,"나비뼈, 벌집뼈, 마루뼈 2, 코뼈 2, 위턱뼈 2, 눈물뼈 2, 광대뼈 2",Frontal sinus_이마굴(전두동) / Supraorbital margin_눈확위모서리(안와상연) / Supraorbital foramen_눈확위구멍(안와상공) / Glabella_미간 / Zygomatic process_광대돌기(관골돌기) / Superciliary arch_눈썹활(미궁),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Parietal bone_마루뼈(두정골),머리뼈 지붕과 옆벽을 이루는 네모난 납작뼈,"반대쪽 마루뼈, 뒤통수뼈, 이마뼈, 관자뼈, 나비뼈",Parietal tuber_마루뼈융기(두정결절) / Superior temporal line_위관자선(상측두선) / Inferior temporal line_아래관자선(하측두선) / Groove for middle meningeal artery_중간뇌막동맥고랑(중경막동맥구),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Temporal bone_관자뼈(측두골),머리 옆면과 바닥에 있으며 귀의 기관을 담는 뼈,"뒤통수뼈, 마루뼈, 나비뼈, 아래턱뼈, 광대뼈",Mastoid process_꼭지돌기(유양돌기) / Styloid process_붓돌기(경상돌기) / Zygomatic process_광대돌기(관골돌기) / Mandibular fossa_턱관절오목(하악와) / External acoustic opening_바깥귀구멍(외이공) / Petrous part_바위부분(추체부) / Stylomastoid foramen_붓꼭지구멍(경유돌공) / Internal acoustic opening_속귀구멍(내이공),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Occipital bone_뒤통수뼈(후두골),머리 뒤와 바닥을 이루며 척수가 지나는 큰구멍이 있는 뼈,"마루뼈 2, 관자뼈 2, 나비뼈, 고리뼈",Foramen magnum_큰구멍(대후두공) / Occipital condyle_뒤통수뼈관절융기(후두과) / External occipital protuberance_바깥뒤통수뼈융기(외후두융기) / Superior nuchal line_위목덜미선(상항선) / Inferior nuchal line_아래목덜미선(하항선) / Hypoglossal canal_혀밑신경관(설하신경관) / Pharyngeal tubercle_인두결절,"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Sphenoid bone_나비뼈(접형골),머리뼈바닥 가운데에서 여러 머리뼈를 이어 주는 나비 모양 뼈,"보습뼈, 벌집뼈, 이마뼈, 뒤통수뼈, 마루뼈 2, 관자뼈 2, 광대뼈 2, 입천장뼈 2",Sella turcica_안장(터키안) / Greater wing_큰날개(대익) / Lesser wing_작은날개(소익) / Medial pterygoid plate_안쪽날개판(내측익돌판) / Lateral pterygoid plate_가쪽날개판(외측익돌판) / Optic canal_시각신경관(시신경관) / Superior orbital fissure_위눈확틈새(상안와열) / Foramen rotundum_원형구멍(정원공) / Foramen ovale_타원구멍(난원공) / Foramen spinosum_뇌막동맥구멍(극공),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Ethmoid_벌집뼈(사골),두 눈확 사이에서 코안 위벽과 코사이막 위쪽을 이루는 가벼운 뼈,"이마뼈, 나비뼈, 코뼈 2, 위턱뼈 2, 눈물뼈 2, 입천장뼈 2, 아래코선반 2, 보습뼈",Cribriform plate_체판(사판) / Crista galli_볏돌기(계관) / Perpendicular plate_수직판 / Superior nasal concha_위코선반(상비갑개) / Middle nasal concha_중간코선반(중비갑개) / Ethmoidal cells_벌집굴(사골동),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Vomer_보습뼈(서골),코사이막의 아래뒤쪽을 이루는 얇은 뼈,"나비뼈, 벌집뼈, 위턱뼈 2, 입천장뼈 2 (코사이막연골과도 닿음)",Ala of vomer_보습뼈날개(서골익),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Mandible_아래턱뼈(하악골),아래 치아를 지탱하고 턱관절에서 움직이는 얼굴의 가장 큰 뼈,관자뼈 2,Body of mandible_아래턱뼈몸통(하악체) / Ramus of mandible_아래턱뼈가지(하악지) / Angle of mandible_턱뼈각(하악각) / Condylar process_관절돌기 / Coronoid process_근육돌기(근돌기) / Mental foramen_턱끝구멍(이공) / Mandibular foramen_턱뼈구멍(하악공) / Mylohyoid line_턱목뿔근선(악설골근선) / Mental protuberance_턱끝융기(이융기) / Alveolar part_이틀부분(치조부),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Maxilla_위턱뼈(상악골),"위 치아를 지탱하고 눈확 바닥, 코안 옆벽, 단단입천장을 이루는 뼈","이마뼈, 벌집뼈, 코뼈, 광대뼈, 눈물뼈, 아래코선반, 입천장뼈, 보습뼈, 반대쪽 위턱뼈",Maxillary sinus_위턱굴(상악동) / Infraorbital foramen_눈확아래구멍(안와하공) / Frontal process_이마돌기(전두돌기) / Zygomatic process_광대돌기(관골돌기) / Alveolar process_이틀돌기(치조돌기) / Palatine process_입천장돌기(구개돌기) / Maxillary tuberosity_위턱뼈융기(상악결절),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Zygomatic bone_광대뼈(협골),뺨의 튀어나온 부분과 눈확 가쪽을 이루는 뼈,"이마뼈, 나비뼈, 관자뼈, 위턱뼈",Frontal process_이마돌기(전두돌기) / Temporal process_관자돌기(측두돌기) / Zygomaticofacial foramen_광대얼굴구멍(관골안면공),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Nasal bone_코뼈(비골),콧등 위쪽을 이루는 작은 뼈,"이마뼈, 벌집뼈, 반대쪽 코뼈, 위턱뼈",Ethmoidal groove_벌집뼈고랑(사골구),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Lacrimal bone_눈물뼈(누골),눈확 안쪽벽 앞부분의 가장 작고 얇은 얼굴뼈,"이마뼈, 벌집뼈, 위턱뼈, 아래코선반",Posterior lacrimal crest_뒤눈물능선(후누골릉) / Lacrimal groove_눈물고랑(누골구),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Palatine bone_입천장뼈(구개골),단단입천장 뒤쪽과 코안 옆벽 일부를 이루는 L자 모양 뼈,"나비뼈, 벌집뼈, 위턱뼈, 아래코선반, 보습뼈, 반대쪽 입천장뼈",Horizontal plate_수평판 / Perpendicular plate_수직판 / Pyramidal process_피라미드돌기(추체돌기) / Posterior nasal spine_뒤코가시(후비극) / Greater palatine foramen_큰입천장구멍(대구개공),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Inferior nasal concha_아래코선반(하비갑개),코안 옆벽 아래쪽에서 말려 있는 독립된 뼈,"벌집뼈, 위턱뼈, 눈물뼈, 입천장뼈",Lacrimal process_눈물돌기(누골돌기) / Maxillary process_위턱돌기(상악돌기),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+01_머리뼈,Hyoid bone_목뿔뼈(설골),다른 뼈와 관절하지 않고 목 앞쪽에 근육과 인대로 매달린 뼈,없음 (붓목뿔인대와 근육으로 매달림),Body of hyoid bone_목뿔뼈몸통(설골체) / Greater horn_큰뿔(대각) / Lesser horn_작은뿔(소각),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C1 Atlas_고리뼈(환추),몸통과 가시돌기가 없는 고리 모양의 첫째 목뼈,"뒤통수뼈, 중쇠뼈",Anterior arch_앞고리(전궁) / Posterior arch_뒤고리(후궁) / Lateral mass_가쪽덩이(외측괴) / Superior articular facet_위관절면(상관절와) / Transverse foramen_가로구멍(횡돌공) / Groove for vertebral artery_척추동맥고랑(추골동맥구),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C2 Axis_중쇠뼈(축추),치아돌기를 축으로 고리뼈가 돌게 하는 둘째 목뼈,"고리뼈, 셋째목뼈",Dens_치아돌기(치돌기) / Spinous process_가시돌기(극돌기) / Transverse foramen_가로구멍(횡돌공) / Superior articular facet_위관절면(상관절와),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C3 vertebra_셋째목뼈(제3경추),작은 몸통과 가로구멍이 있는 전형적인 목뼈,"중쇠뼈, 넷째목뼈",Vertebral body_척추뼈몸통(추체) / Transverse foramen_가로구멍(횡돌공) / Anterior tubercle of transverse process_가로돌기 앞결절(횡돌기 전결절) / Posterior tubercle of transverse process_가로돌기 뒤결절(횡돌기 후결절) / Uncinate process_갈고리돌기(구상돌기) / Bifid spinous process_갈라진 가시돌기(이분극돌기),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C4 vertebra_넷째목뼈(제4경추),작은 몸통과 가로구멍이 있는 전형적인 목뼈,"셋째목뼈, 다섯째목뼈",Vertebral body_척추뼈몸통(추체) / Transverse foramen_가로구멍(횡돌공) / Anterior tubercle of transverse process_가로돌기 앞결절(횡돌기 전결절) / Posterior tubercle of transverse process_가로돌기 뒤결절(횡돌기 후결절) / Uncinate process_갈고리돌기(구상돌기) / Bifid spinous process_갈라진 가시돌기(이분극돌기),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C5 vertebra_다섯째목뼈(제5경추),작은 몸통과 가로구멍이 있는 전형적인 목뼈,"넷째목뼈, 여섯째목뼈",Vertebral body_척추뼈몸통(추체) / Transverse foramen_가로구멍(횡돌공) / Anterior tubercle of transverse process_가로돌기 앞결절(횡돌기 전결절) / Posterior tubercle of transverse process_가로돌기 뒤결절(횡돌기 후결절) / Uncinate process_갈고리돌기(구상돌기) / Bifid spinous process_갈라진 가시돌기(이분극돌기),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C6 vertebra_여섯째목뼈(제6경추),작은 몸통과 가로구멍이 있는 전형적인 목뼈,"다섯째목뼈, 일곱째목뼈",Vertebral body_척추뼈몸통(추체) / Transverse foramen_가로구멍(횡돌공) / Anterior tubercle of transverse process_가로돌기 앞결절(횡돌기 전결절) / Posterior tubercle of transverse process_가로돌기 뒤결절(횡돌기 후결절) / Uncinate process_갈고리돌기(구상돌기) / Bifid spinous process_갈라진 가시돌기(이분극돌기),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,C7 vertebra_일곱째목뼈(제7경추),긴 가시돌기가 피부 아래에서 만져지는 솟을뼈,"여섯째목뼈, 첫째등뼈",Long spinous process_긴 가시돌기(장극돌기) / Transverse process_가로돌기(횡돌기) / Transverse foramen_가로구멍(횡돌공),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T1 vertebra_첫째등뼈(제1흉추),갈비뼈와 관절하는 등뼈,"일곱째목뼈, 둘째등뼈, 첫째·둘째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T2 vertebra_둘째등뼈(제2흉추),갈비뼈와 관절하는 등뼈,"첫째등뼈, 셋째등뼈, 둘째·셋째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T3 vertebra_셋째등뼈(제3흉추),갈비뼈와 관절하는 등뼈,"둘째등뼈, 넷째등뼈, 셋째·넷째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T4 vertebra_넷째등뼈(제4흉추),갈비뼈와 관절하는 등뼈,"셋째등뼈, 다섯째등뼈, 넷째·다섯째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T5 vertebra_다섯째등뼈(제5흉추),갈비뼈와 관절하는 등뼈,"넷째등뼈, 여섯째등뼈, 다섯째·여섯째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T6 vertebra_여섯째등뼈(제6흉추),갈비뼈와 관절하는 등뼈,"다섯째등뼈, 일곱째등뼈, 여섯째·일곱째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T7 vertebra_일곱째등뼈(제7흉추),갈비뼈와 관절하는 등뼈,"여섯째등뼈, 여덟째등뼈, 일곱째·여덟째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T8 vertebra_여덟째등뼈(제8흉추),갈비뼈와 관절하는 등뼈,"일곱째등뼈, 아홉째등뼈, 여덟째·아홉째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T9 vertebra_아홉째등뼈(제9흉추),갈비뼈와 관절하는 등뼈,"여덟째등뼈, 열째등뼈, 아홉째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+02_척추,T10 vertebra_열째등뼈(제10흉추),갈비뼈와 관절하는 등뼈,"아홉째등뼈, 열한째등뼈, 열째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Transverse costal facet_가로돌기갈비오목(횡돌늑골와) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T11 vertebra_열한째등뼈(제11흉추),온전한 갈비오목 하나씩이 있고 가로돌기에는 갈비오목이 없는 등뼈,"열째등뼈, 열두째등뼈, 열한째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,T12 vertebra_열두째등뼈(제12흉추),온전한 갈비오목 하나씩이 있고 가로돌기에는 갈비오목이 없는 등뼈,"열한째등뼈, 첫째허리뼈, 열두째갈비뼈",Vertebral body_척추뼈몸통(추체) / Costal facet_갈비오목(늑골와) / Transverse process_가로돌기(횡돌기) / Spinous process_가시돌기(극돌기) / Lamina of vertebral arch_척추뼈고리판(추궁판),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,L1 vertebra_첫째허리뼈(제1요추),큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈,"열두째등뼈, 둘째허리뼈",Vertebral body_척추뼈몸통(추체) / Costal process_갈비돌기(늑골돌기) / Mammillary process_꼭지돌기(유두돌기) / Accessory process_덧돌기(부돌기) / Spinous process_가시돌기(극돌기) / Pedicle of vertebral arch_척추뼈고리뿌리(추궁근),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,L2 vertebra_둘째허리뼈(제2요추),큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈,"첫째허리뼈, 셋째허리뼈",Vertebral body_척추뼈몸통(추체) / Costal process_갈비돌기(늑골돌기) / Mammillary process_꼭지돌기(유두돌기) / Accessory process_덧돌기(부돌기) / Spinous process_가시돌기(극돌기) / Pedicle of vertebral arch_척추뼈고리뿌리(추궁근),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,L3 vertebra_셋째허리뼈(제3요추),큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈,"둘째허리뼈, 넷째허리뼈",Vertebral body_척추뼈몸통(추체) / Costal process_갈비돌기(늑골돌기) / Mammillary process_꼭지돌기(유두돌기) / Accessory process_덧돌기(부돌기) / Spinous process_가시돌기(극돌기) / Pedicle of vertebral arch_척추뼈고리뿌리(추궁근),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,L4 vertebra_넷째허리뼈(제4요추),큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈,"셋째허리뼈, 다섯째허리뼈",Vertebral body_척추뼈몸통(추체) / Costal process_갈비돌기(늑골돌기) / Mammillary process_꼭지돌기(유두돌기) / Accessory process_덧돌기(부돌기) / Spinous process_가시돌기(극돌기) / Pedicle of vertebral arch_척추뼈고리뿌리(추궁근),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,L5 vertebra_다섯째허리뼈(제5요추),큰 콩팥 모양 몸통으로 체중을 받치는 허리뼈,"넷째허리뼈, 엉치뼈",Vertebral body_척추뼈몸통(추체) / Costal process_갈비돌기(늑골돌기) / Mammillary process_꼭지돌기(유두돌기) / Accessory process_덧돌기(부돌기) / Spinous process_가시돌기(극돌기) / Pedicle of vertebral arch_척추뼈고리뿌리(추궁근),"anterior, lateral, posterior, superior",있음,,미완료
+02_척추,Sacrum_엉치뼈(천골),다섯 엉치척추뼈가 붙어 골반 뒤벽을 이루는 뼈,"다섯째허리뼈, 꼬리뼈, 볼기뼈 2",Base of sacrum_엉치뼈바닥(천골저) / Promontory_엉치뼈곶(갑각) / Auricular surface_귓바퀴면(이상면) / Anterior sacral foramina_앞엉치뼈구멍(전천골공) / Posterior sacral foramina_뒤엉치뼈구멍(후천골공) / Median sacral crest_정중엉치뼈능선(정중천골릉) / Sacral hiatus_엉치뼈틈새(천골열공),"anterior, lateral, posterior, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+03_가슴,Manubrium of sternum_복장뼈자루(흉골병),복장뼈의 위쪽 부분,"빗장뼈 2, 첫째·둘째갈비연골, 복장뼈몸통",Jugular notch_목아래패임(경절흔) / Clavicular notch_빗장패임(쇄골절흔) / Sternal angle_복장뼈각(흉골각),"anterior, lateral, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+03_가슴,Body of sternum_복장뼈몸통(흉골체),가슴우리 앞벽 가운데의 긴 부분,"복장뼈자루, 칼돌기, 둘째–일곱째갈비연골",Costal notches_갈비패임(늑골절흔) / Sternal angle_복장뼈각(흉골각),"anterior, lateral, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+03_가슴,Xiphoid process_칼돌기(검상돌기),복장뼈 아래 끝의 작은 돌기로 나이가 들며 뼈가 됨,"복장뼈몸통, 일곱째갈비연골(일부)",Xiphisternal joint_칼몸통결합(검흉결합),"anterior, lateral, posterior",있음,,미완료
+03_가슴,Rib 01_첫째갈비뼈(제1늑골),가장 짧고 넓으며 굽이가 큰 참갈비뼈,"첫째등뼈, 첫째갈비연골",Scalene tubercle_앞목갈비근결절(전사각근결절) / Groove for subclavian artery_빗장밑동맥고랑(쇄골하동맥구) / Groove for subclavian vein_빗장밑정맥고랑(쇄골하정맥구) / Head of rib_갈비뼈머리(늑골두) / Tubercle of rib_갈비뼈결절(늑골결절),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 02_둘째갈비뼈(제2늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"첫째·둘째등뼈, 둘째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 03_셋째갈비뼈(제3늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"둘째·셋째등뼈, 셋째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 04_넷째갈비뼈(제4늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"셋째·넷째등뼈, 넷째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 05_다섯째갈비뼈(제5늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"넷째·다섯째등뼈, 다섯째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 06_여섯째갈비뼈(제6늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"다섯째·여섯째등뼈, 여섯째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 07_일곱째갈비뼈(제7늑골),복장뼈에 자기 갈비연골로 이어지는 참갈비뼈,"여섯째·일곱째등뼈, 일곱째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 08_여덟째갈비뼈(제8늑골),위쪽 갈비연골을 거쳐 복장뼈에 이어지는 거짓갈비뼈,"일곱째·여덟째등뼈, 여덟째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 09_아홉째갈비뼈(제9늑골),위쪽 갈비연골을 거쳐 복장뼈에 이어지는 거짓갈비뼈,"여덟째·아홉째등뼈, 아홉째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 10_열째갈비뼈(제10늑골),위쪽 갈비연골을 거쳐 복장뼈에 이어지는 거짓갈비뼈,"열째등뼈, 열째갈비연골",Head of rib_갈비뼈머리(늑골두) / Neck of rib_갈비뼈목(늑골경) / Tubercle of rib_갈비뼈결절(늑골결절) / Angle of rib_갈비뼈각(늑골각) / Costal groove_갈비뼈고랑(늑골구),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 11_열한째갈비뼈(제11늑골),앞쪽 끝이 복장뼈에 이어지지 않는 뜬갈비뼈,열한째등뼈,Head of rib_갈비뼈머리(늑골두),"anterior, lateral, posterior, superior",있음,,미완료
+03_가슴,Rib 12_열두째갈비뼈(제12늑골),앞쪽 끝이 복장뼈에 이어지지 않는 뜬갈비뼈,열두째등뼈,Head of rib_갈비뼈머리(늑골두),"anterior, lateral, posterior, superior",있음,,미완료
+04_팔,Clavicle_빗장뼈(쇄골),팔을 몸통뼈대에 이어 주는 S자 모양 뼈,"복장뼈, 첫째갈비연골, 어깨뼈봉우리",Lateral third of clavicle_빗장뼈 가쪽 1/3(쇄골 외측 1/3) / Sternal end_복장끝(흉골단) / Acromial end_봉우리끝(견봉단) / Conoid tubercle_원뿔인대결절(원추인대결절) / Trapezoid line_마름모인대선(능형인대선) / Subclavian groove_빗장밑근고랑(쇄골하근구),"anterior, inferior, posterior, superior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+04_팔,Scapula_어깨뼈(견갑골),가슴우리 뒤에 놓여 위팔뼈머리를 받는 세모난 납작뼈,"위팔뼈, 빗장뼈",Supraspinous fossa of scapula_어깨뼈 가시위오목(극상와) / Infraspinous fossa of scapula_어깨뼈 가시아래오목(극하와) / Subscapular fossa of scapula_어깨뼈밑오목(견갑하와) / Lateral border of scapula_어깨뼈 가쪽모서리(외측연) / Acromion_어깨뼈봉우리(견봉) / Spine of scapula_어깨뼈가시(견갑극) / Coracoid process_부리돌기(오훼돌기) / Supraglenoid tubercle_오목위결절(관절상결절) / Glenoid cavity_접시오목(관절와) / Superior angle_위각(상각) / Inferior angle_아래각(하각) / Medial border_안쪽모서리(내측연) / Infraglenoid tubercle_오목아래결절(관절하결절) / Suprascapular notch_어깨뼈패임(견갑절흔),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+04_팔,Humerus_위팔뼈(상완골),어깨에서 팔꿉까지 이어지는 위팔의 긴뼈,"어깨뼈, 노뼈, 자뼈",Greater tubercle of humerus_위팔뼈 큰결절(대결절) / Lesser tubercle of humerus_위팔뼈 작은결절(소결절) / Deltoid tuberosity of humerus_위팔뼈 세모근거친면(삼각근조면) / Head of humerus_위팔뼈머리(상완골두) / Anatomical neck_해부목(해부경) / Surgical neck_외과목(외과경) / Intertubercular sulcus_결절사이고랑(결절간구) / Radial groove_노신경고랑(요골신경구) / Medial epicondyle_안쪽위관절융기(내측상과) / Lateral epicondyle_가쪽위관절융기(외측상과) / Capitulum_작은머리(소두) / Trochlea_도르래(활차) / Olecranon fossa_팔꿈치오목(주두와),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+04_팔,Radius_노뼈(요골),아래팔 엄지 쪽에서 엎침과 뒤침 때 자뼈 둘레를 도는 뼈,"위팔뼈, 자뼈, 손배뼈, 반달뼈",Head of radius_노뼈머리(요골두) / Neck of radius_노뼈목(요골경) / Radial tuberosity_노뼈거친면(요골조면) / Styloid process_붓돌기(경상돌기) / Dorsal tubercle_등쪽결절(배측결절) / Ulnar notch_자패임(척골절흔),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+04_팔,Ulna_자뼈(척골),아래팔 새끼손가락 쪽에서 팔꿉관절의 경첩을 이루는 뼈,"위팔뼈, 노뼈",Olecranon_팔꿈치머리(주두) / Coronoid process_갈고리돌기(구상돌기) / Trochlear notch_도르래패임(활차절흔) / Radial notch_노패임(요골절흔) / Ulnar tuberosity_자뼈거친면(척골조면) / Head of ulna_자뼈머리(척골두) / Styloid process_붓돌기(경상돌기),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈) / OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+05_손,Scaphoid_손배뼈(주상골),손목뼈 가운데 가장 잘 부러지는 몸쪽 줄의 뼈,"노뼈, 반달뼈, 알머리뼈, 큰마름뼈, 작은마름뼈",Tubercle of scaphoid_손배뼈결절(주상골결절) / Waist of scaphoid_손배뼈허리(주상골요부),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Lunate_반달뼈(월상골),몸쪽 줄 가운데의 반달 모양 손목뼈,"노뼈, 손배뼈, 세모뼈, 알머리뼈, 갈고리뼈",Radial articular surface_노뼈쪽 관절면(요골측 관절면),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Triquetral_세모뼈(삼각골),몸쪽 줄 자쪽의 피라미드 모양 손목뼈,"반달뼈, 콩알뼈, 갈고리뼈 (관절원반을 사이에 두고 자뼈와 마주함)",Facet for pisiform_콩알뼈관절면(두상골관절면),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Pisiform_콩알뼈(두상골),자쪽손목굽힘근 힘줄 속에 있는 콩 모양 종자뼈,세모뼈,Facet for triquetral_세모뼈관절면(삼각골관절면),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Trapezium_큰마름뼈(대능형골),엄지의 안장관절을 이루는 먼쪽 줄의 손목뼈,"손배뼈, 작은마름뼈, 첫째·둘째손허리뼈",Tubercle of trapezium_큰마름뼈결절(대능형골결절) / Groove for flexor carpi radialis_노쪽손목굽힘근고랑(요측수근굴근구),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Trapezoid_작은마름뼈(소능형골),둘째손허리뼈를 받치는 쐐기 모양 손목뼈,"손배뼈, 큰마름뼈, 알머리뼈, 둘째손허리뼈",Facet for second metacarpal_둘째손허리뼈관절면(제2중수골관절면),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Capitate_알머리뼈(유두골),손목 가운데에 있는 가장 큰 손목뼈,"손배뼈, 반달뼈, 작은마름뼈, 갈고리뼈, 둘째–넷째손허리뼈",Head of capitate_알머리뼈머리(유두골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Hamate_갈고리뼈(유구골),손바닥 쪽으로 갈고리가 나온 먼쪽 줄 자쪽의 손목뼈,"반달뼈, 세모뼈, 알머리뼈, 넷째·다섯째손허리뼈",Hook of hamate_갈고리뼈갈고리(유구골구),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Metacarpal 1_첫째손허리뼈(제1중수골),엄지의 짧고 굵은 손허리뼈,"큰마름뼈, 엄지손가락 첫마디뼈",Base of metacarpal_손허리뼈바닥(중수골저) / Head of metacarpal_손허리뼈머리(중수골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Metacarpal 2_둘째손허리뼈(제2중수골),집게손가락 쪽의 가장 긴 손허리뼈,"큰마름뼈, 작은마름뼈, 알머리뼈, 셋째손허리뼈, 집게손가락 첫마디뼈",Base of metacarpal_손허리뼈바닥(중수골저) / Head of metacarpal_손허리뼈머리(중수골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Metacarpal 3_셋째손허리뼈(제3중수골),바닥 등쪽에 붓돌기가 있는 가운데 손허리뼈,"알머리뼈, 둘째·넷째손허리뼈, 가운뎃손가락 첫마디뼈",Styloid process_붓돌기(경상돌기) / Base of metacarpal_손허리뼈바닥(중수골저) / Head of metacarpal_손허리뼈머리(중수골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Metacarpal 4_넷째손허리뼈(제4중수골),반지손가락 쪽 손허리뼈,"알머리뼈, 갈고리뼈, 셋째·다섯째손허리뼈, 반지손가락 첫마디뼈",Base of metacarpal_손허리뼈바닥(중수골저) / Head of metacarpal_손허리뼈머리(중수골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Metacarpal 5_다섯째손허리뼈(제5중수골),새끼손가락 쪽 손허리뼈,"갈고리뼈, 넷째손허리뼈, 새끼손가락 첫마디뼈",Base of metacarpal_손허리뼈바닥(중수골저) / Head of metacarpal_손허리뼈머리(중수골두),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+05_손,Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골),엄지손가락의 가장 몸쪽 마디뼈,"첫째손허리뼈, 엄지손가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골),엄지손가락 끝의 마디뼈로 손톱을 받침,엄지손가락 첫마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골),집게손가락의 가장 몸쪽 마디뼈,"둘째손허리뼈, 집게손가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골),집게손가락의 가운데 마디뼈,"집게손가락 첫마디뼈, 집게손가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골),집게손가락 끝의 마디뼈로 손톱을 받침,집게손가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골),가운뎃손가락의 가장 몸쪽 마디뼈,"셋째손허리뼈, 가운뎃손가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골),가운뎃손가락의 가운데 마디뼈,"가운뎃손가락 첫마디뼈, 가운뎃손가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골),가운뎃손가락 끝의 마디뼈로 손톱을 받침,가운뎃손가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골),반지손가락의 가장 몸쪽 마디뼈,"넷째손허리뼈, 반지손가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골),반지손가락의 가운데 마디뼈,"반지손가락 첫마디뼈, 반지손가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골),반지손가락 끝의 마디뼈로 손톱을 받침,반지손가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골),새끼손가락의 가장 몸쪽 마디뼈,"다섯째손허리뼈, 새끼손가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골),새끼손가락의 가운데 마디뼈,"새끼손가락 첫마디뼈, 새끼손가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"anterior, lateral, medial, posterior",있음,,미완료
+05_손,Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골),새끼손가락 끝의 마디뼈로 손톱을 받침,새끼손가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"anterior, lateral, medial, posterior",있음,,미완료
+06_다리,Hip bone_볼기뼈(관골),"엉덩뼈, 궁둥뼈, 두덩뼈가 절구에서 붙어 골반을 이루는 뼈","엉치뼈, 넙다리뼈, 반대쪽 볼기뼈",Iliac crest_엉덩뼈능선(장골릉) / Anterior superior iliac spine_위앞엉덩뼈가시(전상장골극) / Anterior inferior iliac spine_아래앞엉덩뼈가시(전하장골극) / Posterior superior iliac spine_위뒤엉덩뼈가시(후상장골극) / Acetabulum_절구(관골구) / Ischial tuberosity_궁둥뼈결절(좌골결절) / Ischial spine_궁둥뼈가시(좌골극) / Greater sciatic notch_큰궁둥패임(대좌골절흔) / Pubic symphysis_두덩결합(치골결합) / Pubic tubercle_두덩뼈결절(치골결절) / Obturator foramen_폐쇄구멍(폐쇄공),"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+06_다리,Femur_넙다리뼈(대퇴골),몸에서 가장 길고 튼튼한 넙다리의 뼈,"볼기뼈, 무릎뼈, 정강뼈",Head of femur_넙다리뼈머리(대퇴골두) / Neck of femur_넙다리뼈목(대퇴골경) / Greater trochanter_큰돌기(대전자) / Lesser trochanter_작은돌기(소전자) / Intertrochanteric line_돌기사이선(전자간선) / Gluteal tuberosity_볼기근거친면(둔근조면) / Linea aspera_거친선(조선) / Adductor tubercle_모음근결절(내전근결절) / Medial condyle_안쪽관절융기(내측과) / Lateral condyle_가쪽관절융기(외측과) / Intercondylar fossa_융기사이오목(과간와),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+06_다리,Patella_무릎뼈(슬개골),넙다리네갈래근 힘줄 속에 있는 가장 큰 종자뼈,넙다리뼈,Base of patella_무릎뼈바닥(슬개골저) / Apex of patella_무릎뼈끝(슬개골첨) / Articular surface_관절면,"anterior, lateral, medial, posterior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈) / OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+06_다리,Tibia_정강뼈(경골),체중을 발목으로 전하는 종아리 안쪽의 굵은 뼈,"넙다리뼈, 종아리뼈, 목말뼈",Medial condyle_안쪽관절융기(내측과) / Lateral condyle_가쪽관절융기(외측과) / Intercondylar eminence_융기사이융기(과간융기) / Tibial tuberosity_정강뼈거친면(경골조면) / Anterior border_앞모서리(전연) / Soleal line_가자미근선 / Medial malleolus_안쪽복사(내과) / Fibular notch_종아리패임(비골절흔),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+06_다리,Fibula_종아리뼈(비골),근육이 붙고 발목 가쪽을 안정시키는 종아리 가쪽의 가는 뼈,"정강뼈, 목말뼈",Head of fibula_종아리뼈머리(비골두) / Neck of fibula_종아리뼈목(비골경) / Lateral malleolus_가쪽복사(외과) / Malleolar fossa_가쪽복사오목(외과와),"anterior, lateral, medial, posterior",있음,"OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+07_발,Talus_목말뼈(거골),근육이 붙지 않고 발목관절을 이루는 뼈,"정강뼈, 종아리뼈, 발꿈치뼈, 발배뼈",Trochlea of talus_목말뼈도르래(거골활차) / Head of talus_목말뼈머리(거골두) / Neck of talus_목말뼈목(거골경) / Sulcus tali_목말뼈고랑(거골구),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈) / OpenStax Anatomy and Physiology 2e, 8장 (관절하는 뼈)",미완료
+07_발,Calcaneus_발꿈치뼈(종골),발꿈치를 이루는 가장 큰 발목뼈,"목말뼈, 입방뼈",Calcaneal tuberosity_발꿈치뼈융기(종골융기) / Sustentaculum tali_목말받침돌기(재거돌기) / Medial process_안쪽돌기(내측돌기) / Lateral process_가쪽돌기(외측돌기),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Navicular_발배뼈(족주상골),안쪽세로발활의 정점에 있는 배 모양 뼈,"목말뼈, 쐐기뼈 3 (때로 입방뼈)",Tuberosity of navicular_발배뼈거친면(주상골조면),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Cuboid_입방뼈(입방골),발 가쪽의 입방 모양 발목뼈,"발꿈치뼈, 가쪽쐐기뼈, 넷째·다섯째발허리뼈 (때로 발배뼈)",Groove for fibularis longus tendon_긴종아리근힘줄고랑(장비골근건구) / Tuberosity of cuboid_입방뼈거친면(입방골조면),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Medial cuneiform_안쪽쐐기뼈(내측설상골),쐐기뼈 가운데 가장 큰 뼈,"발배뼈, 중간쐐기뼈, 첫째·둘째발허리뼈",Facet for first metatarsal_첫째발허리뼈관절면(제1중족골관절면),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Intermediate cuneiform_중간쐐기뼈(중간설상골),쐐기뼈 가운데 가장 작은 뼈,"발배뼈, 안쪽·가쪽쐐기뼈, 둘째발허리뼈",Facet for second metatarsal_둘째발허리뼈관절면(제2중족골관절면),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Lateral cuneiform_가쪽쐐기뼈(외측설상골),발등 가운데의 쐐기뼈,"발배뼈, 중간쐐기뼈, 입방뼈, 둘째–넷째발허리뼈",Facet for third metatarsal_셋째발허리뼈관절면(제3중족골관절면),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Sesamoid bones of foot_발종자뼈(족종자골),짧은엄지굽힘근 힘줄 속에서 첫째발허리뼈머리 밑에 놓인 작은 종자뼈,첫째발허리뼈머리,Medial sesamoid_안쪽종자뼈(내측종자골) / Lateral sesamoid_가쪽종자뼈(외측종자골),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Metatarsal 1_첫째발허리뼈(제1중족골),가장 짧고 굵으며 걸을 때 체중을 많이 받는 발허리뼈,"안쪽쐐기뼈, 엄지발가락 첫마디뼈, 종자뼈",Base of metatarsal_발허리뼈바닥(중족골저) / Head of metatarsal_발허리뼈머리(중족골두),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Metatarsal 2_둘째발허리뼈(제2중족골),바닥이 세 쐐기뼈 사이에 끼인 가장 긴 발허리뼈,"쐐기뼈 3, 셋째발허리뼈, 둘째발가락 첫마디뼈",Base of metatarsal_발허리뼈바닥(중족골저) / Head of metatarsal_발허리뼈머리(중족골두),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Metatarsal 3_셋째발허리뼈(제3중족골),가운데 발허리뼈,"가쪽쐐기뼈, 둘째·넷째발허리뼈, 셋째발가락 첫마디뼈",Base of metatarsal_발허리뼈바닥(중족골저) / Head of metatarsal_발허리뼈머리(중족골두),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Metatarsal 4_넷째발허리뼈(제4중족골),넷째발가락 쪽 발허리뼈,"입방뼈, 가쪽쐐기뼈, 셋째·다섯째발허리뼈, 넷째발가락 첫마디뼈",Base of metatarsal_발허리뼈바닥(중족골저) / Head of metatarsal_발허리뼈머리(중족골두),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Metatarsal 5_다섯째발허리뼈(제5중족골),바닥 가쪽에 큰 거친면이 있는 발허리뼈,"입방뼈, 넷째발허리뼈, 새끼발가락 첫마디뼈",Tuberosity of fifth metatarsal_다섯째발허리뼈거친면(제5중족골조면) / Base of metatarsal_발허리뼈바닥(중족골저) / Head of metatarsal_발허리뼈머리(중족골두),"inferior, lateral, medial, superior",있음,"Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org (관절하는 뼈)",미완료
+07_발,Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골),엄지발가락의 가장 몸쪽 마디뼈,"첫째발허리뼈, 엄지발가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골),엄지발가락 끝의 마디뼈로 발톱을 받침,엄지발가락 첫마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골),둘째발가락의 가장 몸쪽 마디뼈,"둘째발허리뼈, 둘째발가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골),둘째발가락의 가운데 마디뼈,"둘째발가락 첫마디뼈, 둘째발가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골),둘째발가락 끝의 마디뼈로 발톱을 받침,둘째발가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골),셋째발가락의 가장 몸쪽 마디뼈,"셋째발허리뼈, 셋째발가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골),셋째발가락의 가운데 마디뼈,"셋째발가락 첫마디뼈, 셋째발가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골),셋째발가락 끝의 마디뼈로 발톱을 받침,셋째발가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골),넷째발가락의 가장 몸쪽 마디뼈,"넷째발허리뼈, 넷째발가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골),넷째발가락의 가운데 마디뼈,"넷째발가락 첫마디뼈, 넷째발가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골),넷째발가락 끝의 마디뼈로 발톱을 받침,넷째발가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골),새끼발가락의 가장 몸쪽 마디뼈,"다섯째발허리뼈, 새끼발가락 중간마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골),새끼발가락의 가운데 마디뼈,"새끼발가락 첫마디뼈, 새끼발가락 끝마디뼈",Base of phalanx_마디뼈바닥(지골저) / Head of phalanx_마디뼈머리(지골두),"inferior, lateral, medial, superior",있음,,미완료
+07_발,Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골),새끼발가락 끝의 마디뼈로 발톱을 받침,새끼발가락 중간마디뼈,Base of phalanx_마디뼈바닥(지골저) / Tuberosity of distal phalanx_끝마디뼈거친면(말절골조면),"inferior, lateral, medial, superior",있음,,미완료

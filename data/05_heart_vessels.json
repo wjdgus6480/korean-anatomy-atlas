@@ -1237,5 +1237,534 @@
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
   "expert_reviewed": false
+ },
+ {
+  "id": "common_carotid_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Common carotid artery",
+   "ko": "온목동맥",
+   "ko_old": "총경동맥",
+   "display": "Common carotid artery_온목동맥(총경동맥)"
+  },
+  "side": "whole",
+  "function": "머리와 목에 혈액 공급. 보통 C3–C4 높이에서 속목동맥과 바깥목동맥으로 갈라짐",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Common carotid artery_온목동맥(총경동맥)/Common carotid artery_온목동맥(총경동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Common carotid artery_온목동맥(총경동맥)/Common carotid artery_온목동맥(총경동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Common carotid artery_온목동맥(총경동맥)/Common carotid artery_온목동맥(총경동맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Common carotid artery_온목동맥(총경동맥)/Common carotid artery_온목동맥(총경동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에는 갈라지기 전까지의 줄기 일부만 있음",
+  "source": "BodyParts3D 4.0 (FJ3483, FJ3564)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "brachiocephalic_trunk",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Brachiocephalic trunk",
+   "ko": "팔머리동맥",
+   "ko_old": "완두동맥",
+   "display": "Brachiocephalic trunk_팔머리동맥(완두동맥)"
+  },
+  "side": "whole",
+  "function": "대동맥활의 첫째가지. 오른온목동맥과 오른빗장밑동맥으로 갈라짐",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Brachiocephalic trunk_팔머리동맥(완두동맥)/Brachiocephalic trunk_팔머리동맥(완두동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Brachiocephalic trunk_팔머리동맥(완두동맥)/Brachiocephalic trunk_팔머리동맥(완두동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Brachiocephalic trunk_팔머리동맥(완두동맥)/Brachiocephalic trunk_팔머리동맥(완두동맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Brachiocephalic trunk_팔머리동맥(완두동맥)/Brachiocephalic trunk_팔머리동맥(완두동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3417)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "vertebral_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Vertebral artery",
+   "ko": "척추동맥",
+   "ko_old": "추골동맥",
+   "display": "Vertebral artery_척추동맥(추골동맥)"
+  },
+  "side": "right",
+  "function": "빗장밑동맥에서 나와 C6–C1 가로구멍을 지나 뇌줄기, 소뇌, 대뇌 뒤쪽에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Vertebral artery_척추동맥(추골동맥)/Vertebral artery_척추동맥(추골동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Vertebral artery_척추동맥(추골동맥)/Vertebral artery_척추동맥(추골동맥)_right_lateral.png",
+   "posterior": "05_심장과혈관/2D/Vertebral artery_척추동맥(추골동맥)/Vertebral artery_척추동맥(추골동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "05_심장과혈관/2D/Vertebral artery_척추동맥(추골동맥)/Vertebral artery_척추동맥(추골동맥)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Vertebral artery_척추동맥(추골동맥)/Vertebral artery_척추동맥(추골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1725)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "internal_thoracic_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Internal thoracic artery",
+   "ko": "속가슴동맥",
+   "ko_old": "내흉동맥",
+   "display": "Internal thoracic artery_속가슴동맥(내흉동맥)"
+  },
+  "side": "whole",
+  "function": "앞가슴벽과 젖샘에 혈액 공급. 심장동맥우회술의 이식혈관으로도 쓰임",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Internal thoracic artery_속가슴동맥(내흉동맥)/Internal thoracic artery_속가슴동맥(내흉동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Internal thoracic artery_속가슴동맥(내흉동맥)/Internal thoracic artery_속가슴동맥(내흉동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Internal thoracic artery_속가슴동맥(내흉동맥)/Internal thoracic artery_속가슴동맥(내흉동맥)_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Internal thoracic artery_속가슴동맥(내흉동맥)/Internal thoracic artery_속가슴동맥(내흉동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1937, FJ1972)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "superficial_palmar_arch",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Superficial palmar arch",
+   "ko": "얕은손바닥동맥활",
+   "ko_old": "천장동맥궁",
+   "display": "Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)"
+  },
+  "side": "right",
+  "function": "주로 자동맥이 이루며 손가락으로 가는 온바닥쪽손가락동맥을 냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)_right_anterior.png",
+   "inferior": "05_심장과혈관/2D/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)_right_inferior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)/Superficial palmar arch_얕은손바닥동맥활(천장동맥궁)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2300)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "deep_palmar_arch",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Deep palmar arch",
+   "ko": "깊은손바닥동맥활",
+   "ko_old": "심장동맥궁",
+   "display": "Deep palmar arch_깊은손바닥동맥활(심장동맥궁)"
+  },
+  "side": "right",
+  "function": "주로 노동맥이 이루며 손바닥 깊은 곳에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)_right_anterior.png",
+   "inferior": "05_심장과혈관/2D/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)_right_inferior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)/Deep palmar arch_깊은손바닥동맥활(심장동맥궁)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2279)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "external_iliac_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "External iliac artery",
+   "ko": "바깥엉덩동맥",
+   "ko_old": "외장골동맥",
+   "display": "External iliac artery_바깥엉덩동맥(외장골동맥)"
+  },
+  "side": "whole",
+  "function": "샅고랑인대 아래에서 넙다리동맥이 되는 다리의 주된 동맥",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/External iliac artery_바깥엉덩동맥(외장골동맥)/External iliac artery_바깥엉덩동맥(외장골동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/External iliac artery_바깥엉덩동맥(외장골동맥)/External iliac artery_바깥엉덩동맥(외장골동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/External iliac artery_바깥엉덩동맥(외장골동맥)/External iliac artery_바깥엉덩동맥(외장골동맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/External iliac artery_바깥엉덩동맥(외장골동맥)/External iliac artery_바깥엉덩동맥(외장골동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3466, FJ3567)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "internal_iliac_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Internal iliac artery",
+   "ko": "속엉덩동맥",
+   "ko_old": "내장골동맥",
+   "display": "Internal iliac artery_속엉덩동맥(내장골동맥)"
+  },
+  "side": "right",
+  "function": "골반 장기, 볼기, 샅에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Internal iliac artery_속엉덩동맥(내장골동맥)/Internal iliac artery_속엉덩동맥(내장골동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Internal iliac artery_속엉덩동맥(내장골동맥)/Internal iliac artery_속엉덩동맥(내장골동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Internal iliac artery_속엉덩동맥(내장골동맥)/Internal iliac artery_속엉덩동맥(내장골동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Internal iliac artery_속엉덩동맥(내장골동맥)/Internal iliac artery_속엉덩동맥(내장골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에는 줄기 부분만 있음",
+  "source": "BodyParts3D 4.0 (FJ3569)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "internal_jugular_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Internal jugular vein",
+   "ko": "속목정맥",
+   "ko_old": "내경정맥",
+   "display": "Internal jugular vein_속목정맥(내경정맥)"
+  },
+  "side": "right",
+  "function": "뇌, 얼굴, 목의 혈액을 모아 빗장밑정맥과 합쳐 팔머리정맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Internal jugular vein_속목정맥(내경정맥)/Internal jugular vein_속목정맥(내경정맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Internal jugular vein_속목정맥(내경정맥)/Internal jugular vein_속목정맥(내경정맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Internal jugular vein_속목정맥(내경정맥)/Internal jugular vein_속목정맥(내경정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Internal jugular vein_속목정맥(내경정맥)/Internal jugular vein_속목정맥(내경정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에는 아래쪽 일부만 있음",
+  "source": "BodyParts3D 4.0 (FJ3585)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "brachiocephalic_veins",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Brachiocephalic veins",
+   "ko": "팔머리정맥",
+   "ko_old": "완두정맥",
+   "display": "Brachiocephalic veins_팔머리정맥(완두정맥)"
+  },
+  "side": "whole",
+  "function": "속목정맥과 빗장밑정맥이 합쳐진 정맥. 좌우가 합쳐 위대정맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Brachiocephalic veins_팔머리정맥(완두정맥)/Brachiocephalic veins_팔머리정맥(완두정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Brachiocephalic veins_팔머리정맥(완두정맥)/Brachiocephalic veins_팔머리정맥(완두정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Brachiocephalic veins_팔머리정맥(완두정맥)/Brachiocephalic veins_팔머리정맥(완두정맥)_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Brachiocephalic veins_팔머리정맥(완두정맥)/Brachiocephalic veins_팔머리정맥(완두정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3583, FJ3482)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "superior_mesenteric_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Superior mesenteric vein",
+   "ko": "위창자간막정맥",
+   "ko_old": "상장간막정맥",
+   "display": "Superior mesenteric vein_위창자간막정맥(상장간막정맥)"
+  },
+  "side": "whole",
+  "function": "작은창자와 큰창자 앞부분의 혈액을 모으며 지라정맥과 합쳐 간문맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Superior mesenteric vein_위창자간막정맥(상장간막정맥)/Superior mesenteric vein_위창자간막정맥(상장간막정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Superior mesenteric vein_위창자간막정맥(상장간막정맥)/Superior mesenteric vein_위창자간막정맥(상장간막정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Superior mesenteric vein_위창자간막정맥(상장간막정맥)/Superior mesenteric vein_위창자간막정맥(상장간막정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Superior mesenteric vein_위창자간막정맥(상장간막정맥)/Superior mesenteric vein_위창자간막정맥(상장간막정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3647)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "inferior_mesenteric_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Inferior mesenteric vein",
+   "ko": "아래창자간막정맥",
+   "ko_old": "하장간막정맥",
+   "display": "Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)"
+  },
+  "side": "whole",
+  "function": "내림창자, 구불창자, 곧창자 위쪽의 혈액을 보통 지라정맥으로 보냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥)/Inferior mesenteric vein_아래창자간막정맥(하장간막정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3443)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "splenic_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Splenic vein",
+   "ko": "지라정맥",
+   "ko_old": "비정맥",
+   "display": "Splenic vein_지라정맥(비정맥)"
+  },
+  "side": "whole",
+  "function": "지라, 이자, 위 일부의 혈액을 모으며 위창자간막정맥과 합쳐 간문맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Splenic vein_지라정맥(비정맥)/Splenic vein_지라정맥(비정맥)_anterior.png",
+   "superior": "05_심장과혈관/2D/Splenic vein_지라정맥(비정맥)/Splenic vein_지라정맥(비정맥)_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Splenic vein_지라정맥(비정맥)/Splenic vein_지라정맥(비정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Splenic vein_지라정맥(비정맥)/Splenic vein_지라정맥(비정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3641)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "external_carotid_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "External carotid artery",
+   "ko": "바깥목동맥",
+   "ko_old": "외경동맥",
+   "display": "External carotid artery_바깥목동맥(외경동맥)"
+  },
+  "side": "whole",
+  "function": "얼굴, 두피, 혀, 갑상샘 위쪽 등 머리뼈 바깥 부분에 혈액 공급",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "external_jugular_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "External jugular vein",
+   "ko": "바깥목정맥",
+   "ko_old": "외경정맥",
+   "display": "External jugular vein_바깥목정맥(외경정맥)"
+  },
+  "side": "whole",
+  "function": "두피와 얼굴 옆쪽의 혈액을 빗장밑정맥으로 보내는 목의 얕은정맥",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "fibular_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Fibular artery",
+   "ko": "종아리동맥",
+   "ko_old": "비골동맥",
+   "display": "Fibular artery_종아리동맥(비골동맥)"
+  },
+  "side": "whole",
+  "function": "뒤정강동맥의 가지. 종아리 가쪽칸과 발꿈치 가쪽에 혈액 공급",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "단독 그림은 없음. 온몸동맥 그림을 참고",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pulmonary_trunk",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Pulmonary trunk",
+   "ko": "허파동맥줄기",
+   "ko_old": "폐동맥간",
+   "display": "Pulmonary trunk_허파동맥줄기(폐동맥간)"
+  },
+  "side": "whole",
+  "function": "오른심실에서 나와 좌우 허파동맥으로 갈라지는 큰 혈관",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 따로 나뉘어 있지 않아 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thoracic_duct",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Thoracic duct",
+   "ko": "가슴림프관",
+   "ko_old": "흉관",
+   "display": "Thoracic duct_가슴림프관(흉관)"
+  },
+  "side": "whole",
+  "function": "오른쪽 상체를 뺀 온몸의 림프를 모아 왼쪽 정맥각으로 보내는 가장 큰 림프관",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lymph_nodes",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Lymph nodes",
+   "ko": "림프절",
+   "ko_old": "임파절",
+   "display": "Lymph nodes_림프절(임파절)"
+  },
+  "side": "whole",
+  "function": "림프를 거르고 면역 반응이 일어나는 콩 모양 기관. 목, 겨드랑, 샅굴에 많음",
+  "images_2d": {},
+  "images_2d_with_bones": {},
+  "model_3d": null,
+  "image_type": "none",
+  "note": "원본 모델에 없어 글로만 정리함",
+  "source": "",
+  "license": "",
+  "attribution": "",
+  "checked_against": [],
+  "expert_reviewed": false
  }
 ]

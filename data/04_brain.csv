@@ -1,27 +1,36 @@
-﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,전문가 검수
-Brain_뇌,"감각, 운동, 언어, 기억, 감정을 조절하는 중추신경계통의 중심","anterior, lateral, posterior, superior",,있음,원본 모델,원본에 뇌막은 없음,BodyParts3D 4.0 (59개 파일),미완료
-Cerebral hemisphere_대뇌반구,좌우 대뇌의 한쪽. 주로 반대쪽 몸의 운동과 감각을 담당,"anterior, lateral, medial, superior",,있음,원본 모델,,BodyParts3D 4.0 (19개 파일),미완료
-Frontal lobe_이마엽(전두엽),"수의운동, 계획과 판단, 말하기(보통 왼쪽 브로카영역)","anterior, lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1745, FJ1788, FJ1801, FJ1834)",미완료
-Parietal lobe_마루엽(두정엽),"몸감각, 공간 지각, 감각 정보 통합","lateral, medial, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1733, FJ1798, FJ1836, FJ1842)",미완료
-Temporal lobe_관자엽(측두엽),"청각, 언어 이해(보통 왼쪽 베르니케영역), 기억","anterior, lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1747, FJ1784, FJ1786, FJ1790)",미완료
-Occipital lobe_뒤통수엽(후두엽),시각 정보 처리,"lateral, medial, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1792),미완료
-Limbic lobe_둘레엽(변연엽),감정과 기억에 관여하는 대뇌 안쪽면 영역,"lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1740, FJ1786, FJ1807)",미완료
-Insula_뇌섬엽(도피질),"내장감각, 미각, 통증 지각에 관여. 가쪽고랑 깊은 곳에 있음","lateral, medial",,있음,원본 모델,,BodyParts3D 4.0 (FJ1749),미완료
-Cerebellum_소뇌,"균형, 자세, 운동의 협응과 학습","anterior, posterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1781, FJ1830)",미완료
-Brainstem_뇌줄기(뇌간),"호흡·심장박동 등 생명 유지 중추. 중간뇌, 다리뇌, 숨뇌로 구성","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1738, FJ1762, FJ1769, FJ1770, FJ1775, FJ1779, FJ1810, FJ1817, FJ1822, FJ1826, FJ1831)",미완료
-Midbrain_중간뇌(중뇌),"눈운동, 시각·청각 반사, 운동 조절(적색핵, 흑색질)","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1738, FJ1762, FJ1770, FJ1779, FJ1810, FJ1817, FJ1826)",미완료
-Pons_다리뇌(뇌교),대뇌와 소뇌를 잇고 호흡 조절에 관여,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1775, FJ1822)",미완료
-Medulla oblongata_숨뇌(연수),"호흡, 심장박동, 혈압 조절 중추. 피라미드교차가 있음","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1769, FJ1831)",미완료
-Thalamus_시상,후각을 제외한 감각 정보를 대뇌겉질로 중계,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1782, FJ1827)",미완료
-Hypothalamus_시상하부,"체온, 식욕, 갈증, 자율신경과 호르몬 조절","anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1760, FJ1780, FJ1808, FJ1828)",미완료
-Hippocampus_해마,새로운 기억의 형성,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1759, FJ1807)",미완료
-Amygdala_편도체,두려움 등 감정 처리,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1753, FJ1829)",미완료
-Caudate nucleus_꼬리핵(미상핵),바닥핵의 일부. 운동과 인지 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1754, FJ1802)",미완료
-Putamen_조가비핵(피각),바닥핵의 일부. 운동 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1776, FJ1823)",미완료
-Globus pallidus_창백핵(담창구),바닥핵의 주요 출력부. 운동 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1757, FJ1805)",미완료
-Corpus callosum_뇌들보(뇌량),좌우 대뇌반구를 잇는 가장 큰 맞교차섬유,"anterior, lateral, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1742),미완료
-Fornix_뇌활(뇌궁),해마에서 유두체 등으로 가는 섬유다발,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1756, FJ1804)",미완료
-Ventricles of brain_뇌실,"뇌척수액이 만들어지고 흐르는 공간. 가쪽뇌실, 셋째뇌실, 넷째뇌실","anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1730, FJ1731, FJ1738, FJ1752, FJ1767, FJ1814)",미완료
-Pituitary gland_뇌하수체,"성장, 갑상샘, 부신, 생식샘 등을 조절하는 호르몬 분비","anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1796),미완료
-Pineal gland_솔방울샘(송과체),멜라토닌을 분비해 하루 주기 조절에 관여,"lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1795),미완료
-Spinal cord and cauda equina_척수와 말총(척수와 마미),뇌와 몸을 잇는 신경 통로이자 반사 중추. 성인의 척수는 보통 L1–L2 높이에서 끝나고 아래로 말총이 이어짐,"lateral, posterior",,있음,모식도,"원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (10개 파일),미완료
+﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,대조한 자료,전문가 검수
+Brain_뇌,"감각, 운동, 언어, 기억, 감정을 조절하는 중추신경계통의 중심","anterior, lateral, posterior, superior",,있음,원본 모델,원본에 뇌막은 없음,BodyParts3D 4.0 (59개 파일),,미완료
+Cerebral hemisphere_대뇌반구,좌우 대뇌의 한쪽. 주로 반대쪽 몸의 운동과 감각을 담당,"anterior, lateral, medial, superior",,있음,원본 모델,,BodyParts3D 4.0 (19개 파일),,미완료
+Frontal lobe_이마엽(전두엽),"수의운동, 계획과 판단, 말하기(보통 왼쪽 브로카영역)","anterior, lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1745, FJ1788, FJ1801, FJ1834)",,미완료
+Parietal lobe_마루엽(두정엽),"몸감각, 공간 지각, 감각 정보 통합","lateral, medial, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1733, FJ1798, FJ1836, FJ1842)",,미완료
+Temporal lobe_관자엽(측두엽),"청각, 언어 이해(보통 왼쪽 베르니케영역), 기억","anterior, lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1747, FJ1784, FJ1786, FJ1790)",,미완료
+Occipital lobe_뒤통수엽(후두엽),시각 정보 처리,"lateral, medial, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1792),,미완료
+Limbic lobe_둘레엽(변연엽),감정과 기억에 관여하는 대뇌 안쪽면 영역,"lateral, medial",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1740, FJ1786, FJ1807)",,미완료
+Insula_뇌섬엽(도피질),"내장감각, 미각, 통증 지각에 관여. 가쪽고랑 깊은 곳에 있음","lateral, medial",,있음,원본 모델,,BodyParts3D 4.0 (FJ1749),,미완료
+Cerebellum_소뇌,"균형, 자세, 운동의 협응과 학습","anterior, posterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1781, FJ1830)",,미완료
+Brainstem_뇌줄기(뇌간),"호흡·심장박동 등 생명 유지 중추. 중간뇌, 다리뇌, 숨뇌로 구성","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1738, FJ1762, FJ1769, FJ1770, FJ1775, FJ1779, FJ1810, FJ1817, FJ1822, FJ1826, FJ1831)",,미완료
+Midbrain_중간뇌(중뇌),"눈운동, 시각·청각 반사, 운동 조절(적색핵, 흑색질)","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1738, FJ1762, FJ1770, FJ1779, FJ1810, FJ1817, FJ1826)",,미완료
+Pons_다리뇌(뇌교),대뇌와 소뇌를 잇고 호흡 조절에 관여,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1775, FJ1822)",,미완료
+Medulla oblongata_숨뇌(연수),"호흡, 심장박동, 혈압 조절 중추. 피라미드교차가 있음","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1769, FJ1831)",,미완료
+Thalamus_시상,후각을 제외한 감각 정보를 대뇌겉질로 중계,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1782, FJ1827)",,미완료
+Hypothalamus_시상하부,"체온, 식욕, 갈증, 자율신경과 호르몬 조절","anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1760, FJ1780, FJ1808, FJ1828)",,미완료
+Hippocampus_해마,새로운 기억의 형성,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1759, FJ1807)",,미완료
+Amygdala_편도체,두려움 등 감정 처리,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1753, FJ1829)",,미완료
+Caudate nucleus_꼬리핵(미상핵),바닥핵의 일부. 운동과 인지 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1754, FJ1802)",,미완료
+Putamen_조가비핵(피각),바닥핵의 일부. 운동 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1776, FJ1823)",,미완료
+Globus pallidus_창백핵(담창구),바닥핵의 주요 출력부. 운동 조절,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1757, FJ1805)",,미완료
+Corpus callosum_뇌들보(뇌량),좌우 대뇌반구를 잇는 가장 큰 맞교차섬유,"anterior, lateral, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1742),,미완료
+Fornix_뇌활(뇌궁),해마에서 유두체 등으로 가는 섬유다발,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1756, FJ1804)",,미완료
+Ventricles of brain_뇌실,"뇌척수액이 만들어지고 흐르는 공간. 가쪽뇌실, 셋째뇌실, 넷째뇌실","anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1730, FJ1731, FJ1738, FJ1752, FJ1767, FJ1814)",,미완료
+Pituitary gland_뇌하수체,"성장, 갑상샘, 부신, 생식샘 등을 조절하는 호르몬 분비","anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1796),,미완료
+Pineal gland_솔방울샘(송과체),멜라토닌을 분비해 하루 주기 조절에 관여,"lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1795),,미완료
+Spinal cord and cauda equina_척수와 말총(척수와 마미),뇌와 몸을 잇는 신경 통로이자 반사 중추. 성인의 척수는 보통 L1–L2 높이에서 끝나고 아래로 말총이 이어짐,"lateral, posterior",,있음,모식도,"원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (10개 파일),,미완료
+Anterior commissure_앞맞교차(전교련),좌우 관자엽과 후각 영역을 잇는 맞교차섬유,"anterior, lateral, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1734),,미완료
+Mammillary bodies_유두체,시상하부 뒤쪽의 한 쌍의 융기. 해마에서 뇌활로 온 기억 관련 신호를 시상으로 중계,"anterior, inferior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1768, FJ1815)",,미완료
+Geniculate bodies_무릎체(슬상체),"시상의 중계핵. 가쪽무릎체는 시각, 안쪽무릎체는 청각 신호를 대뇌겉질로 중계","lateral, posterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1766, FJ1813, FJ1816, FJ1816M)",,미완료
+Superior and inferior colliculi_위·아래둔덕(상·하구),"중간뇌 뒤쪽의 네 융기. 위둔덕은 시각 반사와 눈운동, 아래둔덕은 청각 중계","lateral, posterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1779, FJ1826, FJ1762, FJ1810)",,미완료
+Choroid plexus of lateral ventricles_가쪽뇌실 맥락얼기(측뇌실 맥락총),뇌척수액을 만드는 혈관 조직,"anterior, lateral, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1755, FJ1803)",,미완료
+Tentorium cerebelli_소뇌천막,대뇌 뒤통수엽과 소뇌를 나누는 경막 주름,"lateral, posterior, superior",있음,있음,원본 모델,원본에 오른쪽 절반만 있음. 3D 지도에서는 거울상으로 왼쪽을 채움,BodyParts3D 4.0 (FJ1843),,미완료
+Meninges_뇌척수막,"뇌와 척수를 싸는 세 겹의 막. 경막, 거미막, 연막",,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Substantia nigra_흑색질(흑질),중간뇌에서 도파민을 만들어 줄무늬체로 보내 운동을 조절,,,없음,그림 없음,원본 모델에 없어 글로만 정리함,,,미완료
+Internal capsule_속섬유막(내포),대뇌겉질과 뇌줄기·척수를 잇는 운동·감각 섬유가 모여 지나는 곳,,,없음,그림 없음,단독 그림은 없음. 뇌 그림에 포함됨,,,미완료

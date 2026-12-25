@@ -1,0 +1,62 @@
+anterior_commissure|좌우 관자엽과 후각 영역을 잇는 맞교차섬유
+mammillary_bodies|시상하부 뒤쪽의 한 쌍의 융기. 해마에서 뇌활로 온 기억 관련 신호를 시상으로 중계
+geniculate_bodies|시상의 중계핵. 가쪽무릎체는 시각, 안쪽무릎체는 청각 신호를 대뇌겉질로 중계
+superior_and_inferior_colliculi|중간뇌 뒤쪽의 네 융기. 위둔덕은 시각 반사와 눈운동, 아래둔덕은 청각 중계
+choroid_plexus_of_lateral_ventricles|뇌척수액을 만드는 혈관 조직
+tentorium_cerebelli|대뇌 뒤통수엽과 소뇌를 나누는 경막 주름|원본에 오른쪽 절반만 있음. 3D 지도에서는 거울상으로 왼쪽을 채움
+common_carotid_artery|머리와 목에 혈액 공급. 보통 C3–C4 높이에서 속목동맥과 바깥목동맥으로 갈라짐|원본에는 갈라지기 전까지의 줄기 일부만 있음
+brachiocephalic_trunk|대동맥활의 첫째가지. 오른온목동맥과 오른빗장밑동맥으로 갈라짐
+vertebral_artery|빗장밑동맥에서 나와 C6–C1 가로구멍을 지나 뇌줄기, 소뇌, 대뇌 뒤쪽에 혈액 공급
+internal_thoracic_artery|앞가슴벽과 젖샘에 혈액 공급. 심장동맥우회술의 이식혈관으로도 쓰임
+superficial_palmar_arch|주로 자동맥이 이루며 손가락으로 가는 온바닥쪽손가락동맥을 냄
+deep_palmar_arch|주로 노동맥이 이루며 손바닥 깊은 곳에 혈액 공급
+external_iliac_artery|샅고랑인대 아래에서 넙다리동맥이 되는 다리의 주된 동맥
+internal_iliac_artery|골반 장기, 볼기, 샅에 혈액 공급|원본에는 줄기 부분만 있음
+internal_jugular_vein|뇌, 얼굴, 목의 혈액을 모아 빗장밑정맥과 합쳐 팔머리정맥이 됨|원본에는 아래쪽 일부만 있음
+brachiocephalic_veins|속목정맥과 빗장밑정맥이 합쳐진 정맥. 좌우가 합쳐 위대정맥이 됨
+superior_mesenteric_vein|작은창자와 큰창자 앞부분의 혈액을 모으며 지라정맥과 합쳐 간문맥이 됨
+inferior_mesenteric_vein|내림창자, 구불창자, 곧창자 위쪽의 혈액을 보통 지라정맥으로 보냄
+splenic_vein|지라, 이자, 위 일부의 혈액을 모으며 위창자간막정맥과 합쳐 간문맥이 됨
+uvula|물렁입천장 뒤끝의 돌출부. 삼킬 때 물렁입천장과 함께 올라가 코인두를 막는 것을 도움
+testis|정자와 남성호르몬(테스토스테론)을 만듦
+epididymis|정자가 성숙하고 저장되는 곳
+ductus_deferens|정자를 부고환에서 사정관으로 운반
+male_urethra|소변과 정액이 몸 밖으로 나가는 관. 전립샘, 막, 해면체 부분으로 나뉨
+iliotibial_tract|넙다리근막이 두꺼워진 띠. 큰볼기근과 넙다리근막긴장근이 붙어 엉덩관절과 무릎을 가쪽에서 안정시킴
+calcaneal_tendon|장딴지근과 가자미근의 힘을 발꿈치뼈로 전하는 가장 굵은 힘줄
+linea_alba|좌우 배곧은근 사이에서 배벽 근육의 널힘줄이 만나는 정중선 띠
+vocal_ligament|성대주름의 속을 이루는 탄력인대. 떨리면서 목소리를 냄
+conus_elasticus|반지연골과 성대인대를 잇는 탄력막
+thyrohyoid_ligaments|방패연골과 목뿔뼈를 잇는 정중·가쪽 인대
+stylohyoid_ligament|관자뼈 붓돌기와 목뿔뼈 작은뿔을 이음. 뼈로 바뀌기도 함
+pterygomandibular_raphe|날개갈고리와 아래턱뼈를 잇는 띠. 볼근과 위인두수축근이 만나는 곳
+pharyngeal_raphe|인두 뒤벽 정중선에서 좌우 인두수축근이 만나는 솔기
+external_carotid_artery|얼굴, 두피, 혀, 갑상샘 위쪽 등 머리뼈 바깥 부분에 혈액 공급|원본 모델에 없어 글로만 정리함|External carotid artery|바깥목동맥|외경동맥|05_심장과혈관
+external_jugular_vein|두피와 얼굴 옆쪽의 혈액을 빗장밑정맥으로 보내는 목의 얕은정맥|원본 모델에 없어 글로만 정리함|External jugular vein|바깥목정맥|외경정맥|05_심장과혈관
+fibular_artery|뒤정강동맥의 가지. 종아리 가쪽칸과 발꿈치 가쪽에 혈액 공급|단독 그림은 없음. 온몸동맥 그림을 참고|Fibular artery|종아리동맥|비골동맥|05_심장과혈관
+pulmonary_trunk|오른심실에서 나와 좌우 허파동맥으로 갈라지는 큰 혈관|원본 모델에 따로 나뉘어 있지 않아 글로만 정리함|Pulmonary trunk|허파동맥줄기|폐동맥간|05_심장과혈관
+thoracic_duct|오른쪽 상체를 뺀 온몸의 림프를 모아 왼쪽 정맥각으로 보내는 가장 큰 림프관||Thoracic duct|가슴림프관|흉관|05_심장과혈관
+lymph_nodes|림프를 거르고 면역 반응이 일어나는 콩 모양 기관. 목, 겨드랑, 샅굴에 많음||Lymph nodes|림프절|임파절|05_심장과혈관
+pharynx|코안, 입안과 후두, 식도를 잇는 통로. 코인두, 입인두, 후두인두로 나뉨|벽을 이루는 인두수축근 그림은 02_근육에 있음|Pharynx|인두|인두|06_내장기관
+palatine_tonsil|입인두 옆벽의 림프조직. 입으로 들어온 병원체를 막음||Palatine tonsil|입천장편도|구개편도|06_내장기관
+parathyroid_glands|갑상샘 뒤면의 작은 샘(보통 4개). 부갑상샘호르몬으로 혈액 칼슘을 높임||Parathyroid glands|부갑상샘|부갑상선|06_내장기관
+sigmoid_colon|내림창자와 곧창자를 잇는 S자 모양 큰창자|단독 그림은 없음. 큰창자 그림을 참고|Sigmoid colon|구불창자|구불결장|06_내장기관
+anal_canal|곧창자에서 항문까지의 큰창자 끝부분. 속·바깥항문조임근이 둘러쌈||Anal canal|항문관|항문관|06_내장기관
+left_lung|기체교환. 위엽과 아래엽으로 나뉘며 심장패임과 허파혀가 있음|단독 그림은 없음. 허파 그림을 참고|Left lung|왼허파|좌폐|06_내장기관
+penis|두 음경해면체와 요도해면체로 이루어진 남성 바깥생식기||Penis|음경|음경|06_내장기관
+female_urethra|방광에서 몸 밖으로 소변을 내보내는 짧은 관(약 4 cm)||Female urethra|여성 요도|여성 요도|06_내장기관
+greater_omentum|위의 큰굽이에서 앞치마처럼 늘어진 배막. 지방을 저장하고 염증 부위를 감쌈||Greater omentum|큰그물막|대망|06_내장기관
+meninges|뇌와 척수를 싸는 세 겹의 막. 경막, 거미막, 연막||Meninges|뇌척수막|뇌척수막|04_뇌와척수
+substantia_nigra|중간뇌에서 도파민을 만들어 줄무늬체로 보내 운동을 조절||Substantia nigra|흑색질|흑질|04_뇌와척수
+internal_capsule|대뇌겉질과 뇌줄기·척수를 잇는 운동·감각 섬유가 모여 지나는 곳|단독 그림은 없음. 뇌 그림에 포함됨|Internal capsule|속섬유막|내포|04_뇌와척수
+glenohumeral_ligaments|어깨관절주머니 앞쪽을 보강해 위팔뼈머리가 앞으로 빠지는 것을 막음. 위·중간·아래 세 부분||Glenohumeral ligaments|오목위팔인대|관절상완인대|08_연골과인대
+glenoid_labrum|어깨뼈 접시오목 둘레를 깊게 하는 섬유연골 테||Glenoid labrum|오목테두리|관절와순|08_연골과인대
+acetabular_labrum|절구 둘레를 깊게 하고 넙다리뼈머리를 잡아 주는 섬유연골 테||Acetabular labrum|절구테두리|관골구순|08_연골과인대
+ligamentum_flavum|이웃한 척추뼈고리판을 잇는 노란 탄력인대. 굽힌 척주를 펴는 것을 도움||Ligamenta flava|황색인대|황색인대|08_연골과인대
+interspinous_ligament|이웃한 가시돌기 사이를 이어 척주의 지나친 굽힘을 막음||Interspinous ligament|가시사이인대|극간인대|08_연골과인대
+transverse_ligament_of_atlas|중쇠뼈 치아돌기를 뒤에서 잡아 척수를 보호||Transverse ligament of atlas|고리뼈가로인대|환추횡인대|08_연골과인대
+pubofemoral_ligament|엉덩관절의 지나친 벌림과 폄을 막음||Pubofemoral ligament|두덩넙다리인대|치골대퇴인대|08_연골과인대
+ischiofemoral_ligament|엉덩관절 뒤쪽을 보강하며 지나친 안쪽돌림을 막음||Ischiofemoral ligament|궁둥넙다리인대|좌골대퇴인대|08_연골과인대
+plantar_aponeurosis|발꿈치뼈에서 발가락까지 이어져 세로발바닥활을 받치는 두꺼운 막||Plantar aponeurosis|발바닥널힘줄|족저건막|08_연골과인대
+plantar_calcaneonavicular_ligament|목말뼈머리를 아래에서 받쳐 안쪽세로발바닥활을 유지(용수철인대)||Plantar calcaneonavicular ligament|바닥쪽발꿈치발배인대|저측종주인대|08_연골과인대
+triangular_fibrocartilage|노뼈와 자뼈 먼쪽 끝을 잇고 자쪽 손목의 힘을 나누는 관절원반||Triangular fibrocartilage of wrist|손목 세모섬유연골|삼각섬유연골|08_연골과인대

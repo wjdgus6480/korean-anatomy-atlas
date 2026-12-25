@@ -1,17 +1,17 @@
-﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,전문가 검수
-Eyeball_안구,시각 기관. 각막은 투명해서 빼고 그려 홍채가 보이게 함,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1336, FJ1337, FJ1348, FJ1356, FJ1368, FJ1382)",미완료
-Sclera_공막,안구를 싸는 흰색 바깥막,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1368),미완료
-Cornea_각막,빛이 들어오는 투명한 막. 굴절의 대부분을 담당,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1340),미완료
-Iris_홍채,동공 크기를 바꿔 빛의 양 조절,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1348),미완료
-Lens_수정체,두께를 바꿔 초점 조절,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1356),미완료
-Retina_망막,빛을 신경신호로 바꾸는 신경층,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1367),미완료
-Vitreous body_유리체(초자체),안구 모양을 유지하는 투명한 젤,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1382),미완료
-Lacrimal apparatus_눈물기관(누기),눈물을 만들고 코안으로 내보내는 구조,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1349, FJ1350, FJ1352, FJ1353, FJ1360)",미완료
-Ear_귀,"소리를 듣고 몸의 평형을 느낌. 바깥귀, 가운데귀, 속귀로 나뉨","anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (13개 파일),미완료
-Auricle_귓바퀴(이개),소리를 모아 바깥귀길로 보냄,"anterior, lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-External acoustic meatus_바깥귀길(외이도),소리를 고막까지 전달,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Tympanic membrane_고막,소리에 떨려 귓속뼈로 진동을 전달,"anterior, lateral",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Auditory ossicles_귓속뼈(이소골),"망치뼈, 모루뼈, 등자뼈가 고막의 진동을 속귀로 전달","anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (3개 파일),미완료
-Cochlea_달팽이(와우),소리 진동을 신경 신호로 바꿈,"anterior, lateral, medial",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
-Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관),머리의 기울기와 회전을 느껴 평형을 유지,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (5개 파일),미완료
-Auditory tube_귀관(이관),가운데귀와 코인두를 이어 고막 안팎의 압력을 맞춤,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
+﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,대조한 자료,전문가 검수
+Eyeball_안구,시각 기관. 각막은 투명해서 빼고 그려 홍채가 보이게 함,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1336, FJ1337, FJ1348, FJ1356, FJ1368, FJ1382)",,미완료
+Sclera_공막,안구를 싸는 흰색 바깥막,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1368),,미완료
+Cornea_각막,빛이 들어오는 투명한 막. 굴절의 대부분을 담당,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1340),,미완료
+Iris_홍채,동공 크기를 바꿔 빛의 양 조절,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1348),,미완료
+Lens_수정체,두께를 바꿔 초점 조절,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1356),,미완료
+Retina_망막,빛을 신경신호로 바꾸는 신경층,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1367),,미완료
+Vitreous body_유리체(초자체),안구 모양을 유지하는 투명한 젤,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ1382),,미완료
+Lacrimal apparatus_눈물기관(누기),눈물을 만들고 코안으로 내보내는 구조,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1349, FJ1350, FJ1352, FJ1353, FJ1360)",,미완료
+Ear_귀,"소리를 듣고 몸의 평형을 느낌. 바깥귀, 가운데귀, 속귀로 나뉨","anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (13개 파일),,미완료
+Auricle_귓바퀴(이개),소리를 모아 바깥귀길로 보냄,"anterior, lateral, posterior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+External acoustic meatus_바깥귀길(외이도),소리를 고막까지 전달,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Tympanic membrane_고막,소리에 떨려 귓속뼈로 진동을 전달,"anterior, lateral",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Auditory ossicles_귓속뼈(이소골),"망치뼈, 모루뼈, 등자뼈가 고막의 진동을 속귀로 전달","anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (3개 파일),,미완료
+Cochlea_달팽이(와우),소리 진동을 신경 신호로 바꿈,"anterior, lateral, medial",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관),머리의 기울기와 회전을 느껴 평형을 유지,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (5개 파일),,미완료
+Auditory tube_귀관(이관),가운데귀와 코인두를 이어 고막 안팎의 압력을 맞춤,"anterior, lateral, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
