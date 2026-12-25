@@ -1,0 +1,43 @@
+﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,전문가 검수
+Heart_심장,온몸과 허파로 혈액을 내보내는 근육 기관,"anterior, inferior, lateral, medial, posterior",,있음,원본 모델,허파동맥줄기는 원본(3.0)에 따로 나뉘어 있지 않아 빠짐,BodyParts3D 3.0 (15개 파일),미완료
+Coronary arteries_심장동맥(관상동맥),심장근육에 혈액 공급,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (56개 파일),미완료
+Cardiac veins_심장정맥,심장근육의 혈액을 모아 대부분 심장정맥굴로 보냄,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (45개 파일),미완료
+Mitral valve_왼방실판막(승모판),왼심방과 왼심실 사이 판막. 첨판 2개,"anterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2420, FJ2432)",미완료
+Tricuspid valve_오른방실판막(삼첨판),오른심방과 오른심실 사이 판막. 첨판 3개,"anterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2421, FJ2433, FJ2436)",미완료
+Aortic valve_대동맥판막(대동맥판),왼심실과 대동맥 사이 반달판막,"anterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2426, FJ2431, FJ2435)",미완료
+Pulmonary valve_허파동맥판막(폐동맥판),오른심실과 허파동맥줄기 사이 반달판막,"anterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2417, FJ2427, FJ2434)",미완료
+Aorta_대동맥,왼심실에서 나와 온몸에 혈액을 보내는 가장 큰 동맥,"anterior, lateral, posterior",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ1931, FJ1932, FJ3411, FJ3413, FJ3427)",미완료
+Systemic arteries_온몸동맥(체순환동맥),심장에서 온몸으로 산소가 많은 혈액을 운반,"anterior, lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (468개 파일),미완료
+Systemic veins_온몸정맥(체순환정맥),온몸의 혈액을 오른심방으로 되돌림,"anterior, lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (219개 파일),미완료
+Pulmonary arteries_허파동맥(폐동맥),산소가 적은 혈액을 허파로 운반(동맥이지만 파란색으로 표시),"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (98개 파일),미완료
+Pulmonary veins_허파정맥(폐정맥),산소가 많은 혈액을 왼심방으로 운반(정맥이지만 빨간색으로 표시),"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (84개 파일),미완료
+Internal carotid artery_속목동맥(내경동맥),대뇌 앞부분과 눈에 혈액 공급,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ1682),미완료
+Cerebral arterial circle_대뇌동맥고리(윌리스고리),속목동맥과 척추뇌바닥동맥 계통을 잇는 뇌바닥의 동맥 고리,"anterior, inferior, superior",,있음,원본 모델,,BodyParts3D 4.0 (18개 파일),미완료
+Basilar artery_뇌바닥동맥(기저동맥),좌우 척추동맥이 합쳐진 동맥. 뇌줄기와 소뇌에 혈액 공급,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1672, FJ1844)",미완료
+Middle cerebral artery_중간대뇌동맥(중대뇌동맥),대뇌 가쪽면(얼굴과 팔의 운동·감각 영역 포함)에 혈액 공급,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1662, FJ1663, FJ1692)",미완료
+Subclavian artery_빗장밑동맥(쇄골하동맥),"팔, 목, 뇌 일부에 혈액 공급. 첫째갈비뼈 가쪽모서리에서 겨드랑동맥이 됨","anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ3579),미완료
+Axillary artery_겨드랑동맥(액와동맥),첫째갈비뼈 가쪽모서리에서 큰원근 아래모서리까지. 어깨와 가슴벽에 혈액 공급,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2268),미완료
+Brachial artery_위팔동맥(상완동맥),위팔의 주된 동맥. 팔오금에서 혈압을 잴 때 이용,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2271),미완료
+Radial artery_노동맥(요골동맥),아래팔 가쪽 동맥. 손목에서 맥박을 재는 곳,"anterior, lateral",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2283, FJ2294, FJ2295)",미완료
+Ulnar artery_자동맥(척골동맥),아래팔 안쪽 동맥. 얕은손바닥동맥활의 주된 공급원,"anterior, lateral",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2266, FJ2275, FJ2288, FJ2293, FJ2310, FJ2311)",미완료
+Celiac trunk_복강동맥,"위, 간, 지라, 이자, 샘창자 앞부분에 혈액 공급","anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (27개 파일),미완료
+Superior mesenteric artery_위창자간막동맥(상장간막동맥),샘창자 뒷부분부터 가로잘록창자 앞쪽 2/3까지 혈액 공급,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (13개 파일),미완료
+Inferior mesenteric artery_아래창자간막동맥(하장간막동맥),가로잘록창자 끝부분부터 곧창자 위부분까지 혈액 공급,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ3442, FJ3494, FJ3638, FJ3656)",미완료
+Renal artery_콩팥동맥(신동맥),콩팥에 혈액 공급,"anterior, posterior",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2038, FJ3576, FJ3581, FJ3582, FJ3584)",미완료
+Common iliac artery_온엉덩동맥(총장골동맥),배대동맥이 L4 높이에서 갈라진 동맥. 골반과 다리로 이어짐,"anterior, lateral",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ3464, FJ3565)",미완료
+Femoral artery_넙다리동맥(대퇴동맥),넙다리의 주된 동맥. 샅고랑인대 아래에서 맥박을 만질 수 있음,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2143),미완료
+Popliteal artery_오금동맥(슬와동맥),무릎 뒤 오금의 동맥,"lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2170),미완료
+Anterior tibial artery_앞정강동맥(전경골동맥),종아리 앞칸에 혈액 공급. 발목에서 발등동맥이 됨,"anterior, lateral",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2055, FJ2130, FJ2133, FJ2163)",미완료
+Posterior tibial artery_뒤정강동맥(후경골동맥),종아리 뒤칸과 발바닥에 혈액 공급. 안쪽복사 뒤에서 맥박을 만짐,"lateral, posterior",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2159, FJ2164, FJ2169, FJ2172, FJ2179)",미완료
+Dorsalis pedis artery_발등동맥(족배동맥),발등에 혈액 공급. 발등에서 맥박을 만짐,"lateral, superior",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ2055, FJ2133, FJ2163)",미완료
+Superior vena cava_위대정맥(상대정맥),"머리, 목, 팔, 가슴의 혈액을 오른심방으로 보냄","anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ3645),미완료
+Inferior vena cava_아래대정맥(하대정맥),가로막 아래 몸의 혈액을 오른심방으로 보냄,"anterior, lateral",있음,있음,원본 모델,,"BodyParts3D 4.0 (FJ3441, FJ3659)",미완료
+Azygos vein_홀정맥(기정맥),가슴벽의 혈액을 위대정맥으로 보냄,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ3416),미완료
+Subclavian vein_빗장밑정맥(쇄골하정맥),팔의 혈액을 모으며 속목정맥과 합쳐 팔머리정맥이 됨,"anterior, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ3587),미완료
+Cephalic vein_노쪽피부정맥(요측피정맥),팔 가쪽의 얕은정맥. 겨드랑정맥으로 들어감,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2272),미완료
+Basilic vein_자쪽피부정맥(척측피정맥),팔 안쪽의 얕은정맥. 위팔정맥과 합쳐 겨드랑정맥이 됨,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2270),미완료
+Hepatic portal vein_간문맥,위창자길과 지라의 혈액을 간으로 운반,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (18개 파일),미완료
+Femoral vein_넙다리정맥(대퇴정맥),넙다리의 깊은정맥. 넙다리동맥과 함께 주행,"anterior, lateral",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2144),미완료
+Great saphenous vein_큰두렁정맥(대복재정맥),발등 안쪽에서 시작해 다리 안쪽을 따라 넙다리정맥으로 들어가는 얕은정맥,"anterior, medial",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2145),미완료
+Small saphenous vein_작은두렁정맥(소복재정맥),가쪽복사 뒤에서 종아리 뒤를 따라 오금정맥으로 들어가는 얕은정맥,"lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2176),미완료
+Popliteal vein_오금정맥(슬와정맥),무릎 뒤 오금의 깊은정맥,"lateral, posterior",있음,있음,원본 모델,,BodyParts3D 4.0 (FJ2171),미완료

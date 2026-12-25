@@ -1,0 +1,41 @@
+﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,전문가 검수
+Lungs_허파(폐),공기와 혈액 사이의 기체교환,"anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 3.0 (FMA7333, FMA7337, FMA7370, FMA7371, FMA7383)",미완료
+Bronchial tree_기관지나무(기관지),공기를 허파꽈리까지 보내는 통로,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (101개 파일),미완료
+Trachea_기관,후두와 기관지를 잇는 공기 통로,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2541),미완료
+Larynx_후두,발성과 기도 보호,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (13개 파일),미완료
+Tongue_혀(설),"씹기, 삼키기, 말하기, 미각","anterior, lateral, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2761),미완료
+Esophagus_식도,음식을 인두에서 위로 운반,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2563),미완료
+Stomach_위(위장),음식을 저장하고 섞으며 단백질 소화를 시작,"anterior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2564),미완료
+Duodenum_샘창자(십이지장),쓸개즙과 이자액이 들어와 소화가 활발한 작은창자의 첫 부분,"anterior, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2573),미완료
+Jejunum_빈창자(공장),영양소 흡수,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (23개 파일),미완료
+Ileum_돌창자(회장),"영양소, 비타민 B12, 쓸개즙산염 흡수","anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (32개 파일),미완료
+Large intestine_큰창자(대장),"물과 전해질 흡수, 대변 형성","anterior, lateral, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2565, FJ2566, FJ2567, FJ2571, FJ2572, FJ2599)",미완료
+Cecum_막창자(맹장),큰창자의 첫 부분. 돌창자가 이어짐,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2599),미완료
+Appendix_막창자꼬리(충수),막창자에 붙은 림프조직이 많은 관,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2565),미완료
+Ascending colon_오름잘록창자(상행결장),물과 전해질 흡수. 배 오른쪽에 위치,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2566),미완료
+Transverse colon_가로잘록창자(횡행결장),물과 전해질 흡수. 배를 가로지름,"anterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2572),미완료
+Descending colon_내림잘록창자(하행결장),대변을 저장하고 운반. 배 왼쪽에 위치,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2567),미완료
+Rectum_곧창자(직장),대변을 배출 전까지 저장,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2571),미완료
+Liver_간(간장),"영양소 대사, 해독, 쓸개즙 생산","anterior, inferior, posterior, superior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2409, FJ2816, FJ2818, FJ2819, FJ2820, FJ2821, FJ2822, FJ2823, FJ2824)",미완료
+Gallbladder_쓸개(담낭),쓸개즙을 저장하고 농축,"anterior, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ2817),미완료
+Bile ducts_쓸개관(담관),쓸개즙을 간과 쓸개에서 샘창자로 운반,"anterior, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ2817, FJ3079, FJ3080, FJ3096, FJ3123)",미완료
+Pancreas_이자(췌장),소화효소와 인슐린·글루카곤 분비,"anterior, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ1895, FJ1896, FJ2629, FJ2630)",미완료
+Spleen_지라(비장),"혈액 여과, 면역, 오래된 적혈구 제거","lateral, medial",,있음,원본 모델,,BodyParts3D 4.0 (FJ2561),미완료
+Kidney_콩팥(신장),혈액을 걸러 소변을 만들고 수분·전해질·혈압 조절,"anterior, medial, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ3147),미완료
+Adrenal gland_부신,"코르티솔, 알도스테론, 아드레날린 등 분비","anterior, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ3130),미완료
+Ureter_요관(수뇨관),소변을 콩팥에서 방광으로 운반,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ3146),미완료
+Urinary bladder_방광,소변 저장과 배출,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ3149),미완료
+Urinary system_비뇨계통(비뇨기계),소변을 만들고 저장하고 배출하는 기관들,"anterior, posterior",,있음,원본 모델,,"BodyParts3D 4.0 (FJ3129, FJ3130, FJ3144, FJ3145, FJ3146, FJ3147, FJ3149)",미완료
+Prostate_전립샘(전립선),정액의 일부를 이루는 액체 분비(남성),"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ3139),미완료
+Seminal vesicle_정낭,정액의 대부분을 이루는 액체 분비(남성),"anterior, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ3143),미완료
+Thymus_가슴샘(흉선),T림프구의 성숙. 사춘기 이후 작아짐,"anterior, lateral",,있음,원본 모델,,"BodyParts3D 4.0 (FJ3150, FJ3151)",미완료
+Submandibular gland_턱밑샘(악하선),침 분비,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2768),미완료
+Sublingual gland_혀밑샘(설하선),침 분비,"anterior, lateral",,있음,원본 모델,,BodyParts3D 4.0 (FJ2767),미완료
+Right lung_오른허파(우폐),"기체교환. 위엽, 중간엽, 아래엽으로 나뉨(왼허파는 2엽)","anterior, lateral, medial, posterior",,있음,원본 모델,,"BodyParts3D 3.0 (FMA7333, FMA7337, FMA7383)",미완료
+Thyroid gland_갑상샘(갑상선),갑상샘호르몬과 칼시토닌을 내어 물질대사와 혈액 칼슘을 조절,"anterior, posterior, superior",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
+Parotid gland_귀밑샘(이하선),침을 만드는 가장 큰 침샘. 귀밑샘관으로 입안에 침을 보냄,"anterior, lateral, medial",있음,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),미완료
+Uterus_자궁,수정란이 자리 잡아 자라는 곳,"anterior, lateral, superior",있음,있음,모식도,"원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
+Uterine tubes_자궁관(난관),난자를 자궁으로 옮기며 수정이 일어나는 곳,"anterior, superior",있음,있음,모식도,"원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),미완료
+Ovaries_난소,난자와 여성호르몬을 만듦,"anterior, superior",있음,있음,모식도,"원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일),미완료
+Vagina_질,자궁과 몸 밖을 잇는 근육성 관,"anterior, lateral",있음,있음,모식도,"원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),미완료
+Female reproductive system_여성 생식기관(여성 생식기계),"난소, 자궁관, 자궁, 질을 함께 나타낸 전체","anterior, lateral, superior",있음,있음,모식도,"원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (6개 파일),미완료

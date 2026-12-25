@@ -1,0 +1,184 @@
+[
+ {
+  "id": "foot",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Foot_발(족부)"
+  },
+  "images_2d": {
+   "inferior": "01_뼈/2D/00_조립/Foot_발(족부)/Foot_발(족부)_right_inferior.png",
+   "lateral": "01_뼈/2D/00_조립/Foot_발(족부)/Foot_발(족부)_right_lateral.png",
+   "medial": "01_뼈/2D/00_조립/Foot_발(족부)/Foot_발(족부)_right_medial.png",
+   "superior": "01_뼈/2D/00_조립/Foot_발(족부)/Foot_발(족부)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Foot_발(족부)/Foot_발(족부)_right.glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "hand",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Hand_손(수부)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Hand_손(수부)/Hand_손(수부)_right_anterior.png",
+   "posterior": "01_뼈/2D/00_조립/Hand_손(수부)/Hand_손(수부)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Hand_손(수부)/Hand_손(수부)_right.glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_limb",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Lower limb_다리(하지)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Lower limb_다리(하지)/Lower limb_다리(하지)_right_anterior.png",
+   "lateral": "01_뼈/2D/00_조립/Lower limb_다리(하지)/Lower limb_다리(하지)_right_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Lower limb_다리(하지)/Lower limb_다리(하지)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Lower limb_다리(하지)/Lower limb_다리(하지)_right.glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "pelvis",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Pelvis_골반(골반)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Pelvis_골반(골반)/Pelvis_골반(골반)_anterior.png",
+   "posterior": "01_뼈/2D/00_조립/Pelvis_골반(골반)/Pelvis_골반(골반)_posterior.png",
+   "superior": "01_뼈/2D/00_조립/Pelvis_골반(골반)/Pelvis_골반(골반)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Pelvis_골반(골반)/Pelvis_골반(골반).glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "skeleton",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Skeleton_전신뼈대(전신골격)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Skeleton_전신뼈대(전신골격)/Skeleton_전신뼈대(전신골격)_anterior.png",
+   "lateral": "01_뼈/2D/00_조립/Skeleton_전신뼈대(전신골격)/Skeleton_전신뼈대(전신골격)_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Skeleton_전신뼈대(전신골격)/Skeleton_전신뼈대(전신골격)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Skeleton_전신뼈대(전신골격)/Skeleton_전신뼈대(전신골격).glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "skull",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Skull_머리뼈(두개골)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골)_anterior.png",
+   "inferior": "01_뼈/2D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골)_inferior.png",
+   "lateral": "01_뼈/2D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골)_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골)_posterior.png",
+   "superior": "01_뼈/2D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Skull_머리뼈(두개골)/Skull_머리뼈(두개골).glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "thoracic_cage",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Thoracic cage_가슴우리(흉곽)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Thoracic cage_가슴우리(흉곽)/Thoracic cage_가슴우리(흉곽)_anterior.png",
+   "lateral": "01_뼈/2D/00_조립/Thoracic cage_가슴우리(흉곽)/Thoracic cage_가슴우리(흉곽)_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Thoracic cage_가슴우리(흉곽)/Thoracic cage_가슴우리(흉곽)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Thoracic cage_가슴우리(흉곽)/Thoracic cage_가슴우리(흉곽).glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_limb",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Upper limb_팔(상지)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Upper limb_팔(상지)/Upper limb_팔(상지)_right_anterior.png",
+   "lateral": "01_뼈/2D/00_조립/Upper limb_팔(상지)/Upper limb_팔(상지)_right_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Upper limb_팔(상지)/Upper limb_팔(상지)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Upper limb_팔(상지)/Upper limb_팔(상지)_right.glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "vertebral_column",
+  "category": "bone_assembly",
+  "region": "00_조립",
+  "name": {
+   "display": "Vertebral column_척주(척추)"
+  },
+  "images_2d": {
+   "anterior": "01_뼈/2D/00_조립/Vertebral column_척주(척추)/Vertebral column_척주(척추)_anterior.png",
+   "lateral": "01_뼈/2D/00_조립/Vertebral column_척주(척추)/Vertebral column_척주(척추)_lateral.png",
+   "posterior": "01_뼈/2D/00_조립/Vertebral column_척주(척추)/Vertebral column_척주(척추)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/00_조립/Vertebral column_척주(척추)/Vertebral column_척주(척추).glb"
+  },
+  "source": "BodyParts3D 4.0",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ }
+]

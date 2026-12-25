@@ -1,0 +1,460 @@
+[
+ {
+  "id": "eyeball",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Eyeball",
+   "ko": "안구",
+   "ko_old": "안구",
+   "display": "Eyeball_안구"
+  },
+  "side": "right",
+  "function": "시각 기관. 각막은 투명해서 빼고 그려 홍채가 보이게 함",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Eyeball_안구/Eyeball_안구_right_anterior.png",
+   "lateral": "07_감각기관/2D/Eyeball_안구/Eyeball_안구_right_lateral.png",
+   "posterior": "07_감각기관/2D/Eyeball_안구/Eyeball_안구_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Eyeball_안구/Eyeball_안구_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1336, FJ1337, FJ1348, FJ1356, FJ1368, FJ1382)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "sclera",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Sclera",
+   "ko": "공막",
+   "ko_old": "공막",
+   "display": "Sclera_공막"
+  },
+  "side": "right",
+  "function": "안구를 싸는 흰색 바깥막",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Sclera_공막/Sclera_공막_right_anterior.png",
+   "lateral": "07_감각기관/2D/Sclera_공막/Sclera_공막_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Sclera_공막/Sclera_공막_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1368)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cornea",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Cornea",
+   "ko": "각막",
+   "ko_old": "각막",
+   "display": "Cornea_각막"
+  },
+  "side": "right",
+  "function": "빛이 들어오는 투명한 막. 굴절의 대부분을 담당",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Cornea_각막/Cornea_각막_right_anterior.png",
+   "lateral": "07_감각기관/2D/Cornea_각막/Cornea_각막_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Cornea_각막/Cornea_각막_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1340)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "iris",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Iris",
+   "ko": "홍채",
+   "ko_old": "홍채",
+   "display": "Iris_홍채"
+  },
+  "side": "right",
+  "function": "동공 크기를 바꿔 빛의 양 조절",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Iris_홍채/Iris_홍채_right_anterior.png",
+   "lateral": "07_감각기관/2D/Iris_홍채/Iris_홍채_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Iris_홍채/Iris_홍채_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1348)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lens",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Lens",
+   "ko": "수정체",
+   "ko_old": "수정체",
+   "display": "Lens_수정체"
+  },
+  "side": "right",
+  "function": "두께를 바꿔 초점 조절",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Lens_수정체/Lens_수정체_right_anterior.png",
+   "lateral": "07_감각기관/2D/Lens_수정체/Lens_수정체_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Lens_수정체/Lens_수정체_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1356)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "retina",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Retina",
+   "ko": "망막",
+   "ko_old": "망막",
+   "display": "Retina_망막"
+  },
+  "side": "right",
+  "function": "빛을 신경신호로 바꾸는 신경층",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Retina_망막/Retina_망막_right_anterior.png",
+   "lateral": "07_감각기관/2D/Retina_망막/Retina_망막_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Retina_망막/Retina_망막_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1367)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "vitreous_body",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Vitreous body",
+   "ko": "유리체",
+   "ko_old": "초자체",
+   "display": "Vitreous body_유리체(초자체)"
+  },
+  "side": "right",
+  "function": "안구 모양을 유지하는 투명한 젤",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Vitreous body_유리체(초자체)/Vitreous body_유리체(초자체)_right_anterior.png",
+   "lateral": "07_감각기관/2D/Vitreous body_유리체(초자체)/Vitreous body_유리체(초자체)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Vitreous body_유리체(초자체)/Vitreous body_유리체(초자체)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1382)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lacrimal_apparatus",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Lacrimal apparatus",
+   "ko": "눈물기관",
+   "ko_old": "누기",
+   "display": "Lacrimal apparatus_눈물기관(누기)"
+  },
+  "side": "right",
+  "function": "눈물을 만들고 코안으로 내보내는 구조",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Lacrimal apparatus_눈물기관(누기)/Lacrimal apparatus_눈물기관(누기)_right_anterior.png",
+   "lateral": "07_감각기관/2D/Lacrimal apparatus_눈물기관(누기)/Lacrimal apparatus_눈물기관(누기)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Lacrimal apparatus_눈물기관(누기)/Lacrimal apparatus_눈물기관(누기)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1349, FJ1350, FJ1352, FJ1353, FJ1360)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ear",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Ear",
+   "ko": "귀",
+   "ko_old": "귀",
+   "display": "Ear_귀"
+  },
+  "side": "right",
+  "function": "소리를 듣고 몸의 평형을 느낌. 바깥귀, 가운데귀, 속귀로 나뉨",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Ear_귀/Ear_귀_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Ear_귀/Ear_귀_right_schematic_lateral.png",
+   "superior": "07_감각기관/2D/Ear_귀/Ear_귀_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Ear_귀/Ear_귀_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (13개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "auricle",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Auricle",
+   "ko": "귓바퀴",
+   "ko_old": "이개",
+   "display": "Auricle_귓바퀴(이개)"
+  },
+  "side": "right",
+  "function": "소리를 모아 바깥귀길로 보냄",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Auricle_귓바퀴(이개)/Auricle_귓바퀴(이개)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Auricle_귓바퀴(이개)/Auricle_귓바퀴(이개)_right_schematic_lateral.png",
+   "posterior": "07_감각기관/2D/Auricle_귓바퀴(이개)/Auricle_귓바퀴(이개)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "07_감각기관/2D/Auricle_귓바퀴(이개)/Auricle_귓바퀴(이개)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "07_감각기관/3D/Auricle_귓바퀴(이개)/Auricle_귓바퀴(이개)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "external_acoustic_meatus",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "External acoustic meatus",
+   "ko": "바깥귀길",
+   "ko_old": "외이도",
+   "display": "External acoustic meatus_바깥귀길(외이도)"
+  },
+  "side": "right",
+  "function": "소리를 고막까지 전달",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/External acoustic meatus_바깥귀길(외이도)/External acoustic meatus_바깥귀길(외이도)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/External acoustic meatus_바깥귀길(외이도)/External acoustic meatus_바깥귀길(외이도)_right_schematic_lateral.png",
+   "superior": "07_감각기관/2D/External acoustic meatus_바깥귀길(외이도)/External acoustic meatus_바깥귀길(외이도)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/External acoustic meatus_바깥귀길(외이도)/External acoustic meatus_바깥귀길(외이도)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "tympanic_membrane",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Tympanic membrane",
+   "ko": "고막",
+   "ko_old": "고막",
+   "display": "Tympanic membrane_고막"
+  },
+  "side": "right",
+  "function": "소리에 떨려 귓속뼈로 진동을 전달",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Tympanic membrane_고막/Tympanic membrane_고막_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Tympanic membrane_고막/Tympanic membrane_고막_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Tympanic membrane_고막/Tympanic membrane_고막_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "auditory_ossicles",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Auditory ossicles",
+   "ko": "귓속뼈",
+   "ko_old": "이소골",
+   "display": "Auditory ossicles_귓속뼈(이소골)"
+  },
+  "side": "right",
+  "function": "망치뼈, 모루뼈, 등자뼈가 고막의 진동을 속귀로 전달",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Auditory ossicles_귓속뼈(이소골)/Auditory ossicles_귓속뼈(이소골)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Auditory ossicles_귓속뼈(이소골)/Auditory ossicles_귓속뼈(이소골)_right_schematic_lateral.png",
+   "superior": "07_감각기관/2D/Auditory ossicles_귓속뼈(이소골)/Auditory ossicles_귓속뼈(이소골)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Auditory ossicles_귓속뼈(이소골)/Auditory ossicles_귓속뼈(이소골)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (3개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cochlea",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Cochlea",
+   "ko": "달팽이",
+   "ko_old": "와우",
+   "display": "Cochlea_달팽이(와우)"
+  },
+  "side": "right",
+  "function": "소리 진동을 신경 신호로 바꿈",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Cochlea_달팽이(와우)/Cochlea_달팽이(와우)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Cochlea_달팽이(와우)/Cochlea_달팽이(와우)_right_schematic_lateral.png",
+   "medial": "07_감각기관/2D/Cochlea_달팽이(와우)/Cochlea_달팽이(와우)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Cochlea_달팽이(와우)/Cochlea_달팽이(와우)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "vestibule_and_semicircular_canals",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Vestibule and semicircular canals",
+   "ko": "안뜰과 반고리뼈관",
+   "ko_old": "전정과 골반규관",
+   "display": "Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)"
+  },
+  "side": "right",
+  "function": "머리의 기울기와 회전을 느껴 평형을 유지",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)_right_schematic_lateral.png",
+   "superior": "07_감각기관/2D/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)/Vestibule and semicircular canals_안뜰과 반고리뼈관(전정과 골반규관)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (5개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "auditory_tube",
+  "category": "structure",
+  "region": "07_감각기관",
+  "name": {
+   "en": "Auditory tube",
+   "ko": "귀관",
+   "ko_old": "이관",
+   "display": "Auditory tube_귀관(이관)"
+  },
+  "side": "right",
+  "function": "가운데귀와 코인두를 이어 고막 안팎의 압력을 맞춤",
+  "images_2d": {
+   "anterior": "07_감각기관/2D/Auditory tube_귀관(이관)/Auditory tube_귀관(이관)_right_schematic_anterior.png",
+   "lateral": "07_감각기관/2D/Auditory tube_귀관(이관)/Auditory tube_귀관(이관)_right_schematic_lateral.png",
+   "superior": "07_감각기관/2D/Auditory tube_귀관(이관)/Auditory tube_귀관(이관)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "07_감각기관/3D/Auditory tube_귀관(이관)/Auditory tube_귀관(이관)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]

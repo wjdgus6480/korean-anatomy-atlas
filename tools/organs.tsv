@@ -1,0 +1,141 @@
+04_뇌와척수|Brain|뇌|뇌|brain;cerebellum|brain|alps
+04_뇌와척수|Cerebral hemisphere|대뇌반구|대뇌반구|right cerebral hemisphere|brain|lmas
+04_뇌와척수|Frontal lobe|이마엽|전두엽|right frontal lobe|brain|lma
+04_뇌와척수|Parietal lobe|마루엽|두정엽|right parietal lobe|brain|lmp
+04_뇌와척수|Temporal lobe|관자엽|측두엽|right temporal lobe|brain|lma
+04_뇌와척수|Occipital lobe|뒤통수엽|후두엽|right occipital lobe|brain|lmp
+04_뇌와척수|Limbic lobe|둘레엽|변연엽|right limbic lobe|brain|lm
+04_뇌와척수|Insula|뇌섬엽|도피질|right insula|brain|lm
+04_뇌와척수|Cerebellum|소뇌|소뇌|cerebellum|brain|psa
+04_뇌와척수|Brainstem|뇌줄기|뇌간|brainstem|brain|apl
+04_뇌와척수|Midbrain|중간뇌|중뇌|midbrain|brain|apl
+04_뇌와척수|Pons|다리뇌|뇌교|pons|brain|apl
+04_뇌와척수|Medulla oblongata|숨뇌|연수|medulla oblongata|brain|apl
+04_뇌와척수|Thalamus|시상|시상|thalamus|brain|als
+04_뇌와척수|Hypothalamus|시상하부|시상하부|hypothalamus|brain|al
+04_뇌와척수|Hippocampus|해마|해마|hippocampus|brain|asl
+04_뇌와척수|Amygdala|편도체|편도체|amygdala|brain|asl
+04_뇌와척수|Caudate nucleus|꼬리핵|미상핵|caudate nucleus|brain|asl
+04_뇌와척수|Putamen|조가비핵|피각|putamen|brain|asl
+04_뇌와척수|Globus pallidus|창백핵|담창구|globus pallidus|brain|asl
+04_뇌와척수|Corpus callosum|뇌들보|뇌량|corpus callosum|white|sla
+04_뇌와척수|Fornix|뇌활|뇌궁|fornix of neuraxis|white|sla
+04_뇌와척수|Ventricles of brain|뇌실|뇌실|lateral ventricle;third ventricle;fourth ventricle;cerebral aqueduct;interventricular foramen|fluid|als
+04_뇌와척수|Pituitary gland|뇌하수체|뇌하수체|pituitary gland|gland|al
+04_뇌와척수|Pineal gland|솔방울샘|송과체|pineal body|gland|pl
+05_심장과혈관|Heart|심장|심장|%wall of heart@heart;%ascending aorta@artery;%superior vena cava@vein;%coronary sinus@vein;%great cardiac vein@vein;%middle cardiac vein@vein;%set of posterior veins of left ventricle@vein;%set of anterior cardiac veins@vein;%trunk of right coronary artery@artery;%marginal branch of right coronary artery@artery;%right posterolateral branch of right coronary artery@artery;%posterior interventricular branch of right coronary artery, nsn@artery;%anterior interventricular branch of left coronary artery, nsn@artery;%circumflex branch of left coronary artery@artery;%stem of left coronary artery@artery|heart|aplri
+05_심장과혈관|Coronary arteries|심장동맥|관상동맥|coronary artery|artery|apl
+05_심장과혈관|Cardiac veins|심장정맥|심장정맥|cardiac vein;coronary sinus|vein|apl
+05_심장과혈관|Mitral valve|왼방실판막|승모판|~^(anterior|posterior) leaflet of mitral valve$|tendon|as
+05_심장과혈관|Tricuspid valve|오른방실판막|삼첨판|tricuspid valve|tendon|as
+05_심장과혈관|Aortic valve|대동맥판막|대동맥판|aortic valve|tendon|as
+05_심장과혈관|Pulmonary valve|허파동맥판막|폐동맥판|pulmonary valve|tendon|as
+05_심장과혈관|Aorta|대동맥|대동맥|aorta|artery|apl
+05_심장과혈관|Systemic arteries|온몸동맥|체순환동맥|systemic artery;aorta|artery|apl
+05_심장과혈관|Systemic veins|온몸정맥|체순환정맥|systemic vein|vein|apl
+05_심장과혈관|Pulmonary arteries|허파동맥|폐동맥|pulmonary artery;pulmonary trunk;#FJ2041;#FJ2044|vein|apl
+05_심장과혈관|Pulmonary veins|허파정맥|폐정맥|pulmonary vein|artery|apl
+05_심장과혈관|Internal carotid artery|속목동맥|내경동맥|=right internal carotid artery|artery|al
+05_심장과혈관|Cerebral arterial circle|대뇌동맥고리|윌리스고리|=basilar artery;~^(right|left) (anterior cerebral|internal carotid|posterior communicating) artery$;~^precommunicating part of (right|left) posterior cerebral artery$;anterior communicating artery|artery|sia
+05_심장과혈관|Basilar artery|뇌바닥동맥|기저동맥|=basilar artery|artery|al
+05_심장과혈관|Middle cerebral artery|중간대뇌동맥|중대뇌동맥|right middle cerebral artery|artery|al
+05_심장과혈관|Subclavian artery|빗장밑동맥|쇄골하동맥|=right subclavian artery|artery|ap
+05_심장과혈관|Axillary artery|겨드랑동맥|액와동맥|right axillary artery|artery|ap
+05_심장과혈관|Brachial artery|위팔동맥|상완동맥|right brachial artery|artery|al
+05_심장과혈관|Radial artery|노동맥|요골동맥|right radial artery|artery|al
+05_심장과혈관|Ulnar artery|자동맥|척골동맥|right ulnar artery|artery|al
+05_심장과혈관|Celiac trunk|복강동맥|복강동맥|celiac artery|artery|al
+05_심장과혈관|Superior mesenteric artery|위창자간막동맥|상장간막동맥|superior mesenteric artery;-marginal|artery|al
+05_심장과혈관|Inferior mesenteric artery|아래창자간막동맥|하장간막동맥|inferior mesenteric artery;-marginal|artery|al
+05_심장과혈관|Renal artery|콩팥동맥|신동맥|right renal artery|artery|ap
+05_심장과혈관|Common iliac artery|온엉덩동맥|총장골동맥|&FJ3464;&FJ3565|artery|al
+05_심장과혈관|Femoral artery|넙다리동맥|대퇴동맥|right &FJ2143|artery|al
+05_심장과혈관|Popliteal artery|오금동맥|슬와동맥|right popliteal artery|artery|pl
+05_심장과혈관|Anterior tibial artery|앞정강동맥|전경골동맥|right anterior tibial artery|artery|al
+05_심장과혈관|Posterior tibial artery|뒤정강동맥|후경골동맥|right posterior tibial artery|artery|pl
+05_심장과혈관|Dorsalis pedis artery|발등동맥|족배동맥|right dorsalis pedis artery|artery|sl
+05_심장과혈관|Superior vena cava|위대정맥|상대정맥|superior vena cava|vein|al
+05_심장과혈관|Inferior vena cava|아래대정맥|하대정맥|inferior vena cava|vein|al
+05_심장과혈관|Azygos vein|홀정맥|기정맥|azygos vein|vein|al
+05_심장과혈관|Subclavian vein|빗장밑정맥|쇄골하정맥|right subclavian vein|vein|ap
+05_심장과혈관|Cephalic vein|노쪽피부정맥|요측피정맥|right cephalic vein|vein|al
+05_심장과혈관|Basilic vein|자쪽피부정맥|척측피정맥|right basilic vein|vein|al
+05_심장과혈관|Hepatic portal vein|간문맥|간문맥|hepatic portal vein|vein|al
+05_심장과혈관|Femoral vein|넙다리정맥|대퇴정맥|right femoral vein|vein|al
+05_심장과혈관|Great saphenous vein|큰두렁정맥|대복재정맥|right great saphenous vein|vein|am
+05_심장과혈관|Small saphenous vein|작은두렁정맥|소복재정맥|right small saphenous vein|vein|pl
+05_심장과혈관|Popliteal vein|오금정맥|슬와정맥|right popliteal vein|vein|pl
+06_내장기관|Lungs|허파|폐|%upper lobe of right lung;%middle lobe of lung;%lower lobe of right lung;%upper lobe of left lung;%lower lobe of left lung|lung|apl
+06_내장기관|Bronchial tree|기관지나무|기관지|trachea;~bronchial tree;~main bronchus|cartilage|apl
+06_내장기관|Trachea|기관|기관|trachea|cartilage|apl
+06_내장기관|Larynx|후두|후두|laryngeal cartilage;epiglottis;thyrohyoid membrane;cricothyroid ligament@tendon;thyroid cartilage|cartilage|apl
+06_내장기관|Tongue|혀|설|tongue|tongue|sla
+06_내장기관|Esophagus|식도|식도|esophagus|gut|al
+06_내장기관|Stomach|위|위장|stomach|gut|apl
+06_내장기관|Duodenum|샘창자|십이지장|duodenum|gut|ap
+06_내장기관|Jejunum|빈창자|공장|jejunum|gut|al
+06_내장기관|Ileum|돌창자|회장|ileum|gut|al
+06_내장기관|Large intestine|큰창자|대장|cecum;appendix;ascending colon;transverse colon;descending colon;rectum|gut|apl
+06_내장기관|Cecum|막창자|맹장|cecum|gut|al
+06_내장기관|Appendix|막창자꼬리|충수|appendix|gut|al
+06_내장기관|Ascending colon|오름잘록창자|상행결장|ascending colon|gut|al
+06_내장기관|Transverse colon|가로잘록창자|횡행결장|transverse colon|gut|as
+06_내장기관|Descending colon|내림잘록창자|하행결장|descending colon|gut|al
+06_내장기관|Rectum|곧창자|직장|rectum|gut|al
+06_내장기관|Liver|간|간장|liver;-artery;-vein;-biliary;-duct|liver|apsi
+06_내장기관|Gallbladder|쓸개|담낭|gallbladder|bile|ap
+06_내장기관|Bile ducts|쓸개관|담관|gallbladder;common hepatic duct;cystic duct;bile duct;right hepatic duct|bile|ap
+06_내장기관|Pancreas|이자|췌장|pancreas|pancreas|ap
+06_내장기관|Spleen|지라|비장|spleen|spleen|lm
+06_내장기관|Kidney|콩팥|신장|right kidney|kidney|apm
+06_내장기관|Adrenal gland|부신|부신|right adrenal gland|gland|ap
+06_내장기관|Ureter|요관|수뇨관|right ureter|tendon|al
+06_내장기관|Urinary bladder|방광|방광|urinary bladder|gut|al
+06_내장기관|Urinary system|비뇨계통|비뇨기계|kidney@kidney;ureter@tendon;urinary bladder@gut;adrenal gland@gland|kidney|ap
+06_내장기관|Prostate|전립샘|전립선|prostate|gland|al
+06_내장기관|Seminal vesicle|정낭|정낭|right seminal vesicle|gland|ap
+06_내장기관|Thymus|가슴샘|흉선|thymus|gland|al
+06_내장기관|Submandibular gland|턱밑샘|악하선|right submandibular gland|gland|la
+06_내장기관|Sublingual gland|혀밑샘|설하선|right sublingual gland|gland|la
+07_감각기관|Eyeball|안구|안구|right eyeball;-cornea;right iris@iris;-suspensory|eye|alp
+07_감각기관|Sclera|공막|공막|right sclera|eye|al
+07_감각기관|Cornea|각막|각막|right cornea|fluid|al
+07_감각기관|Iris|홍채|홍채|right iris|iris|al
+07_감각기관|Lens|수정체|수정체|right lens|fluid|al
+07_감각기관|Retina|망막|망막|optic part of right retina|heart|al
+07_감각기관|Vitreous body|유리체|초자체|right vitreous body|fluid|al
+07_감각기관|Lacrimal apparatus|눈물기관|누기|right lacrimal apparatus|gland|al
+08_연골과인대|Costal cartilages|갈비연골|늑연골|costal cartilage|cartilage|al
+08_연골과인대|Thyroid cartilage|방패연골|갑상연골|thyroid cartilage|cartilage|apl
+08_연골과인대|Cricoid cartilage|반지연골|윤상연골|cricoid cartilage|cartilage|apl
+08_연골과인대|Arytenoid cartilage|모뿔연골|피열연골|right arytenoid cartilage|cartilage|pl
+08_연골과인대|Epiglottis|후두덮개|후두개|epiglottis|cartilage|apl
+08_연골과인대|Nasal cartilages|코연골|비연골|nasal cartilage;septal nasal cartilage|cartilage|al
+08_연골과인대|Intervertebral disks|척추사이원반|추간판|articular disk of symphysis|cartilage|al
+08_연골과인대|Interosseous membrane of forearm|아래팔뼈사이막|전완골간막|interosseous membrane of right forearm|ligament|ap
+08_연골과인대|Interosseous membrane of leg|종아리뼈사이막|하퇴골간막|interosseous membrane of right leg|ligament|ap
+08_연골과인대|Flexor retinaculum of wrist|손목굽힘근지지띠|수근굴근지대|flexor retinaculum of right wrist|ligament|ap
+08_연골과인대|Long plantar ligament|긴발바닥인대|장족저인대|right long plantar ligament|ligament|il
+03_신경/01_뇌신경|Optic nerve|시각신경|시신경|optic nerve;optic chiasm;optic tract|nerve|sil
+03_신경/01_뇌신경|Oculomotor nerve|눈돌림신경|동안신경|~^(superior|inferior) branch of right oculomotor nerve$|nerve|las
+03_신경/01_뇌신경|Trochlear nerve|도르래신경|활차신경|right trochlear nerve|nerve|las
+03_신경/01_뇌신경|Ophthalmic nerve|눈신경|안신경|~^right (ophthalmic|frontal|lacrimal|nasociliary|supra-orbital|supratrochlear|infratrochlear|anterior ethmoidal|posterior ethmoidal|long ciliary) nerve$|nerve|las
+06_내장기관|Right lung|오른허파|우폐|%upper lobe of right lung;%middle lobe of lung;%lower lobe of right lung|lung|aplm
+08_연골과인대|Inguinal ligament|샅고랑인대|서혜인대|%right inguinal ligament|ligament|al
+09_치아|Upper central incisor|위턱 중간앞니|상악 중절치|right upper central secondary incisor tooth|tooth|apli
+09_치아|Upper lateral incisor|위턱 가쪽앞니|상악 측절치|right upper lateral secondary incisor tooth|tooth|apli
+09_치아|Upper canine|위턱 송곳니|상악 견치|right upper secondary canine tooth|tooth|apli
+09_치아|Upper first premolar|위턱 첫째작은어금니|상악 제1소구치|right upper first secondary premolar tooth|tooth|apli
+09_치아|Upper second premolar|위턱 둘째작은어금니|상악 제2소구치|right upper second secondary premolar tooth|tooth|apli
+09_치아|Upper first molar|위턱 첫째큰어금니|상악 제1대구치|right upper first secondary molar tooth|tooth|apli
+09_치아|Upper second molar|위턱 둘째큰어금니|상악 제2대구치|right upper second secondary molar tooth|tooth|apli
+09_치아|Lower central incisor|아래턱 중간앞니|하악 중절치|right lower central secondary incisor tooth|tooth|apls
+09_치아|Lower lateral incisor|아래턱 가쪽앞니|하악 측절치|right lower lateral secondary incisor tooth|tooth|apls
+09_치아|Lower canine|아래턱 송곳니|하악 견치|right lower secondary canine tooth|tooth|apls
+09_치아|Lower first premolar|아래턱 첫째작은어금니|하악 제1소구치|right lower first secondary premolar tooth|tooth|apls
+09_치아|Lower second premolar|아래턱 둘째작은어금니|하악 제2소구치|right lower second secondary premolar tooth|tooth|apls
+09_치아|Lower first molar|아래턱 첫째큰어금니|하악 제1대구치|right lower first secondary molar tooth|tooth|apls
+09_치아|Lower second molar|아래턱 둘째큰어금니|하악 제2대구치|right lower second secondary molar tooth|tooth|apls
+09_치아|Permanent teeth|영구치|영구치|~secondary .*tooth$;~^gingiva of (upper|lower) jaw$@gum|tooth|al
+09_치아|Upper permanent teeth|위턱 영구치|상악 영구치|~^(right|left) upper .*secondary .*tooth$|tooth|ai
+09_치아|Lower permanent teeth|아래턱 영구치|하악 영구치|~^(right|left) lower .*secondary .*tooth$|tooth|as

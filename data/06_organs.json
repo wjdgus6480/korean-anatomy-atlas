@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "lungs",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Lungs",
+   "ko": "허파",
+   "ko_old": "폐",
+   "display": "Lungs_허파(폐)"
+  },
+  "side": "whole",
+  "function": "공기와 혈액 사이의 기체교환",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Lungs_허파(폐)/Lungs_허파(폐)_anterior.png",
+   "lateral": "06_내장기관/2D/Lungs_허파(폐)/Lungs_허파(폐)_lateral.png",
+   "posterior": "06_내장기관/2D/Lungs_허파(폐)/Lungs_허파(폐)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Lungs_허파(폐)/Lungs_허파(폐).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 3.0 (FMA7333, FMA7337, FMA7370, FMA7371, FMA7383)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "bronchial_tree",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Bronchial tree",
+   "ko": "기관지나무",
+   "ko_old": "기관지",
+   "display": "Bronchial tree_기관지나무(기관지)"
+  },
+  "side": "whole",
+  "function": "공기를 허파꽈리까지 보내는 통로",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Bronchial tree_기관지나무(기관지)/Bronchial tree_기관지나무(기관지)_anterior.png",
+   "lateral": "06_내장기관/2D/Bronchial tree_기관지나무(기관지)/Bronchial tree_기관지나무(기관지)_lateral.png",
+   "posterior": "06_내장기관/2D/Bronchial tree_기관지나무(기관지)/Bronchial tree_기관지나무(기관지)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Bronchial tree_기관지나무(기관지)/Bronchial tree_기관지나무(기관지).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (101개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "trachea",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Trachea",
+   "ko": "기관",
+   "ko_old": "기관",
+   "display": "Trachea_기관"
+  },
+  "side": "whole",
+  "function": "후두와 기관지를 잇는 공기 통로",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Trachea_기관/Trachea_기관_anterior.png",
+   "lateral": "06_내장기관/2D/Trachea_기관/Trachea_기관_lateral.png",
+   "posterior": "06_내장기관/2D/Trachea_기관/Trachea_기관_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Trachea_기관/Trachea_기관.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2541)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "larynx",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Larynx",
+   "ko": "후두",
+   "ko_old": "후두",
+   "display": "Larynx_후두"
+  },
+  "side": "whole",
+  "function": "발성과 기도 보호",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Larynx_후두/Larynx_후두_anterior.png",
+   "lateral": "06_내장기관/2D/Larynx_후두/Larynx_후두_lateral.png",
+   "posterior": "06_내장기관/2D/Larynx_후두/Larynx_후두_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Larynx_후두/Larynx_후두.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (13개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "tongue",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Tongue",
+   "ko": "혀",
+   "ko_old": "설",
+   "display": "Tongue_혀(설)"
+  },
+  "side": "whole",
+  "function": "씹기, 삼키기, 말하기, 미각",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Tongue_혀(설)/Tongue_혀(설)_anterior.png",
+   "lateral": "06_내장기관/2D/Tongue_혀(설)/Tongue_혀(설)_lateral.png",
+   "superior": "06_내장기관/2D/Tongue_혀(설)/Tongue_혀(설)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Tongue_혀(설)/Tongue_혀(설).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2761)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "esophagus",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Esophagus",
+   "ko": "식도",
+   "ko_old": "식도",
+   "display": "Esophagus_식도"
+  },
+  "side": "whole",
+  "function": "음식을 인두에서 위로 운반",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Esophagus_식도/Esophagus_식도_anterior.png",
+   "lateral": "06_내장기관/2D/Esophagus_식도/Esophagus_식도_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Esophagus_식도/Esophagus_식도.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2563)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "stomach",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Stomach",
+   "ko": "위",
+   "ko_old": "위장",
+   "display": "Stomach_위(위장)"
+  },
+  "side": "whole",
+  "function": "음식을 저장하고 섞으며 단백질 소화를 시작",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Stomach_위(위장)/Stomach_위(위장)_anterior.png",
+   "lateral": "06_내장기관/2D/Stomach_위(위장)/Stomach_위(위장)_lateral.png",
+   "posterior": "06_내장기관/2D/Stomach_위(위장)/Stomach_위(위장)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Stomach_위(위장)/Stomach_위(위장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2564)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "duodenum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Duodenum",
+   "ko": "샘창자",
+   "ko_old": "십이지장",
+   "display": "Duodenum_샘창자(십이지장)"
+  },
+  "side": "whole",
+  "function": "쓸개즙과 이자액이 들어와 소화가 활발한 작은창자의 첫 부분",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Duodenum_샘창자(십이지장)/Duodenum_샘창자(십이지장)_anterior.png",
+   "posterior": "06_내장기관/2D/Duodenum_샘창자(십이지장)/Duodenum_샘창자(십이지장)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Duodenum_샘창자(십이지장)/Duodenum_샘창자(십이지장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2573)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "jejunum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Jejunum",
+   "ko": "빈창자",
+   "ko_old": "공장",
+   "display": "Jejunum_빈창자(공장)"
+  },
+  "side": "whole",
+  "function": "영양소 흡수",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Jejunum_빈창자(공장)/Jejunum_빈창자(공장)_anterior.png",
+   "lateral": "06_내장기관/2D/Jejunum_빈창자(공장)/Jejunum_빈창자(공장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Jejunum_빈창자(공장)/Jejunum_빈창자(공장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (23개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ileum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Ileum",
+   "ko": "돌창자",
+   "ko_old": "회장",
+   "display": "Ileum_돌창자(회장)"
+  },
+  "side": "whole",
+  "function": "영양소, 비타민 B12, 쓸개즙산염 흡수",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Ileum_돌창자(회장)/Ileum_돌창자(회장)_anterior.png",
+   "lateral": "06_내장기관/2D/Ileum_돌창자(회장)/Ileum_돌창자(회장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Ileum_돌창자(회장)/Ileum_돌창자(회장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (32개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "large_intestine",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Large intestine",
+   "ko": "큰창자",
+   "ko_old": "대장",
+   "display": "Large intestine_큰창자(대장)"
+  },
+  "side": "whole",
+  "function": "물과 전해질 흡수, 대변 형성",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Large intestine_큰창자(대장)/Large intestine_큰창자(대장)_anterior.png",
+   "lateral": "06_내장기관/2D/Large intestine_큰창자(대장)/Large intestine_큰창자(대장)_lateral.png",
+   "posterior": "06_내장기관/2D/Large intestine_큰창자(대장)/Large intestine_큰창자(대장)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Large intestine_큰창자(대장)/Large intestine_큰창자(대장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2565, FJ2566, FJ2567, FJ2571, FJ2572, FJ2599)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cecum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Cecum",
+   "ko": "막창자",
+   "ko_old": "맹장",
+   "display": "Cecum_막창자(맹장)"
+  },
+  "side": "whole",
+  "function": "큰창자의 첫 부분. 돌창자가 이어짐",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Cecum_막창자(맹장)/Cecum_막창자(맹장)_anterior.png",
+   "lateral": "06_내장기관/2D/Cecum_막창자(맹장)/Cecum_막창자(맹장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Cecum_막창자(맹장)/Cecum_막창자(맹장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2599)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "appendix",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Appendix",
+   "ko": "막창자꼬리",
+   "ko_old": "충수",
+   "display": "Appendix_막창자꼬리(충수)"
+  },
+  "side": "whole",
+  "function": "막창자에 붙은 림프조직이 많은 관",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Appendix_막창자꼬리(충수)/Appendix_막창자꼬리(충수)_anterior.png",
+   "lateral": "06_내장기관/2D/Appendix_막창자꼬리(충수)/Appendix_막창자꼬리(충수)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Appendix_막창자꼬리(충수)/Appendix_막창자꼬리(충수).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2565)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ascending_colon",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Ascending colon",
+   "ko": "오름잘록창자",
+   "ko_old": "상행결장",
+   "display": "Ascending colon_오름잘록창자(상행결장)"
+  },
+  "side": "whole",
+  "function": "물과 전해질 흡수. 배 오른쪽에 위치",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Ascending colon_오름잘록창자(상행결장)/Ascending colon_오름잘록창자(상행결장)_anterior.png",
+   "lateral": "06_내장기관/2D/Ascending colon_오름잘록창자(상행결장)/Ascending colon_오름잘록창자(상행결장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Ascending colon_오름잘록창자(상행결장)/Ascending colon_오름잘록창자(상행결장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2566)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "transverse_colon",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Transverse colon",
+   "ko": "가로잘록창자",
+   "ko_old": "횡행결장",
+   "display": "Transverse colon_가로잘록창자(횡행결장)"
+  },
+  "side": "whole",
+  "function": "물과 전해질 흡수. 배를 가로지름",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Transverse colon_가로잘록창자(횡행결장)/Transverse colon_가로잘록창자(횡행결장)_anterior.png",
+   "superior": "06_내장기관/2D/Transverse colon_가로잘록창자(횡행결장)/Transverse colon_가로잘록창자(횡행결장)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Transverse colon_가로잘록창자(횡행결장)/Transverse colon_가로잘록창자(횡행결장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2572)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "descending_colon",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Descending colon",
+   "ko": "내림잘록창자",
+   "ko_old": "하행결장",
+   "display": "Descending colon_내림잘록창자(하행결장)"
+  },
+  "side": "whole",
+  "function": "대변을 저장하고 운반. 배 왼쪽에 위치",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Descending colon_내림잘록창자(하행결장)/Descending colon_내림잘록창자(하행결장)_anterior.png",
+   "lateral": "06_내장기관/2D/Descending colon_내림잘록창자(하행결장)/Descending colon_내림잘록창자(하행결장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Descending colon_내림잘록창자(하행결장)/Descending colon_내림잘록창자(하행결장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2567)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "rectum",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Rectum",
+   "ko": "곧창자",
+   "ko_old": "직장",
+   "display": "Rectum_곧창자(직장)"
+  },
+  "side": "whole",
+  "function": "대변을 배출 전까지 저장",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Rectum_곧창자(직장)/Rectum_곧창자(직장)_anterior.png",
+   "lateral": "06_내장기관/2D/Rectum_곧창자(직장)/Rectum_곧창자(직장)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Rectum_곧창자(직장)/Rectum_곧창자(직장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2571)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "liver",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Liver",
+   "ko": "간",
+   "ko_old": "간장",
+   "display": "Liver_간(간장)"
+  },
+  "side": "whole",
+  "function": "영양소 대사, 해독, 쓸개즙 생산",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Liver_간(간장)/Liver_간(간장)_anterior.png",
+   "inferior": "06_내장기관/2D/Liver_간(간장)/Liver_간(간장)_inferior.png",
+   "posterior": "06_내장기관/2D/Liver_간(간장)/Liver_간(간장)_posterior.png",
+   "superior": "06_내장기관/2D/Liver_간(간장)/Liver_간(간장)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Liver_간(간장)/Liver_간(간장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2409, FJ2816, FJ2818, FJ2819, FJ2820, FJ2821, FJ2822, FJ2823, FJ2824)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "gallbladder",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Gallbladder",
+   "ko": "쓸개",
+   "ko_old": "담낭",
+   "display": "Gallbladder_쓸개(담낭)"
+  },
+  "side": "whole",
+  "function": "쓸개즙을 저장하고 농축",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Gallbladder_쓸개(담낭)/Gallbladder_쓸개(담낭)_anterior.png",
+   "posterior": "06_내장기관/2D/Gallbladder_쓸개(담낭)/Gallbladder_쓸개(담낭)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Gallbladder_쓸개(담낭)/Gallbladder_쓸개(담낭).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2817)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "bile_ducts",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Bile ducts",
+   "ko": "쓸개관",
+   "ko_old": "담관",
+   "display": "Bile ducts_쓸개관(담관)"
+  },
+  "side": "whole",
+  "function": "쓸개즙을 간과 쓸개에서 샘창자로 운반",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Bile ducts_쓸개관(담관)/Bile ducts_쓸개관(담관)_anterior.png",
+   "posterior": "06_내장기관/2D/Bile ducts_쓸개관(담관)/Bile ducts_쓸개관(담관)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Bile ducts_쓸개관(담관)/Bile ducts_쓸개관(담관).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2817, FJ3079, FJ3080, FJ3096, FJ3123)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pancreas",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Pancreas",
+   "ko": "이자",
+   "ko_old": "췌장",
+   "display": "Pancreas_이자(췌장)"
+  },
+  "side": "whole",
+  "function": "소화효소와 인슐린·글루카곤 분비",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Pancreas_이자(췌장)/Pancreas_이자(췌장)_anterior.png",
+   "posterior": "06_내장기관/2D/Pancreas_이자(췌장)/Pancreas_이자(췌장)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Pancreas_이자(췌장)/Pancreas_이자(췌장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1895, FJ1896, FJ2629, FJ2630)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "spleen",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Spleen",
+   "ko": "지라",
+   "ko_old": "비장",
+   "display": "Spleen_지라(비장)"
+  },
+  "side": "whole",
+  "function": "혈액 여과, 면역, 오래된 적혈구 제거",
+  "images_2d": {
+   "lateral": "06_내장기관/2D/Spleen_지라(비장)/Spleen_지라(비장)_lateral.png",
+   "medial": "06_내장기관/2D/Spleen_지라(비장)/Spleen_지라(비장)_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Spleen_지라(비장)/Spleen_지라(비장).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2561)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "kidney",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Kidney",
+   "ko": "콩팥",
+   "ko_old": "신장",
+   "display": "Kidney_콩팥(신장)"
+  },
+  "side": "right",
+  "function": "혈액을 걸러 소변을 만들고 수분·전해질·혈압 조절",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Kidney_콩팥(신장)/Kidney_콩팥(신장)_right_anterior.png",
+   "medial": "06_내장기관/2D/Kidney_콩팥(신장)/Kidney_콩팥(신장)_right_medial.png",
+   "posterior": "06_내장기관/2D/Kidney_콩팥(신장)/Kidney_콩팥(신장)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Kidney_콩팥(신장)/Kidney_콩팥(신장)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3147)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "adrenal_gland",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Adrenal gland",
+   "ko": "부신",
+   "ko_old": "부신",
+   "display": "Adrenal gland_부신"
+  },
+  "side": "right",
+  "function": "코르티솔, 알도스테론, 아드레날린 등 분비",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Adrenal gland_부신/Adrenal gland_부신_right_anterior.png",
+   "posterior": "06_내장기관/2D/Adrenal gland_부신/Adrenal gland_부신_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Adrenal gland_부신/Adrenal gland_부신_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3130)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ureter",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Ureter",
+   "ko": "요관",
+   "ko_old": "수뇨관",
+   "display": "Ureter_요관(수뇨관)"
+  },
+  "side": "right",
+  "function": "소변을 콩팥에서 방광으로 운반",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Ureter_요관(수뇨관)/Ureter_요관(수뇨관)_right_anterior.png",
+   "lateral": "06_내장기관/2D/Ureter_요관(수뇨관)/Ureter_요관(수뇨관)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Ureter_요관(수뇨관)/Ureter_요관(수뇨관)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3146)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "urinary_bladder",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Urinary bladder",
+   "ko": "방광",
+   "ko_old": "방광",
+   "display": "Urinary bladder_방광"
+  },
+  "side": "whole",
+  "function": "소변 저장과 배출",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Urinary bladder_방광/Urinary bladder_방광_anterior.png",
+   "lateral": "06_내장기관/2D/Urinary bladder_방광/Urinary bladder_방광_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Urinary bladder_방광/Urinary bladder_방광.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3149)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "urinary_system",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Urinary system",
+   "ko": "비뇨계통",
+   "ko_old": "비뇨기계",
+   "display": "Urinary system_비뇨계통(비뇨기계)"
+  },
+  "side": "whole",
+  "function": "소변을 만들고 저장하고 배출하는 기관들",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Urinary system_비뇨계통(비뇨기계)/Urinary system_비뇨계통(비뇨기계)_anterior.png",
+   "posterior": "06_내장기관/2D/Urinary system_비뇨계통(비뇨기계)/Urinary system_비뇨계통(비뇨기계)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Urinary system_비뇨계통(비뇨기계)/Urinary system_비뇨계통(비뇨기계).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3129, FJ3130, FJ3144, FJ3145, FJ3146, FJ3147, FJ3149)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "prostate",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Prostate",
+   "ko": "전립샘",
+   "ko_old": "전립선",
+   "display": "Prostate_전립샘(전립선)"
+  },
+  "side": "whole",
+  "function": "정액의 일부를 이루는 액체 분비(남성)",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Prostate_전립샘(전립선)/Prostate_전립샘(전립선)_anterior.png",
+   "lateral": "06_내장기관/2D/Prostate_전립샘(전립선)/Prostate_전립샘(전립선)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Prostate_전립샘(전립선)/Prostate_전립샘(전립선).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3139)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "seminal_vesicle",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Seminal vesicle",
+   "ko": "정낭",
+   "ko_old": "정낭",
+   "display": "Seminal vesicle_정낭"
+  },
+  "side": "right",
+  "function": "정액의 대부분을 이루는 액체 분비(남성)",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Seminal vesicle_정낭/Seminal vesicle_정낭_right_anterior.png",
+   "posterior": "06_내장기관/2D/Seminal vesicle_정낭/Seminal vesicle_정낭_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Seminal vesicle_정낭/Seminal vesicle_정낭_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3143)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thymus",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Thymus",
+   "ko": "가슴샘",
+   "ko_old": "흉선",
+   "display": "Thymus_가슴샘(흉선)"
+  },
+  "side": "whole",
+  "function": "T림프구의 성숙. 사춘기 이후 작아짐",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Thymus_가슴샘(흉선)/Thymus_가슴샘(흉선)_anterior.png",
+   "lateral": "06_내장기관/2D/Thymus_가슴샘(흉선)/Thymus_가슴샘(흉선)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Thymus_가슴샘(흉선)/Thymus_가슴샘(흉선).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3150, FJ3151)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "submandibular_gland",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Submandibular gland",
+   "ko": "턱밑샘",
+   "ko_old": "악하선",
+   "display": "Submandibular gland_턱밑샘(악하선)"
+  },
+  "side": "right",
+  "function": "침 분비",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Submandibular gland_턱밑샘(악하선)/Submandibular gland_턱밑샘(악하선)_right_anterior.png",
+   "lateral": "06_내장기관/2D/Submandibular gland_턱밑샘(악하선)/Submandibular gland_턱밑샘(악하선)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Submandibular gland_턱밑샘(악하선)/Submandibular gland_턱밑샘(악하선)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2768)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "sublingual_gland",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Sublingual gland",
+   "ko": "혀밑샘",
+   "ko_old": "설하선",
+   "display": "Sublingual gland_혀밑샘(설하선)"
+  },
+  "side": "right",
+  "function": "침 분비",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Sublingual gland_혀밑샘(설하선)/Sublingual gland_혀밑샘(설하선)_right_anterior.png",
+   "lateral": "06_내장기관/2D/Sublingual gland_혀밑샘(설하선)/Sublingual gland_혀밑샘(설하선)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Sublingual gland_혀밑샘(설하선)/Sublingual gland_혀밑샘(설하선)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2767)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "right_lung",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Right lung",
+   "ko": "오른허파",
+   "ko_old": "우폐",
+   "display": "Right lung_오른허파(우폐)"
+  },
+  "side": "whole",
+  "function": "기체교환. 위엽, 중간엽, 아래엽으로 나뉨(왼허파는 2엽)",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Right lung_오른허파(우폐)/Right lung_오른허파(우폐)_anterior.png",
+   "lateral": "06_내장기관/2D/Right lung_오른허파(우폐)/Right lung_오른허파(우폐)_lateral.png",
+   "medial": "06_내장기관/2D/Right lung_오른허파(우폐)/Right lung_오른허파(우폐)_medial.png",
+   "posterior": "06_내장기관/2D/Right lung_오른허파(우폐)/Right lung_오른허파(우폐)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "06_내장기관/3D/Right lung_오른허파(우폐)/Right lung_오른허파(우폐).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 3.0 (FMA7333, FMA7337, FMA7383)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thyroid_gland",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Thyroid gland",
+   "ko": "갑상샘",
+   "ko_old": "갑상선",
+   "display": "Thyroid gland_갑상샘(갑상선)"
+  },
+  "side": "whole",
+  "function": "갑상샘호르몬과 칼시토닌을 내어 물질대사와 혈액 칼슘을 조절",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Thyroid gland_갑상샘(갑상선)/Thyroid gland_갑상샘(갑상선)_schematic_anterior.png",
+   "posterior": "06_내장기관/2D/Thyroid gland_갑상샘(갑상선)/Thyroid gland_갑상샘(갑상선)_schematic_posterior.png",
+   "superior": "06_내장기관/2D/Thyroid gland_갑상샘(갑상선)/Thyroid gland_갑상샘(갑상선)_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Thyroid gland_갑상샘(갑상선)/Thyroid gland_갑상샘(갑상선)_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Thyroid gland_갑상샘(갑상선)/Thyroid gland_갑상샘(갑상선)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "parotid_gland",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Parotid gland",
+   "ko": "귀밑샘",
+   "ko_old": "이하선",
+   "display": "Parotid gland_귀밑샘(이하선)"
+  },
+  "side": "right",
+  "function": "침을 만드는 가장 큰 침샘. 귀밑샘관으로 입안에 침을 보냄",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Parotid gland_귀밑샘(이하선)/Parotid gland_귀밑샘(이하선)_right_schematic_anterior.png",
+   "lateral": "06_내장기관/2D/Parotid gland_귀밑샘(이하선)/Parotid gland_귀밑샘(이하선)_right_schematic_lateral.png",
+   "medial": "06_내장기관/2D/Parotid gland_귀밑샘(이하선)/Parotid gland_귀밑샘(이하선)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "06_내장기관/2D/Parotid gland_귀밑샘(이하선)/Parotid gland_귀밑샘(이하선)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Parotid gland_귀밑샘(이하선)/Parotid gland_귀밑샘(이하선)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "uterus",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Uterus",
+   "ko": "자궁",
+   "ko_old": "자궁",
+   "display": "Uterus_자궁"
+  },
+  "side": "whole",
+  "function": "수정란이 자리 잡아 자라는 곳",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Uterus_자궁/Uterus_자궁_schematic_anterior.png",
+   "lateral": "06_내장기관/2D/Uterus_자궁/Uterus_자궁_schematic_lateral.png",
+   "superior": "06_내장기관/2D/Uterus_자궁/Uterus_자궁_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Uterus_자궁/Uterus_자궁_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Uterus_자궁/Uterus_자궁_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "uterine_tubes",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Uterine tubes",
+   "ko": "자궁관",
+   "ko_old": "난관",
+   "display": "Uterine tubes_자궁관(난관)"
+  },
+  "side": "whole",
+  "function": "난자를 자궁으로 옮기며 수정이 일어나는 곳",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Uterine tubes_자궁관(난관)/Uterine tubes_자궁관(난관)_schematic_anterior.png",
+   "superior": "06_내장기관/2D/Uterine tubes_자궁관(난관)/Uterine tubes_자궁관(난관)_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Uterine tubes_자궁관(난관)/Uterine tubes_자궁관(난관)_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Uterine tubes_자궁관(난관)/Uterine tubes_자궁관(난관)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ovaries",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Ovaries",
+   "ko": "난소",
+   "ko_old": "난소",
+   "display": "Ovaries_난소"
+  },
+  "side": "whole",
+  "function": "난자와 여성호르몬을 만듦",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Ovaries_난소/Ovaries_난소_schematic_anterior.png",
+   "superior": "06_내장기관/2D/Ovaries_난소/Ovaries_난소_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Ovaries_난소/Ovaries_난소_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Ovaries_난소/Ovaries_난소_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "vagina",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Vagina",
+   "ko": "질",
+   "ko_old": "질",
+   "display": "Vagina_질"
+  },
+  "side": "whole",
+  "function": "자궁과 몸 밖을 잇는 근육성 관",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Vagina_질/Vagina_질_schematic_anterior.png",
+   "lateral": "06_내장기관/2D/Vagina_질/Vagina_질_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Vagina_질/Vagina_질_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Vagina_질/Vagina_질_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "female_reproductive_system",
+  "category": "structure",
+  "region": "06_내장기관",
+  "name": {
+   "en": "Female reproductive system",
+   "ko": "여성 생식기관",
+   "ko_old": "여성 생식기계",
+   "display": "Female reproductive system_여성 생식기관(여성 생식기계)"
+  },
+  "side": "whole",
+  "function": "난소, 자궁관, 자궁, 질을 함께 나타낸 전체",
+  "images_2d": {
+   "anterior": "06_내장기관/2D/Female reproductive system_여성 생식기관(여성 생식기계)/Female reproductive system_여성 생식기관(여성 생식기계)_schematic_anterior.png",
+   "lateral": "06_내장기관/2D/Female reproductive system_여성 생식기관(여성 생식기계)/Female reproductive system_여성 생식기관(여성 생식기계)_schematic_lateral.png",
+   "superior": "06_내장기관/2D/Female reproductive system_여성 생식기관(여성 생식기계)/Female reproductive system_여성 생식기관(여성 생식기계)_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "06_내장기관/2D/Female reproductive system_여성 생식기관(여성 생식기계)/Female reproductive system_여성 생식기관(여성 생식기계)_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "06_내장기관/3D/Female reproductive system_여성 생식기관(여성 생식기계)/Female reproductive system_여성 생식기관(여성 생식기계)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음 원본이 남성 모델이라 방광, 곧창자, 골반과 일부 겹칠 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (6개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]

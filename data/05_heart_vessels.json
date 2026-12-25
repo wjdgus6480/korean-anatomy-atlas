@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "heart",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Heart",
+   "ko": "심장",
+   "ko_old": "심장",
+   "display": "Heart_심장"
+  },
+  "side": "whole",
+  "function": "온몸과 허파로 혈액을 내보내는 근육 기관",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Heart_심장/Heart_심장_anterior.png",
+   "inferior": "05_심장과혈관/2D/Heart_심장/Heart_심장_inferior.png",
+   "lateral": "05_심장과혈관/2D/Heart_심장/Heart_심장_lateral.png",
+   "medial": "05_심장과혈관/2D/Heart_심장/Heart_심장_medial.png",
+   "posterior": "05_심장과혈관/2D/Heart_심장/Heart_심장_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Heart_심장/Heart_심장.glb"
+  },
+  "image_type": "source_model",
+  "note": "허파동맥줄기는 원본(3.0)에 따로 나뉘어 있지 않아 빠짐",
+  "source": "BodyParts3D 3.0 (15개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "coronary_arteries",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Coronary arteries",
+   "ko": "심장동맥",
+   "ko_old": "관상동맥",
+   "display": "Coronary arteries_심장동맥(관상동맥)"
+  },
+  "side": "whole",
+  "function": "심장근육에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Coronary arteries_심장동맥(관상동맥)/Coronary arteries_심장동맥(관상동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Coronary arteries_심장동맥(관상동맥)/Coronary arteries_심장동맥(관상동맥)_lateral.png",
+   "posterior": "05_심장과혈관/2D/Coronary arteries_심장동맥(관상동맥)/Coronary arteries_심장동맥(관상동맥)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Coronary arteries_심장동맥(관상동맥)/Coronary arteries_심장동맥(관상동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (56개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cardiac_veins",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Cardiac veins",
+   "ko": "심장정맥",
+   "ko_old": "심장정맥",
+   "display": "Cardiac veins_심장정맥"
+  },
+  "side": "whole",
+  "function": "심장근육의 혈액을 모아 대부분 심장정맥굴로 보냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Cardiac veins_심장정맥/Cardiac veins_심장정맥_anterior.png",
+   "lateral": "05_심장과혈관/2D/Cardiac veins_심장정맥/Cardiac veins_심장정맥_lateral.png",
+   "posterior": "05_심장과혈관/2D/Cardiac veins_심장정맥/Cardiac veins_심장정맥_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Cardiac veins_심장정맥/Cardiac veins_심장정맥.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (45개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "mitral_valve",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Mitral valve",
+   "ko": "왼방실판막",
+   "ko_old": "승모판",
+   "display": "Mitral valve_왼방실판막(승모판)"
+  },
+  "side": "whole",
+  "function": "왼심방과 왼심실 사이 판막. 첨판 2개",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Mitral valve_왼방실판막(승모판)/Mitral valve_왼방실판막(승모판)_anterior.png",
+   "superior": "05_심장과혈관/2D/Mitral valve_왼방실판막(승모판)/Mitral valve_왼방실판막(승모판)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Mitral valve_왼방실판막(승모판)/Mitral valve_왼방실판막(승모판).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2420, FJ2432)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "tricuspid_valve",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Tricuspid valve",
+   "ko": "오른방실판막",
+   "ko_old": "삼첨판",
+   "display": "Tricuspid valve_오른방실판막(삼첨판)"
+  },
+  "side": "whole",
+  "function": "오른심방과 오른심실 사이 판막. 첨판 3개",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Tricuspid valve_오른방실판막(삼첨판)/Tricuspid valve_오른방실판막(삼첨판)_anterior.png",
+   "superior": "05_심장과혈관/2D/Tricuspid valve_오른방실판막(삼첨판)/Tricuspid valve_오른방실판막(삼첨판)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Tricuspid valve_오른방실판막(삼첨판)/Tricuspid valve_오른방실판막(삼첨판).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2421, FJ2433, FJ2436)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "aortic_valve",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Aortic valve",
+   "ko": "대동맥판막",
+   "ko_old": "대동맥판",
+   "display": "Aortic valve_대동맥판막(대동맥판)"
+  },
+  "side": "whole",
+  "function": "왼심실과 대동맥 사이 반달판막",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Aortic valve_대동맥판막(대동맥판)/Aortic valve_대동맥판막(대동맥판)_anterior.png",
+   "superior": "05_심장과혈관/2D/Aortic valve_대동맥판막(대동맥판)/Aortic valve_대동맥판막(대동맥판)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Aortic valve_대동맥판막(대동맥판)/Aortic valve_대동맥판막(대동맥판).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2426, FJ2431, FJ2435)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pulmonary_valve",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Pulmonary valve",
+   "ko": "허파동맥판막",
+   "ko_old": "폐동맥판",
+   "display": "Pulmonary valve_허파동맥판막(폐동맥판)"
+  },
+  "side": "whole",
+  "function": "오른심실과 허파동맥줄기 사이 반달판막",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Pulmonary valve_허파동맥판막(폐동맥판)/Pulmonary valve_허파동맥판막(폐동맥판)_anterior.png",
+   "superior": "05_심장과혈관/2D/Pulmonary valve_허파동맥판막(폐동맥판)/Pulmonary valve_허파동맥판막(폐동맥판)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Pulmonary valve_허파동맥판막(폐동맥판)/Pulmonary valve_허파동맥판막(폐동맥판).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2417, FJ2427, FJ2434)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "aorta",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Aorta",
+   "ko": "대동맥",
+   "ko_old": "대동맥",
+   "display": "Aorta_대동맥"
+  },
+  "side": "whole",
+  "function": "왼심실에서 나와 온몸에 혈액을 보내는 가장 큰 동맥",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Aorta_대동맥/Aorta_대동맥_anterior.png",
+   "lateral": "05_심장과혈관/2D/Aorta_대동맥/Aorta_대동맥_lateral.png",
+   "posterior": "05_심장과혈관/2D/Aorta_대동맥/Aorta_대동맥_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Aorta_대동맥/Aorta_대동맥_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Aorta_대동맥/Aorta_대동맥.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1931, FJ1932, FJ3411, FJ3413, FJ3427)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "systemic_arteries",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Systemic arteries",
+   "ko": "온몸동맥",
+   "ko_old": "체순환동맥",
+   "display": "Systemic arteries_온몸동맥(체순환동맥)"
+  },
+  "side": "whole",
+  "function": "심장에서 온몸으로 산소가 많은 혈액을 운반",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Systemic arteries_온몸동맥(체순환동맥)/Systemic arteries_온몸동맥(체순환동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Systemic arteries_온몸동맥(체순환동맥)/Systemic arteries_온몸동맥(체순환동맥)_lateral.png",
+   "posterior": "05_심장과혈관/2D/Systemic arteries_온몸동맥(체순환동맥)/Systemic arteries_온몸동맥(체순환동맥)_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Systemic arteries_온몸동맥(체순환동맥)/Systemic arteries_온몸동맥(체순환동맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Systemic arteries_온몸동맥(체순환동맥)/Systemic arteries_온몸동맥(체순환동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (468개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "systemic_veins",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Systemic veins",
+   "ko": "온몸정맥",
+   "ko_old": "체순환정맥",
+   "display": "Systemic veins_온몸정맥(체순환정맥)"
+  },
+  "side": "whole",
+  "function": "온몸의 혈액을 오른심방으로 되돌림",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Systemic veins_온몸정맥(체순환정맥)/Systemic veins_온몸정맥(체순환정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Systemic veins_온몸정맥(체순환정맥)/Systemic veins_온몸정맥(체순환정맥)_lateral.png",
+   "posterior": "05_심장과혈관/2D/Systemic veins_온몸정맥(체순환정맥)/Systemic veins_온몸정맥(체순환정맥)_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Systemic veins_온몸정맥(체순환정맥)/Systemic veins_온몸정맥(체순환정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Systemic veins_온몸정맥(체순환정맥)/Systemic veins_온몸정맥(체순환정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (219개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pulmonary_arteries",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Pulmonary arteries",
+   "ko": "허파동맥",
+   "ko_old": "폐동맥",
+   "display": "Pulmonary arteries_허파동맥(폐동맥)"
+  },
+  "side": "whole",
+  "function": "산소가 적은 혈액을 허파로 운반(동맥이지만 파란색으로 표시)",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Pulmonary arteries_허파동맥(폐동맥)/Pulmonary arteries_허파동맥(폐동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Pulmonary arteries_허파동맥(폐동맥)/Pulmonary arteries_허파동맥(폐동맥)_lateral.png",
+   "posterior": "05_심장과혈관/2D/Pulmonary arteries_허파동맥(폐동맥)/Pulmonary arteries_허파동맥(폐동맥)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Pulmonary arteries_허파동맥(폐동맥)/Pulmonary arteries_허파동맥(폐동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (98개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pulmonary_veins",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Pulmonary veins",
+   "ko": "허파정맥",
+   "ko_old": "폐정맥",
+   "display": "Pulmonary veins_허파정맥(폐정맥)"
+  },
+  "side": "whole",
+  "function": "산소가 많은 혈액을 왼심방으로 운반(정맥이지만 빨간색으로 표시)",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Pulmonary veins_허파정맥(폐정맥)/Pulmonary veins_허파정맥(폐정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Pulmonary veins_허파정맥(폐정맥)/Pulmonary veins_허파정맥(폐정맥)_lateral.png",
+   "posterior": "05_심장과혈관/2D/Pulmonary veins_허파정맥(폐정맥)/Pulmonary veins_허파정맥(폐정맥)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Pulmonary veins_허파정맥(폐정맥)/Pulmonary veins_허파정맥(폐정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (84개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "internal_carotid_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Internal carotid artery",
+   "ko": "속목동맥",
+   "ko_old": "내경동맥",
+   "display": "Internal carotid artery_속목동맥(내경동맥)"
+  },
+  "side": "right",
+  "function": "대뇌 앞부분과 눈에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Internal carotid artery_속목동맥(내경동맥)/Internal carotid artery_속목동맥(내경동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Internal carotid artery_속목동맥(내경동맥)/Internal carotid artery_속목동맥(내경동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Internal carotid artery_속목동맥(내경동맥)/Internal carotid artery_속목동맥(내경동맥)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Internal carotid artery_속목동맥(내경동맥)/Internal carotid artery_속목동맥(내경동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1682)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cerebral_arterial_circle",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Cerebral arterial circle",
+   "ko": "대뇌동맥고리",
+   "ko_old": "윌리스고리",
+   "display": "Cerebral arterial circle_대뇌동맥고리(윌리스고리)"
+  },
+  "side": "whole",
+  "function": "속목동맥과 척추뇌바닥동맥 계통을 잇는 뇌바닥의 동맥 고리",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Cerebral arterial circle_대뇌동맥고리(윌리스고리)/Cerebral arterial circle_대뇌동맥고리(윌리스고리)_anterior.png",
+   "inferior": "05_심장과혈관/2D/Cerebral arterial circle_대뇌동맥고리(윌리스고리)/Cerebral arterial circle_대뇌동맥고리(윌리스고리)_inferior.png",
+   "superior": "05_심장과혈관/2D/Cerebral arterial circle_대뇌동맥고리(윌리스고리)/Cerebral arterial circle_대뇌동맥고리(윌리스고리)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Cerebral arterial circle_대뇌동맥고리(윌리스고리)/Cerebral arterial circle_대뇌동맥고리(윌리스고리).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (18개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "basilar_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Basilar artery",
+   "ko": "뇌바닥동맥",
+   "ko_old": "기저동맥",
+   "display": "Basilar artery_뇌바닥동맥(기저동맥)"
+  },
+  "side": "whole",
+  "function": "좌우 척추동맥이 합쳐진 동맥. 뇌줄기와 소뇌에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Basilar artery_뇌바닥동맥(기저동맥)/Basilar artery_뇌바닥동맥(기저동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Basilar artery_뇌바닥동맥(기저동맥)/Basilar artery_뇌바닥동맥(기저동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Basilar artery_뇌바닥동맥(기저동맥)/Basilar artery_뇌바닥동맥(기저동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1672, FJ1844)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_cerebral_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Middle cerebral artery",
+   "ko": "중간대뇌동맥",
+   "ko_old": "중대뇌동맥",
+   "display": "Middle cerebral artery_중간대뇌동맥(중대뇌동맥)"
+  },
+  "side": "right",
+  "function": "대뇌 가쪽면(얼굴과 팔의 운동·감각 영역 포함)에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)/Middle cerebral artery_중간대뇌동맥(중대뇌동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1662, FJ1663, FJ1692)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "subclavian_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Subclavian artery",
+   "ko": "빗장밑동맥",
+   "ko_old": "쇄골하동맥",
+   "display": "Subclavian artery_빗장밑동맥(쇄골하동맥)"
+  },
+  "side": "right",
+  "function": "팔, 목, 뇌 일부에 혈액 공급. 첫째갈비뼈 가쪽모서리에서 겨드랑동맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Subclavian artery_빗장밑동맥(쇄골하동맥)/Subclavian artery_빗장밑동맥(쇄골하동맥)_right_anterior.png",
+   "posterior": "05_심장과혈관/2D/Subclavian artery_빗장밑동맥(쇄골하동맥)/Subclavian artery_빗장밑동맥(쇄골하동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Subclavian artery_빗장밑동맥(쇄골하동맥)/Subclavian artery_빗장밑동맥(쇄골하동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Subclavian artery_빗장밑동맥(쇄골하동맥)/Subclavian artery_빗장밑동맥(쇄골하동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3579)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "axillary_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Axillary artery",
+   "ko": "겨드랑동맥",
+   "ko_old": "액와동맥",
+   "display": "Axillary artery_겨드랑동맥(액와동맥)"
+  },
+  "side": "right",
+  "function": "첫째갈비뼈 가쪽모서리에서 큰원근 아래모서리까지. 어깨와 가슴벽에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Axillary artery_겨드랑동맥(액와동맥)/Axillary artery_겨드랑동맥(액와동맥)_right_anterior.png",
+   "posterior": "05_심장과혈관/2D/Axillary artery_겨드랑동맥(액와동맥)/Axillary artery_겨드랑동맥(액와동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Axillary artery_겨드랑동맥(액와동맥)/Axillary artery_겨드랑동맥(액와동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Axillary artery_겨드랑동맥(액와동맥)/Axillary artery_겨드랑동맥(액와동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2268)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "brachial_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Brachial artery",
+   "ko": "위팔동맥",
+   "ko_old": "상완동맥",
+   "display": "Brachial artery_위팔동맥(상완동맥)"
+  },
+  "side": "right",
+  "function": "위팔의 주된 동맥. 팔오금에서 혈압을 잴 때 이용",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Brachial artery_위팔동맥(상완동맥)/Brachial artery_위팔동맥(상완동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Brachial artery_위팔동맥(상완동맥)/Brachial artery_위팔동맥(상완동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Brachial artery_위팔동맥(상완동맥)/Brachial artery_위팔동맥(상완동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Brachial artery_위팔동맥(상완동맥)/Brachial artery_위팔동맥(상완동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2271)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "radial_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Radial artery",
+   "ko": "노동맥",
+   "ko_old": "요골동맥",
+   "display": "Radial artery_노동맥(요골동맥)"
+  },
+  "side": "right",
+  "function": "아래팔 가쪽 동맥. 손목에서 맥박을 재는 곳",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Radial artery_노동맥(요골동맥)/Radial artery_노동맥(요골동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Radial artery_노동맥(요골동맥)/Radial artery_노동맥(요골동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Radial artery_노동맥(요골동맥)/Radial artery_노동맥(요골동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Radial artery_노동맥(요골동맥)/Radial artery_노동맥(요골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2283, FJ2294, FJ2295)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ulnar_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Ulnar artery",
+   "ko": "자동맥",
+   "ko_old": "척골동맥",
+   "display": "Ulnar artery_자동맥(척골동맥)"
+  },
+  "side": "right",
+  "function": "아래팔 안쪽 동맥. 얕은손바닥동맥활의 주된 공급원",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Ulnar artery_자동맥(척골동맥)/Ulnar artery_자동맥(척골동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Ulnar artery_자동맥(척골동맥)/Ulnar artery_자동맥(척골동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Ulnar artery_자동맥(척골동맥)/Ulnar artery_자동맥(척골동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Ulnar artery_자동맥(척골동맥)/Ulnar artery_자동맥(척골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2266, FJ2275, FJ2288, FJ2293, FJ2310, FJ2311)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "celiac_trunk",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Celiac trunk",
+   "ko": "복강동맥",
+   "ko_old": "복강동맥",
+   "display": "Celiac trunk_복강동맥"
+  },
+  "side": "whole",
+  "function": "위, 간, 지라, 이자, 샘창자 앞부분에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Celiac trunk_복강동맥/Celiac trunk_복강동맥_anterior.png",
+   "lateral": "05_심장과혈관/2D/Celiac trunk_복강동맥/Celiac trunk_복강동맥_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Celiac trunk_복강동맥/Celiac trunk_복강동맥.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (27개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "superior_mesenteric_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Superior mesenteric artery",
+   "ko": "위창자간막동맥",
+   "ko_old": "상장간막동맥",
+   "display": "Superior mesenteric artery_위창자간막동맥(상장간막동맥)"
+  },
+  "side": "whole",
+  "function": "샘창자 뒷부분부터 가로잘록창자 앞쪽 2/3까지 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Superior mesenteric artery_위창자간막동맥(상장간막동맥)/Superior mesenteric artery_위창자간막동맥(상장간막동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Superior mesenteric artery_위창자간막동맥(상장간막동맥)/Superior mesenteric artery_위창자간막동맥(상장간막동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Superior mesenteric artery_위창자간막동맥(상장간막동맥)/Superior mesenteric artery_위창자간막동맥(상장간막동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (13개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "inferior_mesenteric_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Inferior mesenteric artery",
+   "ko": "아래창자간막동맥",
+   "ko_old": "하장간막동맥",
+   "display": "Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)"
+  },
+  "side": "whole",
+  "function": "가로잘록창자 끝부분부터 곧창자 위부분까지 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥)/Inferior mesenteric artery_아래창자간막동맥(하장간막동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3442, FJ3494, FJ3638, FJ3656)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "renal_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Renal artery",
+   "ko": "콩팥동맥",
+   "ko_old": "신동맥",
+   "display": "Renal artery_콩팥동맥(신동맥)"
+  },
+  "side": "right",
+  "function": "콩팥에 혈액 공급",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Renal artery_콩팥동맥(신동맥)/Renal artery_콩팥동맥(신동맥)_right_anterior.png",
+   "posterior": "05_심장과혈관/2D/Renal artery_콩팥동맥(신동맥)/Renal artery_콩팥동맥(신동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Renal artery_콩팥동맥(신동맥)/Renal artery_콩팥동맥(신동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Renal artery_콩팥동맥(신동맥)/Renal artery_콩팥동맥(신동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2038, FJ3576, FJ3581, FJ3582, FJ3584)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "common_iliac_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Common iliac artery",
+   "ko": "온엉덩동맥",
+   "ko_old": "총장골동맥",
+   "display": "Common iliac artery_온엉덩동맥(총장골동맥)"
+  },
+  "side": "whole",
+  "function": "배대동맥이 L4 높이에서 갈라진 동맥. 골반과 다리로 이어짐",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Common iliac artery_온엉덩동맥(총장골동맥)/Common iliac artery_온엉덩동맥(총장골동맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Common iliac artery_온엉덩동맥(총장골동맥)/Common iliac artery_온엉덩동맥(총장골동맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Common iliac artery_온엉덩동맥(총장골동맥)/Common iliac artery_온엉덩동맥(총장골동맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Common iliac artery_온엉덩동맥(총장골동맥)/Common iliac artery_온엉덩동맥(총장골동맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3464, FJ3565)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "femoral_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Femoral artery",
+   "ko": "넙다리동맥",
+   "ko_old": "대퇴동맥",
+   "display": "Femoral artery_넙다리동맥(대퇴동맥)"
+  },
+  "side": "right",
+  "function": "넙다리의 주된 동맥. 샅고랑인대 아래에서 맥박을 만질 수 있음",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Femoral artery_넙다리동맥(대퇴동맥)/Femoral artery_넙다리동맥(대퇴동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Femoral artery_넙다리동맥(대퇴동맥)/Femoral artery_넙다리동맥(대퇴동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Femoral artery_넙다리동맥(대퇴동맥)/Femoral artery_넙다리동맥(대퇴동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Femoral artery_넙다리동맥(대퇴동맥)/Femoral artery_넙다리동맥(대퇴동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2143)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "popliteal_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Popliteal artery",
+   "ko": "오금동맥",
+   "ko_old": "슬와동맥",
+   "display": "Popliteal artery_오금동맥(슬와동맥)"
+  },
+  "side": "right",
+  "function": "무릎 뒤 오금의 동맥",
+  "images_2d": {
+   "lateral": "05_심장과혈관/2D/Popliteal artery_오금동맥(슬와동맥)/Popliteal artery_오금동맥(슬와동맥)_right_lateral.png",
+   "posterior": "05_심장과혈관/2D/Popliteal artery_오금동맥(슬와동맥)/Popliteal artery_오금동맥(슬와동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Popliteal artery_오금동맥(슬와동맥)/Popliteal artery_오금동맥(슬와동맥)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Popliteal artery_오금동맥(슬와동맥)/Popliteal artery_오금동맥(슬와동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2170)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "anterior_tibial_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Anterior tibial artery",
+   "ko": "앞정강동맥",
+   "ko_old": "전경골동맥",
+   "display": "Anterior tibial artery_앞정강동맥(전경골동맥)"
+  },
+  "side": "right",
+  "function": "종아리 앞칸에 혈액 공급. 발목에서 발등동맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Anterior tibial artery_앞정강동맥(전경골동맥)/Anterior tibial artery_앞정강동맥(전경골동맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Anterior tibial artery_앞정강동맥(전경골동맥)/Anterior tibial artery_앞정강동맥(전경골동맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Anterior tibial artery_앞정강동맥(전경골동맥)/Anterior tibial artery_앞정강동맥(전경골동맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Anterior tibial artery_앞정강동맥(전경골동맥)/Anterior tibial artery_앞정강동맥(전경골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2055, FJ2130, FJ2133, FJ2163)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "posterior_tibial_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Posterior tibial artery",
+   "ko": "뒤정강동맥",
+   "ko_old": "후경골동맥",
+   "display": "Posterior tibial artery_뒤정강동맥(후경골동맥)"
+  },
+  "side": "right",
+  "function": "종아리 뒤칸과 발바닥에 혈액 공급. 안쪽복사 뒤에서 맥박을 만짐",
+  "images_2d": {
+   "lateral": "05_심장과혈관/2D/Posterior tibial artery_뒤정강동맥(후경골동맥)/Posterior tibial artery_뒤정강동맥(후경골동맥)_right_lateral.png",
+   "posterior": "05_심장과혈관/2D/Posterior tibial artery_뒤정강동맥(후경골동맥)/Posterior tibial artery_뒤정강동맥(후경골동맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Posterior tibial artery_뒤정강동맥(후경골동맥)/Posterior tibial artery_뒤정강동맥(후경골동맥)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Posterior tibial artery_뒤정강동맥(후경골동맥)/Posterior tibial artery_뒤정강동맥(후경골동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2159, FJ2164, FJ2169, FJ2172, FJ2179)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "dorsalis_pedis_artery",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Dorsalis pedis artery",
+   "ko": "발등동맥",
+   "ko_old": "족배동맥",
+   "display": "Dorsalis pedis artery_발등동맥(족배동맥)"
+  },
+  "side": "right",
+  "function": "발등에 혈액 공급. 발등에서 맥박을 만짐",
+  "images_2d": {
+   "lateral": "05_심장과혈관/2D/Dorsalis pedis artery_발등동맥(족배동맥)/Dorsalis pedis artery_발등동맥(족배동맥)_right_lateral.png",
+   "superior": "05_심장과혈관/2D/Dorsalis pedis artery_발등동맥(족배동맥)/Dorsalis pedis artery_발등동맥(족배동맥)_right_superior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "05_심장과혈관/2D/Dorsalis pedis artery_발등동맥(족배동맥)/Dorsalis pedis artery_발등동맥(족배동맥)_right_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Dorsalis pedis artery_발등동맥(족배동맥)/Dorsalis pedis artery_발등동맥(족배동맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2055, FJ2133, FJ2163)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "superior_vena_cava",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Superior vena cava",
+   "ko": "위대정맥",
+   "ko_old": "상대정맥",
+   "display": "Superior vena cava_위대정맥(상대정맥)"
+  },
+  "side": "whole",
+  "function": "머리, 목, 팔, 가슴의 혈액을 오른심방으로 보냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Superior vena cava_위대정맥(상대정맥)/Superior vena cava_위대정맥(상대정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Superior vena cava_위대정맥(상대정맥)/Superior vena cava_위대정맥(상대정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Superior vena cava_위대정맥(상대정맥)/Superior vena cava_위대정맥(상대정맥)_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Superior vena cava_위대정맥(상대정맥)/Superior vena cava_위대정맥(상대정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3645)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "inferior_vena_cava",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Inferior vena cava",
+   "ko": "아래대정맥",
+   "ko_old": "하대정맥",
+   "display": "Inferior vena cava_아래대정맥(하대정맥)"
+  },
+  "side": "whole",
+  "function": "가로막 아래 몸의 혈액을 오른심방으로 보냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Inferior vena cava_아래대정맥(하대정맥)/Inferior vena cava_아래대정맥(하대정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Inferior vena cava_아래대정맥(하대정맥)/Inferior vena cava_아래대정맥(하대정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Inferior vena cava_아래대정맥(하대정맥)/Inferior vena cava_아래대정맥(하대정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Inferior vena cava_아래대정맥(하대정맥)/Inferior vena cava_아래대정맥(하대정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3441, FJ3659)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "azygos_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Azygos vein",
+   "ko": "홀정맥",
+   "ko_old": "기정맥",
+   "display": "Azygos vein_홀정맥(기정맥)"
+  },
+  "side": "whole",
+  "function": "가슴벽의 혈액을 위대정맥으로 보냄",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Azygos vein_홀정맥(기정맥)/Azygos vein_홀정맥(기정맥)_anterior.png",
+   "lateral": "05_심장과혈관/2D/Azygos vein_홀정맥(기정맥)/Azygos vein_홀정맥(기정맥)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Azygos vein_홀정맥(기정맥)/Azygos vein_홀정맥(기정맥)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Azygos vein_홀정맥(기정맥)/Azygos vein_홀정맥(기정맥).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3416)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "subclavian_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Subclavian vein",
+   "ko": "빗장밑정맥",
+   "ko_old": "쇄골하정맥",
+   "display": "Subclavian vein_빗장밑정맥(쇄골하정맥)"
+  },
+  "side": "right",
+  "function": "팔의 혈액을 모으며 속목정맥과 합쳐 팔머리정맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Subclavian vein_빗장밑정맥(쇄골하정맥)/Subclavian vein_빗장밑정맥(쇄골하정맥)_right_anterior.png",
+   "posterior": "05_심장과혈관/2D/Subclavian vein_빗장밑정맥(쇄골하정맥)/Subclavian vein_빗장밑정맥(쇄골하정맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Subclavian vein_빗장밑정맥(쇄골하정맥)/Subclavian vein_빗장밑정맥(쇄골하정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Subclavian vein_빗장밑정맥(쇄골하정맥)/Subclavian vein_빗장밑정맥(쇄골하정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3587)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cephalic_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Cephalic vein",
+   "ko": "노쪽피부정맥",
+   "ko_old": "요측피정맥",
+   "display": "Cephalic vein_노쪽피부정맥(요측피정맥)"
+  },
+  "side": "right",
+  "function": "팔 가쪽의 얕은정맥. 겨드랑정맥으로 들어감",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Cephalic vein_노쪽피부정맥(요측피정맥)/Cephalic vein_노쪽피부정맥(요측피정맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Cephalic vein_노쪽피부정맥(요측피정맥)/Cephalic vein_노쪽피부정맥(요측피정맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Cephalic vein_노쪽피부정맥(요측피정맥)/Cephalic vein_노쪽피부정맥(요측피정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Cephalic vein_노쪽피부정맥(요측피정맥)/Cephalic vein_노쪽피부정맥(요측피정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2272)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "basilic_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Basilic vein",
+   "ko": "자쪽피부정맥",
+   "ko_old": "척측피정맥",
+   "display": "Basilic vein_자쪽피부정맥(척측피정맥)"
+  },
+  "side": "right",
+  "function": "팔 안쪽의 얕은정맥. 위팔정맥과 합쳐 겨드랑정맥이 됨",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Basilic vein_자쪽피부정맥(척측피정맥)/Basilic vein_자쪽피부정맥(척측피정맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Basilic vein_자쪽피부정맥(척측피정맥)/Basilic vein_자쪽피부정맥(척측피정맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Basilic vein_자쪽피부정맥(척측피정맥)/Basilic vein_자쪽피부정맥(척측피정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Basilic vein_자쪽피부정맥(척측피정맥)/Basilic vein_자쪽피부정맥(척측피정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2270)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "hepatic_portal_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Hepatic portal vein",
+   "ko": "간문맥",
+   "ko_old": "간문맥",
+   "display": "Hepatic portal vein_간문맥"
+  },
+  "side": "whole",
+  "function": "위창자길과 지라의 혈액을 간으로 운반",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Hepatic portal vein_간문맥/Hepatic portal vein_간문맥_anterior.png",
+   "lateral": "05_심장과혈관/2D/Hepatic portal vein_간문맥/Hepatic portal vein_간문맥_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Hepatic portal vein_간문맥/Hepatic portal vein_간문맥.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (18개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "femoral_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Femoral vein",
+   "ko": "넙다리정맥",
+   "ko_old": "대퇴정맥",
+   "display": "Femoral vein_넙다리정맥(대퇴정맥)"
+  },
+  "side": "right",
+  "function": "넙다리의 깊은정맥. 넙다리동맥과 함께 주행",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Femoral vein_넙다리정맥(대퇴정맥)/Femoral vein_넙다리정맥(대퇴정맥)_right_anterior.png",
+   "lateral": "05_심장과혈관/2D/Femoral vein_넙다리정맥(대퇴정맥)/Femoral vein_넙다리정맥(대퇴정맥)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Femoral vein_넙다리정맥(대퇴정맥)/Femoral vein_넙다리정맥(대퇴정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Femoral vein_넙다리정맥(대퇴정맥)/Femoral vein_넙다리정맥(대퇴정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2144)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "great_saphenous_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Great saphenous vein",
+   "ko": "큰두렁정맥",
+   "ko_old": "대복재정맥",
+   "display": "Great saphenous vein_큰두렁정맥(대복재정맥)"
+  },
+  "side": "right",
+  "function": "발등 안쪽에서 시작해 다리 안쪽을 따라 넙다리정맥으로 들어가는 얕은정맥",
+  "images_2d": {
+   "anterior": "05_심장과혈관/2D/Great saphenous vein_큰두렁정맥(대복재정맥)/Great saphenous vein_큰두렁정맥(대복재정맥)_right_anterior.png",
+   "medial": "05_심장과혈관/2D/Great saphenous vein_큰두렁정맥(대복재정맥)/Great saphenous vein_큰두렁정맥(대복재정맥)_right_medial.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "05_심장과혈관/2D/Great saphenous vein_큰두렁정맥(대복재정맥)/Great saphenous vein_큰두렁정맥(대복재정맥)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Great saphenous vein_큰두렁정맥(대복재정맥)/Great saphenous vein_큰두렁정맥(대복재정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2145)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "small_saphenous_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Small saphenous vein",
+   "ko": "작은두렁정맥",
+   "ko_old": "소복재정맥",
+   "display": "Small saphenous vein_작은두렁정맥(소복재정맥)"
+  },
+  "side": "right",
+  "function": "가쪽복사 뒤에서 종아리 뒤를 따라 오금정맥으로 들어가는 얕은정맥",
+  "images_2d": {
+   "lateral": "05_심장과혈관/2D/Small saphenous vein_작은두렁정맥(소복재정맥)/Small saphenous vein_작은두렁정맥(소복재정맥)_right_lateral.png",
+   "posterior": "05_심장과혈관/2D/Small saphenous vein_작은두렁정맥(소복재정맥)/Small saphenous vein_작은두렁정맥(소복재정맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Small saphenous vein_작은두렁정맥(소복재정맥)/Small saphenous vein_작은두렁정맥(소복재정맥)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Small saphenous vein_작은두렁정맥(소복재정맥)/Small saphenous vein_작은두렁정맥(소복재정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2176)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "popliteal_vein",
+  "category": "structure",
+  "region": "05_심장과혈관",
+  "name": {
+   "en": "Popliteal vein",
+   "ko": "오금정맥",
+   "ko_old": "슬와정맥",
+   "display": "Popliteal vein_오금정맥(슬와정맥)"
+  },
+  "side": "right",
+  "function": "무릎 뒤 오금의 깊은정맥",
+  "images_2d": {
+   "lateral": "05_심장과혈관/2D/Popliteal vein_오금정맥(슬와정맥)/Popliteal vein_오금정맥(슬와정맥)_right_lateral.png",
+   "posterior": "05_심장과혈관/2D/Popliteal vein_오금정맥(슬와정맥)/Popliteal vein_오금정맥(슬와정맥)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "05_심장과혈관/2D/Popliteal vein_오금정맥(슬와정맥)/Popliteal vein_오금정맥(슬와정맥)_right_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "05_심장과혈관/3D/Popliteal vein_오금정맥(슬와정맥)/Popliteal vein_오금정맥(슬와정맥)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2171)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]

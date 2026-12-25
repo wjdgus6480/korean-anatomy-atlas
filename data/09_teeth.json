@@ -1,0 +1,564 @@
+[
+ {
+  "id": "upper_central_incisor",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper central incisor",
+   "ko": "위턱 중간앞니",
+   "ko_old": "상악 중절치",
+   "display": "Upper central incisor_위턱 중간앞니(상악 중절치)"
+  },
+  "side": "right",
+  "function": "음식을 자름",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper central incisor_위턱 중간앞니(상악 중절치)/Upper central incisor_위턱 중간앞니(상악 중절치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper central incisor_위턱 중간앞니(상악 중절치)/Upper central incisor_위턱 중간앞니(상악 중절치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper central incisor_위턱 중간앞니(상악 중절치)/Upper central incisor_위턱 중간앞니(상악 중절치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper central incisor_위턱 중간앞니(상악 중절치)/Upper central incisor_위턱 중간앞니(상악 중절치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper central incisor_위턱 중간앞니(상악 중절치)/Upper central incisor_위턱 중간앞니(상악 중절치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1279)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_lateral_incisor",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper lateral incisor",
+   "ko": "위턱 가쪽앞니",
+   "ko_old": "상악 측절치",
+   "display": "Upper lateral incisor_위턱 가쪽앞니(상악 측절치)"
+  },
+  "side": "right",
+  "function": "음식을 자름",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)/Upper lateral incisor_위턱 가쪽앞니(상악 측절치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1280)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_canine",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper canine",
+   "ko": "위턱 송곳니",
+   "ko_old": "상악 견치",
+   "display": "Upper canine_위턱 송곳니(상악 견치)"
+  },
+  "side": "right",
+  "function": "음식을 찢음",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper canine_위턱 송곳니(상악 견치)/Upper canine_위턱 송곳니(상악 견치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper canine_위턱 송곳니(상악 견치)/Upper canine_위턱 송곳니(상악 견치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper canine_위턱 송곳니(상악 견치)/Upper canine_위턱 송곳니(상악 견치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper canine_위턱 송곳니(상악 견치)/Upper canine_위턱 송곳니(상악 견치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper canine_위턱 송곳니(상악 견치)/Upper canine_위턱 송곳니(상악 견치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1281)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_first_premolar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper first premolar",
+   "ko": "위턱 첫째작은어금니",
+   "ko_old": "상악 제1소구치",
+   "display": "Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)/Upper first premolar_위턱 첫째작은어금니(상악 제1소구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1277)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_second_premolar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper second premolar",
+   "ko": "위턱 둘째작은어금니",
+   "ko_old": "상악 제2소구치",
+   "display": "Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)/Upper second premolar_위턱 둘째작은어금니(상악 제2소구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1278)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_first_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper first molar",
+   "ko": "위턱 첫째큰어금니",
+   "ko_old": "상악 제1대구치",
+   "display": "Upper first molar_위턱 첫째큰어금니(상악 제1대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)/Upper first molar_위턱 첫째큰어금니(상악 제1대구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1276)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_second_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper second molar",
+   "ko": "위턱 둘째큰어금니",
+   "ko_old": "상악 제2대구치",
+   "display": "Upper second molar_위턱 둘째큰어금니(상악 제2대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)_right_anterior.png",
+   "inferior": "09_치아/2D/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)_right_inferior.png",
+   "lateral": "09_치아/2D/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)/Upper second molar_위턱 둘째큰어금니(상악 제2대구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1275)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_central_incisor",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower central incisor",
+   "ko": "아래턱 중간앞니",
+   "ko_old": "하악 중절치",
+   "display": "Lower central incisor_아래턱 중간앞니(하악 중절치)"
+  },
+  "side": "right",
+  "function": "음식을 자름",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower central incisor_아래턱 중간앞니(하악 중절치)/Lower central incisor_아래턱 중간앞니(하악 중절치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower central incisor_아래턱 중간앞니(하악 중절치)/Lower central incisor_아래턱 중간앞니(하악 중절치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower central incisor_아래턱 중간앞니(하악 중절치)/Lower central incisor_아래턱 중간앞니(하악 중절치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower central incisor_아래턱 중간앞니(하악 중절치)/Lower central incisor_아래턱 중간앞니(하악 중절치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower central incisor_아래턱 중간앞니(하악 중절치)/Lower central incisor_아래턱 중간앞니(하악 중절치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1272)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_lateral_incisor",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower lateral incisor",
+   "ko": "아래턱 가쪽앞니",
+   "ko_old": "하악 측절치",
+   "display": "Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)"
+  },
+  "side": "right",
+  "function": "음식을 자름",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)/Lower lateral incisor_아래턱 가쪽앞니(하악 측절치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1273)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_canine",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower canine",
+   "ko": "아래턱 송곳니",
+   "ko_old": "하악 견치",
+   "display": "Lower canine_아래턱 송곳니(하악 견치)"
+  },
+  "side": "right",
+  "function": "음식을 찢음",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower canine_아래턱 송곳니(하악 견치)/Lower canine_아래턱 송곳니(하악 견치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower canine_아래턱 송곳니(하악 견치)/Lower canine_아래턱 송곳니(하악 견치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower canine_아래턱 송곳니(하악 견치)/Lower canine_아래턱 송곳니(하악 견치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower canine_아래턱 송곳니(하악 견치)/Lower canine_아래턱 송곳니(하악 견치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower canine_아래턱 송곳니(하악 견치)/Lower canine_아래턱 송곳니(하악 견치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1274)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_first_premolar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower first premolar",
+   "ko": "아래턱 첫째작은어금니",
+   "ko_old": "하악 제1소구치",
+   "display": "Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)/Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1269)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_second_premolar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower second premolar",
+   "ko": "아래턱 둘째작은어금니",
+   "ko_old": "하악 제2소구치",
+   "display": "Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)/Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1271)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_first_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower first molar",
+   "ko": "아래턱 첫째큰어금니",
+   "ko_old": "하악 제1대구치",
+   "display": "Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)/Lower first molar_아래턱 첫째큰어금니(하악 제1대구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1268)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_second_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower second molar",
+   "ko": "아래턱 둘째큰어금니",
+   "ko_old": "하악 제2대구치",
+   "display": "Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)_right_anterior.png",
+   "lateral": "09_치아/2D/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)_right_lateral.png",
+   "posterior": "09_치아/2D/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)_right_posterior.png",
+   "superior": "09_치아/2D/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)/Lower second molar_아래턱 둘째큰어금니(하악 제2대구치)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1270)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "permanent_teeth",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Permanent teeth",
+   "ko": "영구치",
+   "ko_old": "영구치",
+   "display": "Permanent teeth_영구치"
+  },
+  "side": "whole",
+  "function": "음식을 자르고 찢고 부수는 영구치 전체",
+  "images_2d": {
+   "anterior": "09_치아/2D/Permanent teeth_영구치/Permanent teeth_영구치_anterior.png",
+   "lateral": "09_치아/2D/Permanent teeth_영구치/Permanent teeth_영구치_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Permanent teeth_영구치/Permanent teeth_영구치.glb"
+  },
+  "image_type": "source_model",
+  "note": "셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦",
+  "source": "BodyParts3D 4.0 (30개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_permanent_teeth",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper permanent teeth",
+   "ko": "위턱 영구치",
+   "ko_old": "상악 영구치",
+   "display": "Upper permanent teeth_위턱 영구치(상악 영구치)"
+  },
+  "side": "whole",
+  "function": "음식을 자르고 찢고 부수는 영구치 전체",
+  "images_2d": {
+   "anterior": "09_치아/2D/Upper permanent teeth_위턱 영구치(상악 영구치)/Upper permanent teeth_위턱 영구치(상악 영구치)_anterior.png",
+   "inferior": "09_치아/2D/Upper permanent teeth_위턱 영구치(상악 영구치)/Upper permanent teeth_위턱 영구치(상악 영구치)_inferior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper permanent teeth_위턱 영구치(상악 영구치)/Upper permanent teeth_위턱 영구치(상악 영구치).glb"
+  },
+  "image_type": "source_model",
+  "note": "셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦",
+  "source": "BodyParts3D 4.0 (14개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_permanent_teeth",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower permanent teeth",
+   "ko": "아래턱 영구치",
+   "ko_old": "하악 영구치",
+   "display": "Lower permanent teeth_아래턱 영구치(하악 영구치)"
+  },
+  "side": "whole",
+  "function": "음식을 자르고 찢고 부수는 영구치 전체",
+  "images_2d": {
+   "anterior": "09_치아/2D/Lower permanent teeth_아래턱 영구치(하악 영구치)/Lower permanent teeth_아래턱 영구치(하악 영구치)_anterior.png",
+   "superior": "09_치아/2D/Lower permanent teeth_아래턱 영구치(하악 영구치)/Lower permanent teeth_아래턱 영구치(하악 영구치)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower permanent teeth_아래턱 영구치(하악 영구치)/Lower permanent teeth_아래턱 영구치(하악 영구치).glb"
+  },
+  "image_type": "source_model",
+  "note": "셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦",
+  "source": "BodyParts3D 4.0 (14개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "upper_third_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Upper third molar",
+   "ko": "위턱 셋째큰어금니",
+   "ko_old": "상악 제3대구치",
+   "display": "Upper third molar_위턱 셋째큰어금니(상악 제3대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "inferior": "09_치아/2D/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)_right_schematic_inferior.png",
+   "lateral": "09_치아/2D/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)_right_schematic_lateral.png",
+   "medial": "09_치아/2D/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)/Upper third molar_위턱 셋째큰어금니(상악 제3대구치)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lower_third_molar",
+  "category": "structure",
+  "region": "09_치아",
+  "name": {
+   "en": "Lower third molar",
+   "ko": "아래턱 셋째큰어금니",
+   "ko_old": "하악 제3대구치",
+   "display": "Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)"
+  },
+  "side": "right",
+  "function": "음식을 부수고 갊",
+  "images_2d": {
+   "lateral": "09_치아/2D/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)_right_schematic_lateral.png",
+   "medial": "09_치아/2D/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)_right_schematic_medial.png",
+   "superior": "09_치아/2D/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "09_치아/3D/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)/Lower third molar_아래턱 셋째큰어금니(하악 제3대구치)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]

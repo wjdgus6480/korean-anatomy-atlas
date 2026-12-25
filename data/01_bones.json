@@ -1,0 +1,3890 @@
+[
+ {
+  "id": "frontal_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Frontal bone",
+   "ko": "이마뼈",
+   "ko_old": "전두골",
+   "display": "Frontal bone_이마뼈(전두골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52734"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Frontal bone_이마뼈(전두골)/Frontal bone_이마뼈(전두골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Frontal bone_이마뼈(전두골)/Frontal bone_이마뼈(전두골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Frontal bone_이마뼈(전두골)/Frontal bone_이마뼈(전두골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Frontal bone_이마뼈(전두골)/Frontal bone_이마뼈(전두골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Frontal bone_이마뼈(전두골)/Frontal bone_이마뼈(전두골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3200)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "parietal_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Parietal bone",
+   "ko": "마루뼈",
+   "ko_old": "두정골",
+   "display": "Parietal bone_마루뼈(두정골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA52788"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Parietal bone_마루뼈(두정골)/Parietal bone_마루뼈(두정골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Parietal bone_마루뼈(두정골)/Parietal bone_마루뼈(두정골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Parietal bone_마루뼈(두정골)/Parietal bone_마루뼈(두정골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Parietal bone_마루뼈(두정골)/Parietal bone_마루뼈(두정골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Parietal bone_마루뼈(두정골)/Parietal bone_마루뼈(두정골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3380)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "temporal_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Temporal bone",
+   "ko": "관자뼈",
+   "ko_old": "측두골",
+   "display": "Temporal bone_관자뼈(측두골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA52738"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Temporal bone_관자뼈(측두골)/Temporal bone_관자뼈(측두골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Temporal bone_관자뼈(측두골)/Temporal bone_관자뼈(측두골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Temporal bone_관자뼈(측두골)/Temporal bone_관자뼈(측두골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Temporal bone_관자뼈(측두골)/Temporal bone_관자뼈(측두골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Temporal bone_관자뼈(측두골)/Temporal bone_관자뼈(측두골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3386)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "occipital_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Occipital bone",
+   "ko": "뒤통수뼈",
+   "ko_old": "후두골",
+   "display": "Occipital bone_뒤통수뼈(후두골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52735"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Occipital bone_뒤통수뼈(후두골)/Occipital bone_뒤통수뼈(후두골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Occipital bone_뒤통수뼈(후두골)/Occipital bone_뒤통수뼈(후두골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Occipital bone_뒤통수뼈(후두골)/Occipital bone_뒤통수뼈(후두골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Occipital bone_뒤통수뼈(후두골)/Occipital bone_뒤통수뼈(후두골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Occipital bone_뒤통수뼈(후두골)/Occipital bone_뒤통수뼈(후두골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3309)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "sphenoid_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Sphenoid bone",
+   "ko": "나비뼈",
+   "ko_old": "접형골",
+   "display": "Sphenoid bone_나비뼈(접형골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52736"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Sphenoid bone_나비뼈(접형골)/Sphenoid bone_나비뼈(접형골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Sphenoid bone_나비뼈(접형골)/Sphenoid bone_나비뼈(접형골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Sphenoid bone_나비뼈(접형골)/Sphenoid bone_나비뼈(접형골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Sphenoid bone_나비뼈(접형골)/Sphenoid bone_나비뼈(접형골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Sphenoid bone_나비뼈(접형골)/Sphenoid bone_나비뼈(접형골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3394)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "ethmoid",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Ethmoid",
+   "ko": "벌집뼈",
+   "ko_old": "사골",
+   "display": "Ethmoid_벌집뼈(사골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52740"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Ethmoid_벌집뼈(사골)/Ethmoid_벌집뼈(사골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Ethmoid_벌집뼈(사골)/Ethmoid_벌집뼈(사골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Ethmoid_벌집뼈(사골)/Ethmoid_벌집뼈(사골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Ethmoid_벌집뼈(사골)/Ethmoid_벌집뼈(사골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Ethmoid_벌집뼈(사골)/Ethmoid_벌집뼈(사골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3199)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "vomer",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Vomer",
+   "ko": "보습뼈",
+   "ko_old": "서골",
+   "display": "Vomer_보습뼈(서골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9710"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Vomer_보습뼈(서골)/Vomer_보습뼈(서골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Vomer_보습뼈(서골)/Vomer_보습뼈(서골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Vomer_보습뼈(서골)/Vomer_보습뼈(서골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Vomer_보습뼈(서골)/Vomer_보습뼈(서골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Vomer_보습뼈(서골)/Vomer_보습뼈(서골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3395)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "mandible",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Mandible",
+   "ko": "아래턱뼈",
+   "ko_old": "하악골",
+   "display": "Mandible_아래턱뼈(하악골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52748"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Mandible_아래턱뼈(하악골)/Mandible_아래턱뼈(하악골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Mandible_아래턱뼈(하악골)/Mandible_아래턱뼈(하악골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Mandible_아래턱뼈(하악골)/Mandible_아래턱뼈(하악골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Mandible_아래턱뼈(하악골)/Mandible_아래턱뼈(하악골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Mandible_아래턱뼈(하악골)/Mandible_아래턱뼈(하악골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "치아는 09_치아 폴더에 따로 있음",
+  "source": "BodyParts3D 4.0 (FJ3289)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "maxilla",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Maxilla",
+   "ko": "위턱뼈",
+   "ko_old": "상악골",
+   "display": "Maxilla_위턱뼈(상악골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA53649"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Maxilla_위턱뼈(상악골)/Maxilla_위턱뼈(상악골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Maxilla_위턱뼈(상악골)/Maxilla_위턱뼈(상악골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Maxilla_위턱뼈(상악골)/Maxilla_위턱뼈(상악골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Maxilla_위턱뼈(상악골)/Maxilla_위턱뼈(상악골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Maxilla_위턱뼈(상악골)/Maxilla_위턱뼈(상악골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "치아는 09_치아 폴더에 따로 있음",
+  "source": "BodyParts3D 4.0 (FJ3375)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "zygomatic_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Zygomatic bone",
+   "ko": "광대뼈",
+   "ko_old": "협골",
+   "display": "Zygomatic bone_광대뼈(협골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA52892"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Zygomatic bone_광대뼈(협골)/Zygomatic bone_광대뼈(협골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Zygomatic bone_광대뼈(협골)/Zygomatic bone_광대뼈(협골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Zygomatic bone_광대뼈(협골)/Zygomatic bone_광대뼈(협골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Zygomatic bone_광대뼈(협골)/Zygomatic bone_광대뼈(협골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Zygomatic bone_광대뼈(협골)/Zygomatic bone_광대뼈(협골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3392)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "nasal_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Nasal bone",
+   "ko": "코뼈",
+   "ko_old": "비골",
+   "display": "Nasal bone_코뼈(비골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA53647"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Nasal bone_코뼈(비골)/Nasal bone_코뼈(비골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Nasal bone_코뼈(비골)/Nasal bone_코뼈(비골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Nasal bone_코뼈(비골)/Nasal bone_코뼈(비골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Nasal bone_코뼈(비골)/Nasal bone_코뼈(비골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Nasal bone_코뼈(비골)/Nasal bone_코뼈(비골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3378)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "lacrimal_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Lacrimal bone",
+   "ko": "눈물뼈",
+   "ko_old": "누골",
+   "display": "Lacrimal bone_눈물뼈(누골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA53645"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Lacrimal bone_눈물뼈(누골)/Lacrimal bone_눈물뼈(누골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Lacrimal bone_눈물뼈(누골)/Lacrimal bone_눈물뼈(누골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Lacrimal bone_눈물뼈(누골)/Lacrimal bone_눈물뼈(누골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Lacrimal bone_눈물뼈(누골)/Lacrimal bone_눈물뼈(누골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Lacrimal bone_눈물뼈(누골)/Lacrimal bone_눈물뼈(누골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3371)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "palatine_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Palatine bone",
+   "ko": "입천장뼈",
+   "ko_old": "구개골",
+   "display": "Palatine bone_입천장뼈(구개골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA53655"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Palatine bone_입천장뼈(구개골)/Palatine bone_입천장뼈(구개골)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Palatine bone_입천장뼈(구개골)/Palatine bone_입천장뼈(구개골)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Palatine bone_입천장뼈(구개골)/Palatine bone_입천장뼈(구개골)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Palatine bone_입천장뼈(구개골)/Palatine bone_입천장뼈(구개골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Palatine bone_입천장뼈(구개골)/Palatine bone_입천장뼈(구개골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3379)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "inferior_nasal_concha",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Inferior nasal concha",
+   "ko": "아래코선반",
+   "ko_old": "하비갑개",
+   "display": "Inferior nasal concha_아래코선반(하비갑개)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA54737"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Inferior nasal concha_아래코선반(하비갑개)/Inferior nasal concha_아래코선반(하비갑개)_right_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Inferior nasal concha_아래코선반(하비갑개)/Inferior nasal concha_아래코선반(하비갑개)_right_lateral.png",
+   "medial": "01_뼈/2D/01_머리뼈/Inferior nasal concha_아래코선반(하비갑개)/Inferior nasal concha_아래코선반(하비갑개)_right_medial.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Inferior nasal concha_아래코선반(하비갑개)/Inferior nasal concha_아래코선반(하비갑개)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Inferior nasal concha_아래코선반(하비갑개)/Inferior nasal concha_아래코선반(하비갑개)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3369)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "hyoid_bone",
+  "category": "bone",
+  "region": "01_머리뼈",
+  "name": {
+   "en": "Hyoid bone",
+   "ko": "목뿔뼈",
+   "ko_old": "설골",
+   "display": "Hyoid bone_목뿔뼈(설골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA52749",
+   "FMA52749"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/01_머리뼈/Hyoid bone_목뿔뼈(설골)/Hyoid bone_목뿔뼈(설골)_anterior.png",
+   "lateral": "01_뼈/2D/01_머리뼈/Hyoid bone_목뿔뼈(설골)/Hyoid bone_목뿔뼈(설골)_lateral.png",
+   "posterior": "01_뼈/2D/01_머리뼈/Hyoid bone_목뿔뼈(설골)/Hyoid bone_목뿔뼈(설골)_posterior.png",
+   "superior": "01_뼈/2D/01_머리뼈/Hyoid bone_목뿔뼈(설골)/Hyoid bone_목뿔뼈(설골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/01_머리뼈/Hyoid bone_목뿔뼈(설골)/Hyoid bone_목뿔뼈(설골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2772, FJ3201)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c1_atlas",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C1 Atlas",
+   "ko": "고리뼈",
+   "ko_old": "환추",
+   "display": "C1 Atlas_고리뼈(환추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12519"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C1 Atlas_고리뼈(환추)/C1 Atlas_고리뼈(환추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C1 Atlas_고리뼈(환추)/C1 Atlas_고리뼈(환추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C1 Atlas_고리뼈(환추)/C1 Atlas_고리뼈(환추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C1 Atlas_고리뼈(환추)/C1 Atlas_고리뼈(환추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C1 Atlas_고리뼈(환추)/C1 Atlas_고리뼈(환추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3176)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c2_axis",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C2 Axis",
+   "ko": "중쇠뼈",
+   "ko_old": "축추",
+   "display": "C2 Axis_중쇠뼈(축추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12520"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C2 Axis_중쇠뼈(축추)/C2 Axis_중쇠뼈(축추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C2 Axis_중쇠뼈(축추)/C2 Axis_중쇠뼈(축추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C2 Axis_중쇠뼈(축추)/C2 Axis_중쇠뼈(축추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C2 Axis_중쇠뼈(축추)/C2 Axis_중쇠뼈(축추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C2 Axis_중쇠뼈(축추)/C2 Axis_중쇠뼈(축추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3177)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c3_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C3 vertebra",
+   "ko": "셋째목뼈",
+   "ko_old": "제3경추",
+   "display": "C3 vertebra_셋째목뼈(제3경추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12521"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C3 vertebra_셋째목뼈(제3경추)/C3 vertebra_셋째목뼈(제3경추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C3 vertebra_셋째목뼈(제3경추)/C3 vertebra_셋째목뼈(제3경추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C3 vertebra_셋째목뼈(제3경추)/C3 vertebra_셋째목뼈(제3경추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C3 vertebra_셋째목뼈(제3경추)/C3 vertebra_셋째목뼈(제3경추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C3 vertebra_셋째목뼈(제3경추)/C3 vertebra_셋째목뼈(제3경추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3161)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c4_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C4 vertebra",
+   "ko": "넷째목뼈",
+   "ko_old": "제4경추",
+   "display": "C4 vertebra_넷째목뼈(제4경추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12522"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C4 vertebra_넷째목뼈(제4경추)/C4 vertebra_넷째목뼈(제4경추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C4 vertebra_넷째목뼈(제4경추)/C4 vertebra_넷째목뼈(제4경추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C4 vertebra_넷째목뼈(제4경추)/C4 vertebra_넷째목뼈(제4경추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C4 vertebra_넷째목뼈(제4경추)/C4 vertebra_넷째목뼈(제4경추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C4 vertebra_넷째목뼈(제4경추)/C4 vertebra_넷째목뼈(제4경추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3164)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c5_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C5 vertebra",
+   "ko": "다섯째목뼈",
+   "ko_old": "제5경추",
+   "display": "C5 vertebra_다섯째목뼈(제5경추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12523"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C5 vertebra_다섯째목뼈(제5경추)/C5 vertebra_다섯째목뼈(제5경추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C5 vertebra_다섯째목뼈(제5경추)/C5 vertebra_다섯째목뼈(제5경추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C5 vertebra_다섯째목뼈(제5경추)/C5 vertebra_다섯째목뼈(제5경추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C5 vertebra_다섯째목뼈(제5경추)/C5 vertebra_다섯째목뼈(제5경추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C5 vertebra_다섯째목뼈(제5경추)/C5 vertebra_다섯째목뼈(제5경추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3167)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c6_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C6 vertebra",
+   "ko": "여섯째목뼈",
+   "ko_old": "제6경추",
+   "display": "C6 vertebra_여섯째목뼈(제6경추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12524"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C6 vertebra_여섯째목뼈(제6경추)/C6 vertebra_여섯째목뼈(제6경추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C6 vertebra_여섯째목뼈(제6경추)/C6 vertebra_여섯째목뼈(제6경추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C6 vertebra_여섯째목뼈(제6경추)/C6 vertebra_여섯째목뼈(제6경추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C6 vertebra_여섯째목뼈(제6경추)/C6 vertebra_여섯째목뼈(제6경추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C6 vertebra_여섯째목뼈(제6경추)/C6 vertebra_여섯째목뼈(제6경추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3170)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "c7_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "C7 vertebra",
+   "ko": "일곱째목뼈",
+   "ko_old": "제7경추",
+   "display": "C7 vertebra_일곱째목뼈(제7경추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA12525"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/C7 vertebra_일곱째목뼈(제7경추)/C7 vertebra_일곱째목뼈(제7경추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/C7 vertebra_일곱째목뼈(제7경추)/C7 vertebra_일곱째목뼈(제7경추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/C7 vertebra_일곱째목뼈(제7경추)/C7 vertebra_일곱째목뼈(제7경추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/C7 vertebra_일곱째목뼈(제7경추)/C7 vertebra_일곱째목뼈(제7경추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/C7 vertebra_일곱째목뼈(제7경추)/C7 vertebra_일곱째목뼈(제7경추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3172)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t1_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T1 vertebra",
+   "ko": "첫째등뼈",
+   "ko_old": "제1흉추",
+   "display": "T1 vertebra_첫째등뼈(제1흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9165"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T1 vertebra_첫째등뼈(제1흉추)/T1 vertebra_첫째등뼈(제1흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T1 vertebra_첫째등뼈(제1흉추)/T1 vertebra_첫째등뼈(제1흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T1 vertebra_첫째등뼈(제1흉추)/T1 vertebra_첫째등뼈(제1흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T1 vertebra_첫째등뼈(제1흉추)/T1 vertebra_첫째등뼈(제1흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T1 vertebra_첫째등뼈(제1흉추)/T1 vertebra_첫째등뼈(제1흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3158)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t2_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T2 vertebra",
+   "ko": "둘째등뼈",
+   "ko_old": "제2흉추",
+   "display": "T2 vertebra_둘째등뼈(제2흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9187"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T2 vertebra_둘째등뼈(제2흉추)/T2 vertebra_둘째등뼈(제2흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T2 vertebra_둘째등뼈(제2흉추)/T2 vertebra_둘째등뼈(제2흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T2 vertebra_둘째등뼈(제2흉추)/T2 vertebra_둘째등뼈(제2흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T2 vertebra_둘째등뼈(제2흉추)/T2 vertebra_둘째등뼈(제2흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T2 vertebra_둘째등뼈(제2흉추)/T2 vertebra_둘째등뼈(제2흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3160)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t3_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T3 vertebra",
+   "ko": "셋째등뼈",
+   "ko_old": "제3흉추",
+   "display": "T3 vertebra_셋째등뼈(제3흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9209"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T3 vertebra_셋째등뼈(제3흉추)/T3 vertebra_셋째등뼈(제3흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T3 vertebra_셋째등뼈(제3흉추)/T3 vertebra_셋째등뼈(제3흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T3 vertebra_셋째등뼈(제3흉추)/T3 vertebra_셋째등뼈(제3흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T3 vertebra_셋째등뼈(제3흉추)/T3 vertebra_셋째등뼈(제3흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T3 vertebra_셋째등뼈(제3흉추)/T3 vertebra_셋째등뼈(제3흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3163)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t4_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T4 vertebra",
+   "ko": "넷째등뼈",
+   "ko_old": "제4흉추",
+   "display": "T4 vertebra_넷째등뼈(제4흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9248"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T4 vertebra_넷째등뼈(제4흉추)/T4 vertebra_넷째등뼈(제4흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T4 vertebra_넷째등뼈(제4흉추)/T4 vertebra_넷째등뼈(제4흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T4 vertebra_넷째등뼈(제4흉추)/T4 vertebra_넷째등뼈(제4흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T4 vertebra_넷째등뼈(제4흉추)/T4 vertebra_넷째등뼈(제4흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T4 vertebra_넷째등뼈(제4흉추)/T4 vertebra_넷째등뼈(제4흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3166)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t5_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T5 vertebra",
+   "ko": "다섯째등뼈",
+   "ko_old": "제5흉추",
+   "display": "T5 vertebra_다섯째등뼈(제5흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9922"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T5 vertebra_다섯째등뼈(제5흉추)/T5 vertebra_다섯째등뼈(제5흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T5 vertebra_다섯째등뼈(제5흉추)/T5 vertebra_다섯째등뼈(제5흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T5 vertebra_다섯째등뼈(제5흉추)/T5 vertebra_다섯째등뼈(제5흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T5 vertebra_다섯째등뼈(제5흉추)/T5 vertebra_다섯째등뼈(제5흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T5 vertebra_다섯째등뼈(제5흉추)/T5 vertebra_다섯째등뼈(제5흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3169)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t6_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T6 vertebra",
+   "ko": "여섯째등뼈",
+   "ko_old": "제6흉추",
+   "display": "T6 vertebra_여섯째등뼈(제6흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9945"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T6 vertebra_여섯째등뼈(제6흉추)/T6 vertebra_여섯째등뼈(제6흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T6 vertebra_여섯째등뼈(제6흉추)/T6 vertebra_여섯째등뼈(제6흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T6 vertebra_여섯째등뼈(제6흉추)/T6 vertebra_여섯째등뼈(제6흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T6 vertebra_여섯째등뼈(제6흉추)/T6 vertebra_여섯째등뼈(제6흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T6 vertebra_여섯째등뼈(제6흉추)/T6 vertebra_여섯째등뼈(제6흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3171)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t7_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T7 vertebra",
+   "ko": "일곱째등뼈",
+   "ko_old": "제7흉추",
+   "display": "T7 vertebra_일곱째등뼈(제7흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9968"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T7 vertebra_일곱째등뼈(제7흉추)/T7 vertebra_일곱째등뼈(제7흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T7 vertebra_일곱째등뼈(제7흉추)/T7 vertebra_일곱째등뼈(제7흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T7 vertebra_일곱째등뼈(제7흉추)/T7 vertebra_일곱째등뼈(제7흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T7 vertebra_일곱째등뼈(제7흉추)/T7 vertebra_일곱째등뼈(제7흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T7 vertebra_일곱째등뼈(제7흉추)/T7 vertebra_일곱째등뼈(제7흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3173)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t8_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T8 vertebra",
+   "ko": "여덟째등뼈",
+   "ko_old": "제8흉추",
+   "display": "T8 vertebra_여덟째등뼈(제8흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA9991"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T8 vertebra_여덟째등뼈(제8흉추)/T8 vertebra_여덟째등뼈(제8흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T8 vertebra_여덟째등뼈(제8흉추)/T8 vertebra_여덟째등뼈(제8흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T8 vertebra_여덟째등뼈(제8흉추)/T8 vertebra_여덟째등뼈(제8흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T8 vertebra_여덟째등뼈(제8흉추)/T8 vertebra_여덟째등뼈(제8흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T8 vertebra_여덟째등뼈(제8흉추)/T8 vertebra_여덟째등뼈(제8흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3174)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t9_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T9 vertebra",
+   "ko": "아홉째등뼈",
+   "ko_old": "제9흉추",
+   "display": "T9 vertebra_아홉째등뼈(제9흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA10014"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T9 vertebra_아홉째등뼈(제9흉추)/T9 vertebra_아홉째등뼈(제9흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T9 vertebra_아홉째등뼈(제9흉추)/T9 vertebra_아홉째등뼈(제9흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T9 vertebra_아홉째등뼈(제9흉추)/T9 vertebra_아홉째등뼈(제9흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T9 vertebra_아홉째등뼈(제9흉추)/T9 vertebra_아홉째등뼈(제9흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T9 vertebra_아홉째등뼈(제9흉추)/T9 vertebra_아홉째등뼈(제9흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3175)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t10_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T10 vertebra",
+   "ko": "열째등뼈",
+   "ko_old": "제10흉추",
+   "display": "T10 vertebra_열째등뼈(제10흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA10037"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T10 vertebra_열째등뼈(제10흉추)/T10 vertebra_열째등뼈(제10흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T10 vertebra_열째등뼈(제10흉추)/T10 vertebra_열째등뼈(제10흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T10 vertebra_열째등뼈(제10흉추)/T10 vertebra_열째등뼈(제10흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T10 vertebra_열째등뼈(제10흉추)/T10 vertebra_열째등뼈(제10흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T10 vertebra_열째등뼈(제10흉추)/T10 vertebra_열째등뼈(제10흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3154)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t11_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T11 vertebra",
+   "ko": "열한째등뼈",
+   "ko_old": "제11흉추",
+   "display": "T11 vertebra_열한째등뼈(제11흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA10059"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T11 vertebra_열한째등뼈(제11흉추)/T11 vertebra_열한째등뼈(제11흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T11 vertebra_열한째등뼈(제11흉추)/T11 vertebra_열한째등뼈(제11흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T11 vertebra_열한째등뼈(제11흉추)/T11 vertebra_열한째등뼈(제11흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T11 vertebra_열한째등뼈(제11흉추)/T11 vertebra_열한째등뼈(제11흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T11 vertebra_열한째등뼈(제11흉추)/T11 vertebra_열한째등뼈(제11흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3155)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "t12_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "T12 vertebra",
+   "ko": "열두째등뼈",
+   "ko_old": "제12흉추",
+   "display": "T12 vertebra_열두째등뼈(제12흉추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA10081"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/T12 vertebra_열두째등뼈(제12흉추)/T12 vertebra_열두째등뼈(제12흉추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/T12 vertebra_열두째등뼈(제12흉추)/T12 vertebra_열두째등뼈(제12흉추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/T12 vertebra_열두째등뼈(제12흉추)/T12 vertebra_열두째등뼈(제12흉추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/T12 vertebra_열두째등뼈(제12흉추)/T12 vertebra_열두째등뼈(제12흉추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/T12 vertebra_열두째등뼈(제12흉추)/T12 vertebra_열두째등뼈(제12흉추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3156)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "l1_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "L1 vertebra",
+   "ko": "첫째허리뼈",
+   "ko_old": "제1요추",
+   "display": "L1 vertebra_첫째허리뼈(제1요추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA13072"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/L1 vertebra_첫째허리뼈(제1요추)/L1 vertebra_첫째허리뼈(제1요추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/L1 vertebra_첫째허리뼈(제1요추)/L1 vertebra_첫째허리뼈(제1요추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/L1 vertebra_첫째허리뼈(제1요추)/L1 vertebra_첫째허리뼈(제1요추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/L1 vertebra_첫째허리뼈(제1요추)/L1 vertebra_첫째허리뼈(제1요추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/L1 vertebra_첫째허리뼈(제1요추)/L1 vertebra_첫째허리뼈(제1요추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3157)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "l2_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "L2 vertebra",
+   "ko": "둘째허리뼈",
+   "ko_old": "제2요추",
+   "display": "L2 vertebra_둘째허리뼈(제2요추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA13073"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/L2 vertebra_둘째허리뼈(제2요추)/L2 vertebra_둘째허리뼈(제2요추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/L2 vertebra_둘째허리뼈(제2요추)/L2 vertebra_둘째허리뼈(제2요추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/L2 vertebra_둘째허리뼈(제2요추)/L2 vertebra_둘째허리뼈(제2요추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/L2 vertebra_둘째허리뼈(제2요추)/L2 vertebra_둘째허리뼈(제2요추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/L2 vertebra_둘째허리뼈(제2요추)/L2 vertebra_둘째허리뼈(제2요추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3159)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "l3_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "L3 vertebra",
+   "ko": "셋째허리뼈",
+   "ko_old": "제3요추",
+   "display": "L3 vertebra_셋째허리뼈(제3요추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA13074"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/L3 vertebra_셋째허리뼈(제3요추)/L3 vertebra_셋째허리뼈(제3요추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/L3 vertebra_셋째허리뼈(제3요추)/L3 vertebra_셋째허리뼈(제3요추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/L3 vertebra_셋째허리뼈(제3요추)/L3 vertebra_셋째허리뼈(제3요추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/L3 vertebra_셋째허리뼈(제3요추)/L3 vertebra_셋째허리뼈(제3요추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/L3 vertebra_셋째허리뼈(제3요추)/L3 vertebra_셋째허리뼈(제3요추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3162)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "l4_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "L4 vertebra",
+   "ko": "넷째허리뼈",
+   "ko_old": "제4요추",
+   "display": "L4 vertebra_넷째허리뼈(제4요추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA13075"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/L4 vertebra_넷째허리뼈(제4요추)/L4 vertebra_넷째허리뼈(제4요추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/L4 vertebra_넷째허리뼈(제4요추)/L4 vertebra_넷째허리뼈(제4요추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/L4 vertebra_넷째허리뼈(제4요추)/L4 vertebra_넷째허리뼈(제4요추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/L4 vertebra_넷째허리뼈(제4요추)/L4 vertebra_넷째허리뼈(제4요추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/L4 vertebra_넷째허리뼈(제4요추)/L4 vertebra_넷째허리뼈(제4요추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3165)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "l5_vertebra",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "L5 vertebra",
+   "ko": "다섯째허리뼈",
+   "ko_old": "제5요추",
+   "display": "L5 vertebra_다섯째허리뼈(제5요추)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA13076"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/L5 vertebra_다섯째허리뼈(제5요추)/L5 vertebra_다섯째허리뼈(제5요추)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/L5 vertebra_다섯째허리뼈(제5요추)/L5 vertebra_다섯째허리뼈(제5요추)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/L5 vertebra_다섯째허리뼈(제5요추)/L5 vertebra_다섯째허리뼈(제5요추)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/L5 vertebra_다섯째허리뼈(제5요추)/L5 vertebra_다섯째허리뼈(제5요추)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/L5 vertebra_다섯째허리뼈(제5요추)/L5 vertebra_다섯째허리뼈(제5요추).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3168)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "sacrum",
+  "category": "bone",
+  "region": "02_척추",
+  "name": {
+   "en": "Sacrum",
+   "ko": "엉치뼈",
+   "ko_old": "천골",
+   "display": "Sacrum_엉치뼈(천골)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA16202"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/02_척추/Sacrum_엉치뼈(천골)/Sacrum_엉치뼈(천골)_anterior.png",
+   "lateral": "01_뼈/2D/02_척추/Sacrum_엉치뼈(천골)/Sacrum_엉치뼈(천골)_lateral.png",
+   "posterior": "01_뼈/2D/02_척추/Sacrum_엉치뼈(천골)/Sacrum_엉치뼈(천골)_posterior.png",
+   "superior": "01_뼈/2D/02_척추/Sacrum_엉치뼈(천골)/Sacrum_엉치뼈(천골)_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/02_척추/Sacrum_엉치뼈(천골)/Sacrum_엉치뼈(천골).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "원본 모델에 꼬리뼈(Coccyx, 미골)가 붙어 있음",
+  "source": "BodyParts3D 4.0 (FJ3393)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "manubrium_of_sternum",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Manubrium of sternum",
+   "ko": "복장뼈자루",
+   "ko_old": "흉골병",
+   "display": "Manubrium of sternum_복장뼈자루(흉골병)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA7486"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Manubrium of sternum_복장뼈자루(흉골병)/Manubrium of sternum_복장뼈자루(흉골병)_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Manubrium of sternum_복장뼈자루(흉골병)/Manubrium of sternum_복장뼈자루(흉골병)_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Manubrium of sternum_복장뼈자루(흉골병)/Manubrium of sternum_복장뼈자루(흉골병)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Manubrium of sternum_복장뼈자루(흉골병)/Manubrium of sternum_복장뼈자루(흉골병).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3290)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "body_of_sternum",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Body of sternum",
+   "ko": "복장뼈몸통",
+   "ko_old": "흉골체",
+   "display": "Body of sternum_복장뼈몸통(흉골체)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA7487"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Body of sternum_복장뼈몸통(흉골체)/Body of sternum_복장뼈몸통(흉골체)_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Body of sternum_복장뼈몸통(흉골체)/Body of sternum_복장뼈몸통(흉골체)_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Body of sternum_복장뼈몸통(흉골체)/Body of sternum_복장뼈몸통(흉골체)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Body of sternum_복장뼈몸통(흉골체)/Body of sternum_복장뼈몸통(흉골체).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3178)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "xiphoid_process",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Xiphoid process",
+   "ko": "칼돌기",
+   "ko_old": "검상돌기",
+   "display": "Xiphoid process_칼돌기(검상돌기)"
+  },
+  "fma_id": null,
+  "side": "midline",
+  "fma_id_side": [
+   "FMA7488"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Xiphoid process_칼돌기(검상돌기)/Xiphoid process_칼돌기(검상돌기)_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Xiphoid process_칼돌기(검상돌기)/Xiphoid process_칼돌기(검상돌기)_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Xiphoid process_칼돌기(검상돌기)/Xiphoid process_칼돌기(검상돌기)_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Xiphoid process_칼돌기(검상돌기)/Xiphoid process_칼돌기(검상돌기).glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3153)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_01",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 01",
+   "ko": "첫째갈비뼈",
+   "ko_old": "제1늑골",
+   "display": "Rib 01_첫째갈비뼈(제1늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA7857"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 01_첫째갈비뼈(제1늑골)/Rib 01_첫째갈비뼈(제1늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 01_첫째갈비뼈(제1늑골)/Rib 01_첫째갈비뼈(제1늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 01_첫째갈비뼈(제1늑골)/Rib 01_첫째갈비뼈(제1늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 01_첫째갈비뼈(제1늑골)/Rib 01_첫째갈비뼈(제1늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 01_첫째갈비뼈(제1늑골)/Rib 01_첫째갈비뼈(제1늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3334)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_02",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 02",
+   "ko": "둘째갈비뼈",
+   "ko_old": "제2늑골",
+   "display": "Rib 02_둘째갈비뼈(제2늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA7882"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 02_둘째갈비뼈(제2늑골)/Rib 02_둘째갈비뼈(제2늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 02_둘째갈비뼈(제2늑골)/Rib 02_둘째갈비뼈(제2늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 02_둘째갈비뼈(제2늑골)/Rib 02_둘째갈비뼈(제2늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 02_둘째갈비뼈(제2늑골)/Rib 02_둘째갈비뼈(제2늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 02_둘째갈비뼈(제2늑골)/Rib 02_둘째갈비뼈(제2늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3336)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_03",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 03",
+   "ko": "셋째갈비뼈",
+   "ko_old": "제3늑골",
+   "display": "Rib 03_셋째갈비뼈(제3늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA7909"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 03_셋째갈비뼈(제3늑골)/Rib 03_셋째갈비뼈(제3늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 03_셋째갈비뼈(제3늑골)/Rib 03_셋째갈비뼈(제3늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 03_셋째갈비뼈(제3늑골)/Rib 03_셋째갈비뼈(제3늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 03_셋째갈비뼈(제3늑골)/Rib 03_셋째갈비뼈(제3늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 03_셋째갈비뼈(제3늑골)/Rib 03_셋째갈비뼈(제3늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3338)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_04",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 04",
+   "ko": "넷째갈비뼈",
+   "ko_old": "제4늑골",
+   "display": "Rib 04_넷째갈비뼈(제4늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA7957"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 04_넷째갈비뼈(제4늑골)/Rib 04_넷째갈비뼈(제4늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 04_넷째갈비뼈(제4늑골)/Rib 04_넷째갈비뼈(제4늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 04_넷째갈비뼈(제4늑골)/Rib 04_넷째갈비뼈(제4늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 04_넷째갈비뼈(제4늑골)/Rib 04_넷째갈비뼈(제4늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 04_넷째갈비뼈(제4늑골)/Rib 04_넷째갈비뼈(제4늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3340)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_05",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 05",
+   "ko": "다섯째갈비뼈",
+   "ko_old": "제5늑골",
+   "display": "Rib 05_다섯째갈비뼈(제5늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8066"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 05_다섯째갈비뼈(제5늑골)/Rib 05_다섯째갈비뼈(제5늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 05_다섯째갈비뼈(제5늑골)/Rib 05_다섯째갈비뼈(제5늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 05_다섯째갈비뼈(제5늑골)/Rib 05_다섯째갈비뼈(제5늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 05_다섯째갈비뼈(제5늑골)/Rib 05_다섯째갈비뼈(제5늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 05_다섯째갈비뼈(제5늑골)/Rib 05_다섯째갈비뼈(제5늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3342)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_06",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 06",
+   "ko": "여섯째갈비뼈",
+   "ko_old": "제6늑골",
+   "display": "Rib 06_여섯째갈비뼈(제6늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8175"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 06_여섯째갈비뼈(제6늑골)/Rib 06_여섯째갈비뼈(제6늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 06_여섯째갈비뼈(제6늑골)/Rib 06_여섯째갈비뼈(제6늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 06_여섯째갈비뼈(제6늑골)/Rib 06_여섯째갈비뼈(제6늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 06_여섯째갈비뼈(제6늑골)/Rib 06_여섯째갈비뼈(제6늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 06_여섯째갈비뼈(제6늑골)/Rib 06_여섯째갈비뼈(제6늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3344)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_07",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 07",
+   "ko": "일곱째갈비뼈",
+   "ko_old": "제7늑골",
+   "display": "Rib 07_일곱째갈비뼈(제7늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8229"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 07_일곱째갈비뼈(제7늑골)/Rib 07_일곱째갈비뼈(제7늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 07_일곱째갈비뼈(제7늑골)/Rib 07_일곱째갈비뼈(제7늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 07_일곱째갈비뼈(제7늑골)/Rib 07_일곱째갈비뼈(제7늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 07_일곱째갈비뼈(제7늑골)/Rib 07_일곱째갈비뼈(제7늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 07_일곱째갈비뼈(제7늑골)/Rib 07_일곱째갈비뼈(제7늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3346)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_08",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 08",
+   "ko": "여덟째갈비뼈",
+   "ko_old": "제8늑골",
+   "display": "Rib 08_여덟째갈비뼈(제8늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8283"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 08_여덟째갈비뼈(제8늑골)/Rib 08_여덟째갈비뼈(제8늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 08_여덟째갈비뼈(제8늑골)/Rib 08_여덟째갈비뼈(제8늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 08_여덟째갈비뼈(제8늑골)/Rib 08_여덟째갈비뼈(제8늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 08_여덟째갈비뼈(제8늑골)/Rib 08_여덟째갈비뼈(제8늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 08_여덟째갈비뼈(제8늑골)/Rib 08_여덟째갈비뼈(제8늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3347)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_09",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 09",
+   "ko": "아홉째갈비뼈",
+   "ko_old": "제9늑골",
+   "display": "Rib 09_아홉째갈비뼈(제9늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8364"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 09_아홉째갈비뼈(제9늑골)/Rib 09_아홉째갈비뼈(제9늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 09_아홉째갈비뼈(제9늑골)/Rib 09_아홉째갈비뼈(제9늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 09_아홉째갈비뼈(제9늑골)/Rib 09_아홉째갈비뼈(제9늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 09_아홉째갈비뼈(제9늑골)/Rib 09_아홉째갈비뼈(제9늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 09_아홉째갈비뼈(제9늑골)/Rib 09_아홉째갈비뼈(제9늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3348)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_10",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 10",
+   "ko": "열째갈비뼈",
+   "ko_old": "제10늑골",
+   "display": "Rib 10_열째갈비뼈(제10늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8445"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 10_열째갈비뼈(제10늑골)/Rib 10_열째갈비뼈(제10늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 10_열째갈비뼈(제10늑골)/Rib 10_열째갈비뼈(제10늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 10_열째갈비뼈(제10늑골)/Rib 10_열째갈비뼈(제10늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 10_열째갈비뼈(제10늑골)/Rib 10_열째갈비뼈(제10늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 10_열째갈비뼈(제10늑골)/Rib 10_열째갈비뼈(제10늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3330)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_11",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 11",
+   "ko": "열한째갈비뼈",
+   "ko_old": "제11늑골",
+   "display": "Rib 11_열한째갈비뼈(제11늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8531"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 11_열한째갈비뼈(제11늑골)/Rib 11_열한째갈비뼈(제11늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 11_열한째갈비뼈(제11늑골)/Rib 11_열한째갈비뼈(제11늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 11_열한째갈비뼈(제11늑골)/Rib 11_열한째갈비뼈(제11늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 11_열한째갈비뼈(제11늑골)/Rib 11_열한째갈비뼈(제11늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 11_열한째갈비뼈(제11늑골)/Rib 11_열한째갈비뼈(제11늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3331)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "rib_12",
+  "category": "bone",
+  "region": "03_가슴",
+  "name": {
+   "en": "Rib 12",
+   "ko": "열두째갈비뼈",
+   "ko_old": "제12늑골",
+   "display": "Rib 12_열두째갈비뼈(제12늑골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA8533"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/03_가슴/Rib 12_열두째갈비뼈(제12늑골)/Rib 12_열두째갈비뼈(제12늑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/03_가슴/Rib 12_열두째갈비뼈(제12늑골)/Rib 12_열두째갈비뼈(제12늑골)_right_lateral.png",
+   "posterior": "01_뼈/2D/03_가슴/Rib 12_열두째갈비뼈(제12늑골)/Rib 12_열두째갈비뼈(제12늑골)_right_posterior.png",
+   "superior": "01_뼈/2D/03_가슴/Rib 12_열두째갈비뼈(제12늑골)/Rib 12_열두째갈비뼈(제12늑골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/03_가슴/Rib 12_열두째갈비뼈(제12늑골)/Rib 12_열두째갈비뼈(제12늑골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3332)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "clavicle",
+  "category": "bone",
+  "region": "04_팔",
+  "name": {
+   "en": "Clavicle",
+   "ko": "빗장뼈",
+   "ko_old": "쇄골",
+   "display": "Clavicle_빗장뼈(쇄골)"
+  },
+  "fma_id": "FMA13321",
+  "side": "right",
+  "fma_id_side": [
+   "FMA13322"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right_anterior.png",
+   "inferior": "01_뼈/2D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right_inferior.png",
+   "posterior": "01_뼈/2D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right_posterior.png",
+   "superior": "01_뼈/2D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right.glb",
+   "obj_original": [
+    "01_뼈/3D/04_팔/Clavicle_빗장뼈(쇄골)/Clavicle_빗장뼈(쇄골)_right_원본.obj"
+   ]
+  },
+  "landmarks": [
+   {
+    "en": "Lateral third of clavicle",
+    "ko": "빗장뼈 가쪽 1/3",
+    "ko_old": "쇄골 외측 1/3",
+    "display": "Lateral third of clavicle_빗장뼈 가쪽 1/3(쇄골 외측 1/3)"
+   }
+  ],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3362)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "scapula",
+  "category": "bone",
+  "region": "04_팔",
+  "name": {
+   "en": "Scapula",
+   "ko": "어깨뼈",
+   "ko_old": "견갑골",
+   "display": "Scapula_어깨뼈(견갑골)"
+  },
+  "fma_id": "FMA13394",
+  "side": "right",
+  "fma_id_side": [
+   "FMA13395"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right_anterior.png",
+   "lateral": "01_뼈/2D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right_lateral.png",
+   "medial": "01_뼈/2D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right_medial.png",
+   "posterior": "01_뼈/2D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right.glb",
+   "obj_original": [
+    "01_뼈/3D/04_팔/Scapula_어깨뼈(견갑골)/Scapula_어깨뼈(견갑골)_right_원본.obj"
+   ]
+  },
+  "landmarks": [
+   {
+    "en": "Supraspinous fossa of scapula",
+    "ko": "어깨뼈 가시위오목",
+    "ko_old": "극상와",
+    "display": "Supraspinous fossa of scapula_어깨뼈 가시위오목(극상와)"
+   },
+   {
+    "en": "Infraspinous fossa of scapula",
+    "ko": "어깨뼈 가시아래오목",
+    "ko_old": "극하와",
+    "display": "Infraspinous fossa of scapula_어깨뼈 가시아래오목(극하와)"
+   },
+   {
+    "en": "Subscapular fossa of scapula",
+    "ko": "어깨뼈밑오목",
+    "ko_old": "견갑하와",
+    "display": "Subscapular fossa of scapula_어깨뼈밑오목(견갑하와)"
+   },
+   {
+    "en": "Lateral border of scapula",
+    "ko": "어깨뼈 가쪽모서리",
+    "ko_old": "외측연",
+    "display": "Lateral border of scapula_어깨뼈 가쪽모서리(외측연)"
+   },
+   {
+    "en": "Acromion",
+    "ko": "어깨뼈봉우리",
+    "ko_old": "견봉",
+    "display": "Acromion_어깨뼈봉우리(견봉)"
+   },
+   {
+    "en": "Spine of scapula",
+    "ko": "어깨뼈가시",
+    "ko_old": "견갑극",
+    "display": "Spine of scapula_어깨뼈가시(견갑극)"
+   },
+   {
+    "en": "Coracoid process",
+    "ko": "부리돌기",
+    "ko_old": "오훼돌기",
+    "display": "Coracoid process_부리돌기(오훼돌기)"
+   },
+   {
+    "en": "Supraglenoid tubercle",
+    "ko": "오목위결절",
+    "ko_old": "관절상결절",
+    "display": "Supraglenoid tubercle_오목위결절(관절상결절)"
+   }
+  ],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3384)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "humerus",
+  "category": "bone",
+  "region": "04_팔",
+  "name": {
+   "en": "Humerus",
+   "ko": "위팔뼈",
+   "ko_old": "상완골",
+   "display": "Humerus_위팔뼈(상완골)"
+  },
+  "fma_id": "FMA13303",
+  "side": "right",
+  "fma_id_side": [
+   "FMA23130"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right_anterior.png",
+   "lateral": "01_뼈/2D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right_lateral.png",
+   "medial": "01_뼈/2D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right_medial.png",
+   "posterior": "01_뼈/2D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right.glb",
+   "obj_original": [
+    "01_뼈/3D/04_팔/Humerus_위팔뼈(상완골)/Humerus_위팔뼈(상완골)_right_원본.obj"
+   ]
+  },
+  "landmarks": [
+   {
+    "en": "Greater tubercle of humerus",
+    "ko": "위팔뼈 큰결절",
+    "ko_old": "대결절",
+    "display": "Greater tubercle of humerus_위팔뼈 큰결절(대결절)"
+   },
+   {
+    "en": "Lesser tubercle of humerus",
+    "ko": "위팔뼈 작은결절",
+    "ko_old": "소결절",
+    "display": "Lesser tubercle of humerus_위팔뼈 작은결절(소결절)"
+   },
+   {
+    "en": "Deltoid tuberosity of humerus",
+    "ko": "위팔뼈 세모근거친면",
+    "ko_old": "삼각근조면",
+    "display": "Deltoid tuberosity of humerus_위팔뼈 세모근거친면(삼각근조면)"
+   }
+  ],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3368)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "radius",
+  "category": "bone",
+  "region": "04_팔",
+  "name": {
+   "en": "Radius",
+   "ko": "노뼈",
+   "ko_old": "요골",
+   "display": "Radius_노뼈(요골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA23464"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/04_팔/Radius_노뼈(요골)/Radius_노뼈(요골)_right_anterior.png",
+   "lateral": "01_뼈/2D/04_팔/Radius_노뼈(요골)/Radius_노뼈(요골)_right_lateral.png",
+   "medial": "01_뼈/2D/04_팔/Radius_노뼈(요골)/Radius_노뼈(요골)_right_medial.png",
+   "posterior": "01_뼈/2D/04_팔/Radius_노뼈(요골)/Radius_노뼈(요골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/04_팔/Radius_노뼈(요골)/Radius_노뼈(요골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3349)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "ulna",
+  "category": "bone",
+  "region": "04_팔",
+  "name": {
+   "en": "Ulna",
+   "ko": "자뼈",
+   "ko_old": "척골",
+   "display": "Ulna_자뼈(척골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA23467"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/04_팔/Ulna_자뼈(척골)/Ulna_자뼈(척골)_right_anterior.png",
+   "lateral": "01_뼈/2D/04_팔/Ulna_자뼈(척골)/Ulna_자뼈(척골)_right_lateral.png",
+   "medial": "01_뼈/2D/04_팔/Ulna_자뼈(척골)/Ulna_자뼈(척골)_right_medial.png",
+   "posterior": "01_뼈/2D/04_팔/Ulna_자뼈(척골)/Ulna_자뼈(척골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/04_팔/Ulna_자뼈(척골)/Ulna_자뼈(척골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3391)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "scaphoid",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Scaphoid",
+   "ko": "손배뼈",
+   "ko_old": "주상골",
+   "display": "Scaphoid_손배뼈(주상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24435"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Scaphoid_손배뼈(주상골)/Scaphoid_손배뼈(주상골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Scaphoid_손배뼈(주상골)/Scaphoid_손배뼈(주상골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Scaphoid_손배뼈(주상골)/Scaphoid_손배뼈(주상골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Scaphoid_손배뼈(주상골)/Scaphoid_손배뼈(주상골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Scaphoid_손배뼈(주상골)/Scaphoid_손배뼈(주상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3383)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "lunate",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Lunate",
+   "ko": "반달뼈",
+   "ko_old": "월상골",
+   "display": "Lunate_반달뼈(월상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24437"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Lunate_반달뼈(월상골)/Lunate_반달뼈(월상골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Lunate_반달뼈(월상골)/Lunate_반달뼈(월상골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Lunate_반달뼈(월상골)/Lunate_반달뼈(월상골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Lunate_반달뼈(월상골)/Lunate_반달뼈(월상골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Lunate_반달뼈(월상골)/Lunate_반달뼈(월상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3374)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "triquetral",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Triquetral",
+   "ko": "세모뼈",
+   "ko_old": "삼각골",
+   "display": "Triquetral_세모뼈(삼각골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24439"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Triquetral_세모뼈(삼각골)/Triquetral_세모뼈(삼각골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Triquetral_세모뼈(삼각골)/Triquetral_세모뼈(삼각골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Triquetral_세모뼈(삼각골)/Triquetral_세모뼈(삼각골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Triquetral_세모뼈(삼각골)/Triquetral_세모뼈(삼각골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Triquetral_세모뼈(삼각골)/Triquetral_세모뼈(삼각골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3390)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "pisiform",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Pisiform",
+   "ko": "콩알뼈",
+   "ko_old": "두상골",
+   "display": "Pisiform_콩알뼈(두상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24441"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Pisiform_콩알뼈(두상골)/Pisiform_콩알뼈(두상골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Pisiform_콩알뼈(두상골)/Pisiform_콩알뼈(두상골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Pisiform_콩알뼈(두상골)/Pisiform_콩알뼈(두상골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Pisiform_콩알뼈(두상골)/Pisiform_콩알뼈(두상골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Pisiform_콩알뼈(두상골)/Pisiform_콩알뼈(두상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3382)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "trapezium",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Trapezium",
+   "ko": "큰마름뼈",
+   "ko_old": "대능형골",
+   "display": "Trapezium_큰마름뼈(대능형골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24443"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Trapezium_큰마름뼈(대능형골)/Trapezium_큰마름뼈(대능형골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Trapezium_큰마름뼈(대능형골)/Trapezium_큰마름뼈(대능형골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Trapezium_큰마름뼈(대능형골)/Trapezium_큰마름뼈(대능형골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Trapezium_큰마름뼈(대능형골)/Trapezium_큰마름뼈(대능형골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Trapezium_큰마름뼈(대능형골)/Trapezium_큰마름뼈(대능형골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3388)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "trapezoid",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Trapezoid",
+   "ko": "작은마름뼈",
+   "ko_old": "소능형골",
+   "display": "Trapezoid_작은마름뼈(소능형골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA23725"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Trapezoid_작은마름뼈(소능형골)/Trapezoid_작은마름뼈(소능형골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Trapezoid_작은마름뼈(소능형골)/Trapezoid_작은마름뼈(소능형골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Trapezoid_작은마름뼈(소능형골)/Trapezoid_작은마름뼈(소능형골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Trapezoid_작은마름뼈(소능형골)/Trapezoid_작은마름뼈(소능형골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Trapezoid_작은마름뼈(소능형골)/Trapezoid_작은마름뼈(소능형골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3389)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "capitate",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Capitate",
+   "ko": "알머리뼈",
+   "ko_old": "유두골",
+   "display": "Capitate_알머리뼈(유두골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24446"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Capitate_알머리뼈(유두골)/Capitate_알머리뼈(유두골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Capitate_알머리뼈(유두골)/Capitate_알머리뼈(유두골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Capitate_알머리뼈(유두골)/Capitate_알머리뼈(유두골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Capitate_알머리뼈(유두골)/Capitate_알머리뼈(유두골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Capitate_알머리뼈(유두골)/Capitate_알머리뼈(유두골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3361)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "hamate",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Hamate",
+   "ko": "갈고리뼈",
+   "ko_old": "유구골",
+   "display": "Hamate_갈고리뼈(유구골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24448"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Hamate_갈고리뼈(유구골)/Hamate_갈고리뼈(유구골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Hamate_갈고리뼈(유구골)/Hamate_갈고리뼈(유구골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Hamate_갈고리뼈(유구골)/Hamate_갈고리뼈(유구골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Hamate_갈고리뼈(유구골)/Hamate_갈고리뼈(유구골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Hamate_갈고리뼈(유구골)/Hamate_갈고리뼈(유구골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3367)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metacarpal_1",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Metacarpal 1",
+   "ko": "첫째손허리뼈",
+   "ko_old": "제1중수골",
+   "display": "Metacarpal 1_첫째손허리뼈(제1중수골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24464"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Metacarpal 1_첫째손허리뼈(제1중수골)/Metacarpal 1_첫째손허리뼈(제1중수골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Metacarpal 1_첫째손허리뼈(제1중수골)/Metacarpal 1_첫째손허리뼈(제1중수골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Metacarpal 1_첫째손허리뼈(제1중수골)/Metacarpal 1_첫째손허리뼈(제1중수골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Metacarpal 1_첫째손허리뼈(제1중수골)/Metacarpal 1_첫째손허리뼈(제1중수골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Metacarpal 1_첫째손허리뼈(제1중수골)/Metacarpal 1_첫째손허리뼈(제1중수골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3350)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metacarpal_2",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Metacarpal 2",
+   "ko": "둘째손허리뼈",
+   "ko_old": "제2중수골",
+   "display": "Metacarpal 2_둘째손허리뼈(제2중수골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24466"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Metacarpal 2_둘째손허리뼈(제2중수골)/Metacarpal 2_둘째손허리뼈(제2중수골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Metacarpal 2_둘째손허리뼈(제2중수골)/Metacarpal 2_둘째손허리뼈(제2중수골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Metacarpal 2_둘째손허리뼈(제2중수골)/Metacarpal 2_둘째손허리뼈(제2중수골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Metacarpal 2_둘째손허리뼈(제2중수골)/Metacarpal 2_둘째손허리뼈(제2중수골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Metacarpal 2_둘째손허리뼈(제2중수골)/Metacarpal 2_둘째손허리뼈(제2중수골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3352)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metacarpal_3",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Metacarpal 3",
+   "ko": "셋째손허리뼈",
+   "ko_old": "제3중수골",
+   "display": "Metacarpal 3_셋째손허리뼈(제3중수골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24468"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Metacarpal 3_셋째손허리뼈(제3중수골)/Metacarpal 3_셋째손허리뼈(제3중수골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Metacarpal 3_셋째손허리뼈(제3중수골)/Metacarpal 3_셋째손허리뼈(제3중수골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Metacarpal 3_셋째손허리뼈(제3중수골)/Metacarpal 3_셋째손허리뼈(제3중수골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Metacarpal 3_셋째손허리뼈(제3중수골)/Metacarpal 3_셋째손허리뼈(제3중수골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Metacarpal 3_셋째손허리뼈(제3중수골)/Metacarpal 3_셋째손허리뼈(제3중수골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3354)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metacarpal_4",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Metacarpal 4",
+   "ko": "넷째손허리뼈",
+   "ko_old": "제4중수골",
+   "display": "Metacarpal 4_넷째손허리뼈(제4중수골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24470"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Metacarpal 4_넷째손허리뼈(제4중수골)/Metacarpal 4_넷째손허리뼈(제4중수골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Metacarpal 4_넷째손허리뼈(제4중수골)/Metacarpal 4_넷째손허리뼈(제4중수골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Metacarpal 4_넷째손허리뼈(제4중수골)/Metacarpal 4_넷째손허리뼈(제4중수골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Metacarpal 4_넷째손허리뼈(제4중수골)/Metacarpal 4_넷째손허리뼈(제4중수골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Metacarpal 4_넷째손허리뼈(제4중수골)/Metacarpal 4_넷째손허리뼈(제4중수골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3356)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metacarpal_5",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Metacarpal 5",
+   "ko": "다섯째손허리뼈",
+   "ko_old": "제5중수골",
+   "display": "Metacarpal 5_다섯째손허리뼈(제5중수골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24472"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Metacarpal 5_다섯째손허리뼈(제5중수골)/Metacarpal 5_다섯째손허리뼈(제5중수골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Metacarpal 5_다섯째손허리뼈(제5중수골)/Metacarpal 5_다섯째손허리뼈(제5중수골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Metacarpal 5_다섯째손허리뼈(제5중수골)/Metacarpal 5_다섯째손허리뼈(제5중수골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Metacarpal 5_다섯째손허리뼈(제5중수골)/Metacarpal 5_다섯째손허리뼈(제5중수골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Metacarpal 5_다섯째손허리뼈(제5중수골)/Metacarpal 5_다섯째손허리뼈(제5중수골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3358)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_thumb",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Proximal phalanx of thumb",
+   "ko": "엄지손가락 첫마디뼈",
+   "ko_old": "제1수지 기절골",
+   "display": "Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24450"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)/Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3327)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_thumb",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Distal phalanx of thumb",
+   "ko": "엄지손가락 끝마디뼈",
+   "ko_old": "제1수지 말절골",
+   "display": "Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24459"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)/Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3198)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_index_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Proximal phalanx of index finger",
+   "ko": "집게손가락 첫마디뼈",
+   "ko_old": "제2수지 기절골",
+   "display": "Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24451"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)/Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3322)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_index_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Middle phalanx of index finger",
+   "ko": "집게손가락 중간마디뼈",
+   "ko_old": "제2수지 중절골",
+   "display": "Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24455"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)/Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3303)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_index_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Distal phalanx of index finger",
+   "ko": "집게손가락 끝마디뼈",
+   "ko_old": "제2수지 말절골",
+   "display": "Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24460"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)/Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3193)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_middle_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Proximal phalanx of middle finger",
+   "ko": "가운데손가락 첫마디뼈",
+   "ko_old": "제3수지 기절골",
+   "display": "Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24452"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)/Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3325)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_middle_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Middle phalanx of middle finger",
+   "ko": "가운데손가락 중간마디뼈",
+   "ko_old": "제3수지 중절골",
+   "display": "Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24456"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)/Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3306)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_middle_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Distal phalanx of middle finger",
+   "ko": "가운데손가락 끝마디뼈",
+   "ko_old": "제3수지 말절골",
+   "display": "Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24461"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)/Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3196)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_ring_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Proximal phalanx of ring finger",
+   "ko": "반지손가락 첫마디뼈",
+   "ko_old": "제4수지 기절골",
+   "display": "Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24453"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)/Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3326)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_ring_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Middle phalanx of ring finger",
+   "ko": "반지손가락 중간마디뼈",
+   "ko_old": "제4수지 중절골",
+   "display": "Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24457"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)/Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3292)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_ring_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Distal phalanx of ring finger",
+   "ko": "반지손가락 끝마디뼈",
+   "ko_old": "제4수지 말절골",
+   "display": "Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24462"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)/Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3197)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_little_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Proximal phalanx of little finger",
+   "ko": "새끼손가락 첫마디뼈",
+   "ko_old": "제5수지 기절골",
+   "display": "Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24454"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)/Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3323)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_little_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Middle phalanx of little finger",
+   "ko": "새끼손가락 중간마디뼈",
+   "ko_old": "제5수지 중절골",
+   "display": "Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24458"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)/Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3304)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_little_finger",
+  "category": "bone",
+  "region": "05_손",
+  "name": {
+   "en": "Distal phalanx of little finger",
+   "ko": "새끼손가락 끝마디뼈",
+   "ko_old": "제5수지 말절골",
+   "display": "Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24463"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/05_손/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)_right_anterior.png",
+   "lateral": "01_뼈/2D/05_손/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/05_손/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)_right_medial.png",
+   "posterior": "01_뼈/2D/05_손/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/05_손/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)/Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3194)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "hip_bone",
+  "category": "bone",
+  "region": "06_다리",
+  "name": {
+   "en": "Hip bone",
+   "ko": "볼기뼈",
+   "ko_old": "관골",
+   "display": "Hip bone_볼기뼈(관골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA16586"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/06_다리/Hip bone_볼기뼈(관골)/Hip bone_볼기뼈(관골)_right_anterior.png",
+   "lateral": "01_뼈/2D/06_다리/Hip bone_볼기뼈(관골)/Hip bone_볼기뼈(관골)_right_lateral.png",
+   "medial": "01_뼈/2D/06_다리/Hip bone_볼기뼈(관골)/Hip bone_볼기뼈(관골)_right_medial.png",
+   "posterior": "01_뼈/2D/06_다리/Hip bone_볼기뼈(관골)/Hip bone_볼기뼈(관골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/06_다리/Hip bone_볼기뼈(관골)/Hip bone_볼기뼈(관골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3152)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "femur",
+  "category": "bone",
+  "region": "06_다리",
+  "name": {
+   "en": "Femur",
+   "ko": "넙다리뼈",
+   "ko_old": "대퇴골",
+   "display": "Femur_넙다리뼈(대퇴골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24474"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/06_다리/Femur_넙다리뼈(대퇴골)/Femur_넙다리뼈(대퇴골)_right_anterior.png",
+   "lateral": "01_뼈/2D/06_다리/Femur_넙다리뼈(대퇴골)/Femur_넙다리뼈(대퇴골)_right_lateral.png",
+   "medial": "01_뼈/2D/06_다리/Femur_넙다리뼈(대퇴골)/Femur_넙다리뼈(대퇴골)_right_medial.png",
+   "posterior": "01_뼈/2D/06_다리/Femur_넙다리뼈(대퇴골)/Femur_넙다리뼈(대퇴골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/06_다리/Femur_넙다리뼈(대퇴골)/Femur_넙다리뼈(대퇴골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3365)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "patella",
+  "category": "bone",
+  "region": "06_다리",
+  "name": {
+   "en": "Patella",
+   "ko": "무릎뼈",
+   "ko_old": "슬개골",
+   "display": "Patella_무릎뼈(슬개골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24486"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/06_다리/Patella_무릎뼈(슬개골)/Patella_무릎뼈(슬개골)_right_anterior.png",
+   "lateral": "01_뼈/2D/06_다리/Patella_무릎뼈(슬개골)/Patella_무릎뼈(슬개골)_right_lateral.png",
+   "medial": "01_뼈/2D/06_다리/Patella_무릎뼈(슬개골)/Patella_무릎뼈(슬개골)_right_medial.png",
+   "posterior": "01_뼈/2D/06_다리/Patella_무릎뼈(슬개골)/Patella_무릎뼈(슬개골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/06_다리/Patella_무릎뼈(슬개골)/Patella_무릎뼈(슬개골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3381)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "tibia",
+  "category": "bone",
+  "region": "06_다리",
+  "name": {
+   "en": "Tibia",
+   "ko": "정강뼈",
+   "ko_old": "경골",
+   "display": "Tibia_정강뼈(경골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24477"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/06_다리/Tibia_정강뼈(경골)/Tibia_정강뼈(경골)_right_anterior.png",
+   "lateral": "01_뼈/2D/06_다리/Tibia_정강뼈(경골)/Tibia_정강뼈(경골)_right_lateral.png",
+   "medial": "01_뼈/2D/06_다리/Tibia_정강뼈(경골)/Tibia_정강뼈(경골)_right_medial.png",
+   "posterior": "01_뼈/2D/06_다리/Tibia_정강뼈(경골)/Tibia_정강뼈(경골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/06_다리/Tibia_정강뼈(경골)/Tibia_정강뼈(경골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3387)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "fibula",
+  "category": "bone",
+  "region": "06_다리",
+  "name": {
+   "en": "Fibula",
+   "ko": "종아리뼈",
+   "ko_old": "비골",
+   "display": "Fibula_종아리뼈(비골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24480"
+  ],
+  "images_2d": {
+   "anterior": "01_뼈/2D/06_다리/Fibula_종아리뼈(비골)/Fibula_종아리뼈(비골)_right_anterior.png",
+   "lateral": "01_뼈/2D/06_다리/Fibula_종아리뼈(비골)/Fibula_종아리뼈(비골)_right_lateral.png",
+   "medial": "01_뼈/2D/06_다리/Fibula_종아리뼈(비골)/Fibula_종아리뼈(비골)_right_medial.png",
+   "posterior": "01_뼈/2D/06_다리/Fibula_종아리뼈(비골)/Fibula_종아리뼈(비골)_right_posterior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/06_다리/Fibula_종아리뼈(비골)/Fibula_종아리뼈(비골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3366)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "talus",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Talus",
+   "ko": "목말뼈",
+   "ko_old": "거골",
+   "display": "Talus_목말뼈(거골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24482"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Talus_목말뼈(거골)/Talus_목말뼈(거골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Talus_목말뼈(거골)/Talus_목말뼈(거골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Talus_목말뼈(거골)/Talus_목말뼈(거골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Talus_목말뼈(거골)/Talus_목말뼈(거골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Talus_목말뼈(거골)/Talus_목말뼈(거골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3385)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "calcaneus",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Calcaneus",
+   "ko": "발꿈치뼈",
+   "ko_old": "종골",
+   "display": "Calcaneus_발꿈치뼈(종골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24497"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Calcaneus_발꿈치뼈(종골)/Calcaneus_발꿈치뼈(종골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Calcaneus_발꿈치뼈(종골)/Calcaneus_발꿈치뼈(종골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Calcaneus_발꿈치뼈(종골)/Calcaneus_발꿈치뼈(종골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Calcaneus_발꿈치뼈(종골)/Calcaneus_발꿈치뼈(종골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Calcaneus_발꿈치뼈(종골)/Calcaneus_발꿈치뼈(종골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3360)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "navicular",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Navicular",
+   "ko": "발배뼈",
+   "ko_old": "족주상골",
+   "display": "Navicular_발배뼈(족주상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24500"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Navicular_발배뼈(족주상골)/Navicular_발배뼈(족주상골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Navicular_발배뼈(족주상골)/Navicular_발배뼈(족주상골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Navicular_발배뼈(족주상골)/Navicular_발배뼈(족주상골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Navicular_발배뼈(족주상골)/Navicular_발배뼈(족주상골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Navicular_발배뼈(족주상골)/Navicular_발배뼈(족주상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3308)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "cuboid",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Cuboid",
+   "ko": "입방뼈",
+   "ko_old": "입방골",
+   "display": "Cuboid_입방뼈(입방골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24528"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Cuboid_입방뼈(입방골)/Cuboid_입방뼈(입방골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Cuboid_입방뼈(입방골)/Cuboid_입방뼈(입방골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Cuboid_입방뼈(입방골)/Cuboid_입방뼈(입방골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Cuboid_입방뼈(입방골)/Cuboid_입방뼈(입방골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Cuboid_입방뼈(입방골)/Cuboid_입방뼈(입방골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3364)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "medial_cuneiform",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Medial cuneiform",
+   "ko": "안쪽쐐기뼈",
+   "ko_old": "내측설상골",
+   "display": "Medial cuneiform_안쪽쐐기뼈(내측설상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24521"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Medial cuneiform_안쪽쐐기뼈(내측설상골)/Medial cuneiform_안쪽쐐기뼈(내측설상골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Medial cuneiform_안쪽쐐기뼈(내측설상골)/Medial cuneiform_안쪽쐐기뼈(내측설상골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Medial cuneiform_안쪽쐐기뼈(내측설상골)/Medial cuneiform_안쪽쐐기뼈(내측설상골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Medial cuneiform_안쪽쐐기뼈(내측설상골)/Medial cuneiform_안쪽쐐기뼈(내측설상골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Medial cuneiform_안쪽쐐기뼈(내측설상골)/Medial cuneiform_안쪽쐐기뼈(내측설상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3377)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "intermediate_cuneiform",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Intermediate cuneiform",
+   "ko": "중간쐐기뼈",
+   "ko_old": "중간설상골",
+   "display": "Intermediate cuneiform_중간쐐기뼈(중간설상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24523"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Intermediate cuneiform_중간쐐기뼈(중간설상골)/Intermediate cuneiform_중간쐐기뼈(중간설상골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Intermediate cuneiform_중간쐐기뼈(중간설상골)/Intermediate cuneiform_중간쐐기뼈(중간설상골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Intermediate cuneiform_중간쐐기뼈(중간설상골)/Intermediate cuneiform_중간쐐기뼈(중간설상골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Intermediate cuneiform_중간쐐기뼈(중간설상골)/Intermediate cuneiform_중간쐐기뼈(중간설상골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Intermediate cuneiform_중간쐐기뼈(중간설상골)/Intermediate cuneiform_중간쐐기뼈(중간설상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3370)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "lateral_cuneiform",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Lateral cuneiform",
+   "ko": "가쪽쐐기뼈",
+   "ko_old": "외측설상골",
+   "display": "Lateral cuneiform_가쪽쐐기뼈(외측설상골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24525"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Lateral cuneiform_가쪽쐐기뼈(외측설상골)/Lateral cuneiform_가쪽쐐기뼈(외측설상골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Lateral cuneiform_가쪽쐐기뼈(외측설상골)/Lateral cuneiform_가쪽쐐기뼈(외측설상골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Lateral cuneiform_가쪽쐐기뼈(외측설상골)/Lateral cuneiform_가쪽쐐기뼈(외측설상골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Lateral cuneiform_가쪽쐐기뼈(외측설상골)/Lateral cuneiform_가쪽쐐기뼈(외측설상골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Lateral cuneiform_가쪽쐐기뼈(외측설상골)/Lateral cuneiform_가쪽쐐기뼈(외측설상골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3373)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "sesamoid_bones_of_foot",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Sesamoid bones of foot",
+   "ko": "발종자뼈",
+   "ko_old": "족종자골",
+   "display": "Sesamoid bones of foot_발종자뼈(족종자골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA45097",
+   "FMA45097"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Sesamoid bones of foot_발종자뼈(족종자골)/Sesamoid bones of foot_발종자뼈(족종자골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Sesamoid bones of foot_발종자뼈(족종자골)/Sesamoid bones of foot_발종자뼈(족종자골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Sesamoid bones of foot_발종자뼈(족종자골)/Sesamoid bones of foot_발종자뼈(족종자골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Sesamoid bones of foot_발종자뼈(족종자골)/Sesamoid bones of foot_발종자뼈(족종자골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Sesamoid bones of foot_발종자뼈(족종자골)/Sesamoid bones of foot_발종자뼈(족종자골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3376, FJ3372)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metatarsal_1",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Metatarsal 1",
+   "ko": "첫째발허리뼈",
+   "ko_old": "제1중족골",
+   "display": "Metatarsal 1_첫째발허리뼈(제1중족골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24507"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Metatarsal 1_첫째발허리뼈(제1중족골)/Metatarsal 1_첫째발허리뼈(제1중족골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Metatarsal 1_첫째발허리뼈(제1중족골)/Metatarsal 1_첫째발허리뼈(제1중족골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Metatarsal 1_첫째발허리뼈(제1중족골)/Metatarsal 1_첫째발허리뼈(제1중족골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Metatarsal 1_첫째발허리뼈(제1중족골)/Metatarsal 1_첫째발허리뼈(제1중족골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Metatarsal 1_첫째발허리뼈(제1중족골)/Metatarsal 1_첫째발허리뼈(제1중족골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3351)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metatarsal_2",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Metatarsal 2",
+   "ko": "둘째발허리뼈",
+   "ko_old": "제2중족골",
+   "display": "Metatarsal 2_둘째발허리뼈(제2중족골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24509"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Metatarsal 2_둘째발허리뼈(제2중족골)/Metatarsal 2_둘째발허리뼈(제2중족골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Metatarsal 2_둘째발허리뼈(제2중족골)/Metatarsal 2_둘째발허리뼈(제2중족골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Metatarsal 2_둘째발허리뼈(제2중족골)/Metatarsal 2_둘째발허리뼈(제2중족골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Metatarsal 2_둘째발허리뼈(제2중족골)/Metatarsal 2_둘째발허리뼈(제2중족골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Metatarsal 2_둘째발허리뼈(제2중족골)/Metatarsal 2_둘째발허리뼈(제2중족골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3353)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metatarsal_3",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Metatarsal 3",
+   "ko": "셋째발허리뼈",
+   "ko_old": "제3중족골",
+   "display": "Metatarsal 3_셋째발허리뼈(제3중족골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24511"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Metatarsal 3_셋째발허리뼈(제3중족골)/Metatarsal 3_셋째발허리뼈(제3중족골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Metatarsal 3_셋째발허리뼈(제3중족골)/Metatarsal 3_셋째발허리뼈(제3중족골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Metatarsal 3_셋째발허리뼈(제3중족골)/Metatarsal 3_셋째발허리뼈(제3중족골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Metatarsal 3_셋째발허리뼈(제3중족골)/Metatarsal 3_셋째발허리뼈(제3중족골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Metatarsal 3_셋째발허리뼈(제3중족골)/Metatarsal 3_셋째발허리뼈(제3중족골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3355)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metatarsal_4",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Metatarsal 4",
+   "ko": "넷째발허리뼈",
+   "ko_old": "제4중족골",
+   "display": "Metatarsal 4_넷째발허리뼈(제4중족골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24513"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Metatarsal 4_넷째발허리뼈(제4중족골)/Metatarsal 4_넷째발허리뼈(제4중족골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Metatarsal 4_넷째발허리뼈(제4중족골)/Metatarsal 4_넷째발허리뼈(제4중족골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Metatarsal 4_넷째발허리뼈(제4중족골)/Metatarsal 4_넷째발허리뼈(제4중족골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Metatarsal 4_넷째발허리뼈(제4중족골)/Metatarsal 4_넷째발허리뼈(제4중족골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Metatarsal 4_넷째발허리뼈(제4중족골)/Metatarsal 4_넷째발허리뼈(제4중족골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3357)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "metatarsal_5",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Metatarsal 5",
+   "ko": "다섯째발허리뼈",
+   "ko_old": "제5중족골",
+   "display": "Metatarsal 5_다섯째발허리뼈(제5중족골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA24515"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Metatarsal 5_다섯째발허리뼈(제5중족골)/Metatarsal 5_다섯째발허리뼈(제5중족골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Metatarsal 5_다섯째발허리뼈(제5중족골)/Metatarsal 5_다섯째발허리뼈(제5중족골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Metatarsal 5_다섯째발허리뼈(제5중족골)/Metatarsal 5_다섯째발허리뼈(제5중족골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Metatarsal 5_다섯째발허리뼈(제5중족골)/Metatarsal 5_다섯째발허리뼈(제5중족골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Metatarsal 5_다섯째발허리뼈(제5중족골)/Metatarsal 5_다섯째발허리뼈(제5중족골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3359)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_big_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Proximal phalanx of big toe",
+   "ko": "엄지발가락 첫마디뼈",
+   "ko_old": "제1족지 기절골",
+   "display": "Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA43253"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)/Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3310)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_big_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Distal phalanx of big toe",
+   "ko": "엄지발가락 끝마디뼈",
+   "ko_old": "제1족지 말절골",
+   "display": "Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32650"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)/Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3192)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_second_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Proximal phalanx of second toe",
+   "ko": "둘째발가락 첫마디뼈",
+   "ko_old": "제2족지 기절골",
+   "display": "Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32634"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)/Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3319)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_second_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Middle phalanx of second toe",
+   "ko": "둘째발가락 중간마디뼈",
+   "ko_old": "제2족지 중절골",
+   "display": "Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32642"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)/Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3300)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_second_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Distal phalanx of second toe",
+   "ko": "둘째발가락 끝마디뼈",
+   "ko_old": "제2족지 말절골",
+   "display": "Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32652"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)/Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3189)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_third_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Proximal phalanx of third toe",
+   "ko": "셋째발가락 첫마디뼈",
+   "ko_old": "제3족지 기절골",
+   "display": "Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32636"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)/Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3320)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_third_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Middle phalanx of third toe",
+   "ko": "셋째발가락 중간마디뼈",
+   "ko_old": "제3족지 중절골",
+   "display": "Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32644"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)/Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3301)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_third_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Distal phalanx of third toe",
+   "ko": "셋째발가락 끝마디뼈",
+   "ko_old": "제3족지 말절골",
+   "display": "Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32654"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)/Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3190)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_fourth_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Proximal phalanx of fourth toe",
+   "ko": "넷째발가락 첫마디뼈",
+   "ko_old": "제4족지 기절골",
+   "display": "Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32638"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)/Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3321)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_fourth_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Middle phalanx of fourth toe",
+   "ko": "넷째발가락 중간마디뼈",
+   "ko_old": "제4족지 중절골",
+   "display": "Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32646"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)/Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3302)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_fourth_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Distal phalanx of fourth toe",
+   "ko": "넷째발가락 끝마디뼈",
+   "ko_old": "제4족지 말절골",
+   "display": "Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32656"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)/Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3191)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "proximal_phalanx_of_little_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Proximal phalanx of little toe",
+   "ko": "새끼발가락 첫마디뼈",
+   "ko_old": "제5족지 기절골",
+   "display": "Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32640"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)/Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3324)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "middle_phalanx_of_little_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Middle phalanx of little toe",
+   "ko": "새끼발가락 중간마디뼈",
+   "ko_old": "제5족지 중절골",
+   "display": "Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA230986"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)/Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3305)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ },
+ {
+  "id": "distal_phalanx_of_little_toe",
+  "category": "bone",
+  "region": "07_발",
+  "name": {
+   "en": "Distal phalanx of little toe",
+   "ko": "새끼발가락 끝마디뼈",
+   "ko_old": "제5족지 말절골",
+   "display": "Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)"
+  },
+  "fma_id": null,
+  "side": "right",
+  "fma_id_side": [
+   "FMA32658"
+  ],
+  "images_2d": {
+   "inferior": "01_뼈/2D/07_발/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)_right_inferior.png",
+   "lateral": "01_뼈/2D/07_발/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)_right_lateral.png",
+   "medial": "01_뼈/2D/07_발/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)_right_medial.png",
+   "superior": "01_뼈/2D/07_발/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)_right_superior.png"
+  },
+  "model_3d": {
+   "glb": "01_뼈/3D/07_발/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)/Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)_right.glb",
+   "obj_original": []
+  },
+  "landmarks": [],
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ3195)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "expert_reviewed": false
+ }
+]

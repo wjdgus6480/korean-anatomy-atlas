@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>전신 해부학 지도</title>
+<meta name="claude:search" content="전신 3D 해부학 지도. 뼈, 근육, 신경, 뇌, 혈관, 내장기관, 감각기관, 연골, 치아를 층별로 켜고 끄며, 구조 하나를 골라 단독으로 보고 기시·정지·작용·신경을 읽는다. 어두운 바탕의 회전 가능한 인체 모형. Interactive 3D human anatomy atlas with layer toggles.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#17191c;--pan:#212428;--pan2:#2b2f34;--line:#3a3f45;--ink:#f3f1ec;--dim:#b3b6b8;--acc:#35d0c6;--accink:#04211f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Pretendard,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+#app{height:100%;display:grid;grid-template-columns:330px minmax(0,1fr)}
+#side{background:var(--pan);display:flex;flex-direction:column;min-height:0;border-inline-end:1px solid var(--line)}
+#side header{padding:16px 16px 10px}
+h1{font-size:21px;line-height:1.2;margin:0 0 12px;font-weight:700}
+#q{width:100%;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px}
+#all{display:flex;gap:8px;margin-top:10px}
+.b{min-height:36px;padding:5px 12px;border-radius:8px;background:var(--pan2);font-size:14px;text-align:center}
+.b:hover{background:var(--line)}
+#tree{overflow-y:auto;flex:1;padding:0 8px 24px}
+.lay{border-top:1px solid var(--line)}
+.lh{display:flex;align-items:center;gap:8px;min-height:50px}
+.lh .nm{flex:1;display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:16px}
+.lh .nm i{flex:none;width:12px;height:12px;border-radius:50%}
+.lh .nm small{font-weight:400;color:var(--dim);font-size:13px}
+.lh .nm::before,.rh .nm::before{content:"";flex:none;width:7px;height:7px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(-45deg);margin-inline:4px 3px}
+[aria-expanded=true].nm::before{transform:rotate(45deg)}
+.only{font-size:13px;color:var(--dim);padding:8px;border-radius:6px}.only:hover{color:var(--ink);background:var(--pan2)}
+.sw{flex:none;width:46px;height:26px;border-radius:13px;background:#555b61;position:relative;margin-inline-end:6px}
+.sw::after{content:"";position:absolute;width:20px;height:20px;border-radius:50%;background:#fff;inset:3px auto auto 3px;transition:transform .15s}
+.sw[aria-checked=true],.sw[aria-checked=mixed]{background:var(--acc)}.sw[aria-checked=true]::after{transform:translateX(20px)}.sw[aria-checked=mixed]::after{transform:translateX(10px)}
+.sw::before{content:"";position:absolute;inset:-9px -5px}
+.rh{display:flex;align-items:center;min-height:40px;padding-inline-start:10px}.rh .nm{flex:1;display:flex;align-items:center;gap:6px;min-height:40px;color:var(--ink);font-size:15px}
+.rh .sw,.it .sw{width:34px;height:20px;border-radius:10px}.rh .sw::after,.it .sw::after{width:14px;height:14px}.rh .sw[aria-checked=true]::after,.it .sw[aria-checked=true]::after{transform:translateX(14px)}.rh .sw[aria-checked=mixed]::after,.it .sw[aria-checked=mixed]::after{transform:translateX(7px)}
+.it{display:flex;align-items:center;padding-inline-start:26px;border-radius:6px}.it:hover{background:var(--pan2)}
+.it .pick{flex:1;padding:6px 6px;min-height:44px;line-height:1.3}.it .pick small{display:block;color:var(--dim);font-size:13px}
+.it.on{background:var(--acc);color:var(--accink)}.it.on .pick small{color:var(--accink)}.it.on .sw{background:#0b5f5a}
+#stage{position:relative;min-height:0;background:radial-gradient(circle at 50% 38%,#3b4046,#1a1c1f 75%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;display:block}canvas:active{cursor:grabbing}
+.bar{position:absolute;display:flex;gap:4px;background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:4px}
+.bar button{min-height:36px;padding:4px 11px;border-radius:7px;font-size:14px;white-space:nowrap}.bar button:hover{background:var(--pan2)}.bar [aria-pressed=true]{background:var(--acc);color:var(--accink);font-weight:700}
+#mode{top:12px;left:12px}#sides{top:12px;right:12px}#views{bottom:12px;left:12px}
+#tip{position:absolute;pointer-events:none;background:#000d;padding:4px 9px;border-radius:6px;font-size:14px;display:none;max-width:260px;z-index:3}
+#info{position:absolute;right:12px;top:66px;bottom:12px;width:330px;background:var(--pan);border:1px solid var(--line);border-radius:12px;overflow-y:auto;padding:16px;display:none}
+#info.open{display:block}
+#info h2{margin:0;font-size:22px;line-height:1.25;padding-inline-end:36px}#info .en{color:var(--dim);margin:2px 0 10px}
+#info h3{font-size:14px;margin:14px 0 2px;color:var(--acc);font-weight:700}#info p,#info ul{margin:0}#info ul{padding-inline-start:18px}#info li small{color:var(--dim)}
+#x{position:absolute;right:8px;top:8px;width:40px;height:40px;text-align:center;font-size:22px;border-radius:8px}#x:hover{background:var(--pan2)}
+.lk{color:var(--acc);text-decoration:underline;text-underline-offset:3px;min-height:28px}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.warn{background:#4a3a12;color:#ffe9b0;border-radius:8px;padding:8px 10px;margin-top:10px!important;font-size:14px}
+.src{color:var(--dim);font-size:13px;margin-top:14px!important;overflow-wrap:anywhere}
+#pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}#pics a{background:#3b4046;border-radius:6px;aspect-ratio:1;display:grid;place-items:center;padding:4px}#pics img{max-width:100%;max-height:100%;object-fit:contain}
+#load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;font-size:17px}
+#cr{padding:8px 16px 10px;font-size:13px;line-height:1.4;color:var(--dim);border-top:1px solid var(--line)}
+@media(max-width:1100px) and (min-width:761px){#app{grid-template-columns:280px minmax(0,1fr)}#sides{top:62px;right:auto;left:12px}#views{bottom:auto;top:112px}#info{top:auto;left:12px;width:auto;height:36%}.b{padding:5px 8px;white-space:nowrap}.lh .nm small{display:none}}
+@media(max-width:760px){#app{grid-template-columns:minmax(0,1fr);grid-template-rows:54% 46%}#stage{order:-1}#side{border:0;border-top:1px solid var(--line)}#side header{padding:10px 12px 6px}h1,#cr{display:none}#tree{padding-bottom:12px}
+.bar{max-width:calc(100% - 16px);overflow-x:auto}.bar button{padding:4px 9px;flex:none}#mode{top:8px;left:8px}#sides{top:60px;left:8px;right:auto}#views{bottom:8px;left:8px}
+#info{position:fixed;inset:54% 0 0 0;width:auto;border-radius:0;border-width:1px 0 0;z-index:4}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="app"><aside id="side"><header><h1>전신 해부학 지도</h1><input id="q" type="search" placeholder="구조 찾기 (한글, 영어, 구용어)" aria-label="구조 찾기"><div id="all"><button class="b" id="on">모두 켜기</button><button class="b" id="off">모두 끄기</button><button class="b" id="rs">처음으로</button></div></header><div id="tree"></div><footer id="cr">BodyParts3D, © The Database Center for Life Science, CC BY 4.0. 색과 위치를 바꾸고 단순화했습니다. 팔다리와 몸통의 신경은 모식 경로입니다.</footer></aside>
+<main id="stage"><canvas id="c" aria-label="3D 인체 모형. 끌어서 돌리고 눌러서 고릅니다."></canvas>
+<div class="bar" id="mode" role="group" aria-label="고른 구조를 보는 방법"></div><div class="bar" id="sides" role="group" aria-label="몸의 좌우"></div><div class="bar" id="views" role="group" aria-label="보는 방향"></div>
+<div id="tip"></div><section id="info" aria-live="polite"></section><div id="load">인체 모형을 불러오는 중입니다</div></main></div>
+<script>const META=/*META*/null,PICS=/*PICS*/false;</script>
+/*DATA*/
+<script>{
+const $=i=>document.getElementById(i),{L,I,G,M,K}=META,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const N=I.length,DEF=G.map(g=>!I[g.p].r.startsWith('여성')),vis=[...DEF],byId={};I.forEach((o,i)=>{byId[o.id]=i;o.g=[]});G.forEach((g,i)=>g.i.forEach(k=>I[k].g.push(i)));
+const own=I.map((o,i)=>o.g.filter(g=>G[g].p===i));L.forEach((l,k)=>{l.g=G.flatMap((g,i)=>I[g.p].l===k?[i]:[])});
+let sel=[],mode='ghost',side='B',dirty=true,pickOK=false,cv=$('c'),gl=cv.getContext('webgl2',{antialias:true,alpha:true,premultipliedAlpha:true,powerPreference:'high-performance'});
+const load=$('load');
+// ---------- 목록 ----------
+const st=a=>{let n=0;for(const g of a)n+=vis[g];return n===0?'false':n===a.length?'true':'mixed'};
+const sw=(k,v,n)=>`<button class="sw" role="switch" data-k="${k}" data-v="${v}" aria-label="${esc(n)} 켜기 또는 끄기"></button>`;
+const row=i=>`<div class="it" data-i="${i}"><button class="pick" data-p="${i}">${esc(I[i].ko)}<small>${esc(I[i].en)}${I[i].old&&I[i].old!==I[i].ko?' · '+esc(I[i].old):''}</small></button>${sw('i',i,I[i].ko)}</div>`;
+const open=new Set();const R=[];L.forEach((l,k)=>{l.r=[];I.forEach((o,i)=>{if(o.l!==k)return;let r=l.r.find(r=>r.n===o.r);if(!r){r={n:o.r,i:[],k:R.length};l.r.push(r);R.push(r)}r.i.push(i)})});R.forEach(r=>r.g=[...new Set(r.i.flatMap(i=>own[i].length?own[i]:I[i].g))]);
+function tree(){const q=$('q').value.trim().toLowerCase().replace(/\s+/g,'');
+ if(q){const h=I.map((o,i)=>i).filter(i=>(I[i].ko+'|'+I[i].old+'|'+I[i].en).toLowerCase().replace(/\s+/g,'').includes(q));$('tree').innerHTML=h.length?h.map(row).join(''):'<p style="padding:8px">찾는 구조가 없습니다. 다른 이름으로 찾아보세요.</p>'}
+ else $('tree').innerHTML=L.map((l,k)=>{const o=open.has('l'+k),n=l.r.reduce((a,r)=>a+r.i.length,0);return `<div class="lay"><div class="lh"><button class="nm" data-o="l${k}" aria-expanded="${o}"><i style="background:${l.c}"></i>${l.n}<small>${n}</small></button><button class="only" data-s="${k}" aria-label="${l.n}만 켜기">이 층만</button>${sw('l',k,l.n)}</div>${o?(l.r.length<2?l.r[0].i.map(row).join(''):l.r.map(r=>{const p=open.has('r'+r.k);return `<div class="rh"><button class="nm" data-o="r${r.k}" aria-expanded="${p}">${esc(r.n)}</button>${sw('r',r.k,r.n)}</div>${p?r.i.map(row).join(''):''}`}).join('')):''}</div>`}).join('');
+ sync()}
+const gs=(k,v)=>k==='l'?L[v].g:k==='r'?R[v].g:I[v].g;
+function sync(){for(const b of document.querySelectorAll('.sw'))b.setAttribute('aria-checked',st(gs(b.dataset.k,+b.dataset.v)));for(const d of document.querySelectorAll('.it'))d.classList.toggle('on',sel.includes(+d.dataset.i));for(const[id,v]of[['mode',mode],['sides',side]])for(const b of $(id).children)b.setAttribute('aria-pressed',b.dataset.v===v);draw()}
+$('tree').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.o){open.has(d.o)?open.delete(d.o):open.add(d.o);tree();document.querySelector(`[data-o="${d.o}"]`)?.focus()}
+ else if(d.k){const a=gs(d.k,+d.v),t=st(a)!=='true';a.forEach(g=>vis[g]=t);if(!t&&d.k==='i'&&sel.includes(+d.v))pick([]);sync()}
+ else if(d.s){vis.fill(false);L[d.s].g.forEach(g=>vis[g]=true);pick([])}
+ else if(d.p)pick(sel.length===1&&sel[0]===+d.p?[]:[+d.p],true)};
+$('q').oninput=tree;$('on').onclick=()=>{vis.fill(true);sync()};$('off').onclick=()=>{vis.fill(false);pick([])};
+$('rs').onclick=()=>{DEF.forEach((v,g)=>vis[g]=v);side='B';mode='ghost';$('q').value='';open.clear();pick([]);tree();view('앞')};
+const seg=(id,a,f)=>{$(id).innerHTML=a.map(([v,n])=>`<button data-v="${v}">${n}</button>`).join('');$(id).onclick=e=>{const b=e.target.closest('button');if(b)f(b.dataset.v)}};
+seg('mode',[['ghost','나머지 흐리게'],['solo','이것만 보기'],['mark','표시만']],v=>{mode=v;sync()});seg('sides',[['B','양쪽'],['R','오른쪽'],['L','왼쪽']],v=>{side=v;sync()});
+const VW={앞:[0,0],뒤:[Math.PI,0],오른쪽:[-Math.PI/2,0],왼쪽:[Math.PI/2,0],위:[0,1.5],아래:[0,-1.5]};seg('views',Object.keys(VW).map(k=>[k,k]),v=>view(v));
+// ---------- 설명 ----------
+const lk=(id,t)=>id in byId?`<button class="lk" data-g="${id}">${esc(t)}</button>`:esc(t);
+function info(){const f=$('info');if(!sel.length){f.classList.remove('open');return}const i=sel[0],o=I[i],d=o.d||{};let h=`<button id="x" aria-label="선택 해제">×</button><h2>${esc(o.ko)}</h2><p class="en">${esc(o.en)}${o.old&&o.old!==o.ko?`<br>구용어 ${esc(o.old)}`:''}</p>`;
+ const li=(t,a)=>a?.length?`<h3>${t}</h3><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'',nm=a=>a?.map(([k,e])=>`${esc(k)} <small>${esc(e)}</small>`);
+ if(d.f)h+=`<h3>하는 일</h3><p>${esc(d.f)}</p>`;h+=li('기시 (Origin)',nm(d.o))+li('정지 (Insertion)',nm(d.i))+li('작용 (Action)',nm(d.a))+li('신경 (Nerve)',d.n?.map(([id,k,r])=>lk(id,k)+(r?` <small>${esc(r)}</small>`:'')));
+ if(d.r)h+=`<h3>신경뿌리</h3><p>${esc(d.r)}</p>`;if(d.p)h+=`<h3>신경얼기 위치</h3><p>${esc(d.p)}</p>`;h+=li('지배 근육',d.m?.map(([id,k])=>lk(id,k)));if(d.s)h+=`<h3>그 밖의 지배 영역</h3><p>${esc(d.s)}</p>`;
+ const rel=[...(d.n||[]),...(d.m||[])].map(x=>x[0]).filter(x=>x in byId);if(rel.length)h+=`<div class="acts"><button class="b" id="rel">${d.n?'지배 신경':'지배 근육'}과 함께 보기</button></div>`;
+ const s=new Set(o.g),up=I.map((_,k)=>k).filter(k=>k!==i&&I[k].g.length>o.g.length&&o.g.every(g=>I[k].g.includes(g)));if(up.length)h+=`<h3>포함된 구조</h3><div class="acts">${up.map(k=>`<button class="b" data-g="${I[k].id}">${esc(I[k].ko)}</button>`).join('')}</div>`;
+ if(o.sch)h+=`<p class="warn">${o.l===2?'모식 경로입니다. 뼈와 근육 위치를 기준으로 그린 그림이며 실제 굵기와 가지 위치는 다를 수 있습니다.':'모식도입니다. 원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 그렸으며 실제 크기와 모양은 다를 수 있습니다.'}</p>`;if(d.t&&!(o.sch&&d.t.startsWith('원본 모델에 없어')&&!d.t.includes('남성')))h+=`<h3>비고</h3><p>${esc(d.t)}</p>`;
+ if(PICS&&d.g?.length)h+=`<h3>2D 그림</h3><div id="pics">${d.g.map(p=>{const u=p.split('/').map(encodeURIComponent).join('/');return `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="" onerror="const b=this.closest('#pics');this.parentNode.remove();if(b&&!b.children.length){b.previousElementSibling.remove();b.remove()}"></a>`}).join('')}</div>`;
+ h+=`<p class="src">${esc(d.c||'')}<br>전문가 검수 전 자료입니다.</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
+ f.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick([byId[b.dataset.g]],true))}
+function pick(a,go,keep){sel=a;if(!keep)info();if(a.length&&go)focus(a);sync();const r=document.querySelector('.it.on');if(r&&!go)r.scrollIntoView({block:'nearest'})}
+// ---------- 카메라 ----------
+const C={y:0,p:0,d:3300,t:[0,-90,820]};let anim=0,A=null;const FOV=.42;
+const inset=()=>$('info').classList.contains('open')&&innerWidth>1100?$('info').offsetWidth+12:0,low=()=>$('info').classList.contains('open')&&innerWidth>760&&innerWidth<=1100?.36:0,asp=()=>(cv.clientWidth-inset())/Math.max(1,cv.clientHeight*(1-low())),still=matchMedia('(prefers-reduced-motion:reduce)');
+const TOP=META.box;function fit(b,yaw=C.y){const w=Math.max(Math.abs(Math.cos(yaw))*(b[3]-b[0])+Math.abs(Math.sin(yaw))*(b[4]-b[1]),1),h=Math.max(b[5]-b[2],Math.abs(Math.sin(C.p))*(b[4]-b[1]),1);return Math.max(h/(1-low()),w/asp()/(1-low()),18)/2/Math.tan(FOV/2)*1.22+Math.hypot(b[3]-b[0],b[4]-b[1])/3}
+function to(o){if(o.y!==undefined){o.y=C.y+Math.atan2(Math.sin(o.y-C.y),Math.cos(o.y-C.y))}const s={y:C.y,p:C.p,d:C.d,t:[...C.t]},e={...s,...o},t0=performance.now(),D=still.matches?1:380;cancelAnimationFrame(A);const f=()=>{const k=Math.min(1,(performance.now()-t0)/D),q=k*k*(3-2*k);C.y=s.y+(e.y-s.y)*q;C.p=s.p+(e.p-s.p)*q;C.d=Math.exp(Math.log(s.d)+(Math.log(e.d)-Math.log(s.d))*q);C.t=s.t.map((v,i)=>v+(e.t[i]-v)*q);draw();if(k<1)A=requestAnimationFrame(f)};f()}
+const box=a=>{const b=[1e9,1e9,1e9,-1e9,-1e9,-1e9];for(const i of a)for(const g of I[i].g)for(const m of G[g].m){const q=m.b;for(const mi of insts(g,1)){const x=mi?[-q[3],-q[0]]:[q[0],q[3]];b[0]=Math.min(b[0],x[0]);b[3]=Math.max(b[3],x[1]);for(const k of[1,2]){b[k]=Math.min(b[k],q[k]);b[k+3]=Math.max(b[k+3],q[k+3])}}}return b};
+const mid=b=>[(b[0]+b[3])/2,(b[1]+b[4])/2,(b[2]+b[5])/2];
+function focus(a){const b=box(a);if(b[0]>b[3])return;to({t:mid(b),d:Math.max(fit(b)*1.35,120)})}
+function view(v){const[y,p]=VW[v];const b=sel.length?box(sel):TOP;const o={y,p};const s=C.p;C.p=p;o.d=fit(b,y)*(sel.length?1.35:1);C.p=s;o.t=mid(b);to(o)}
+// 좌우 필터: 거울상(1)은 왼쪽
+const insts=(g,f)=>{const s=G[g].s,o=[];if(side==='B'||s==='M'||s===side)o.push(0);if(G[g].x&&side!=='R')o.push(1);if(f&&!o.length)o.push(0);return o};
+// ---------- WebGL ----------
+let P={},total=0;
+const VS=`#version 300 es
+precision highp float;layout(location=0)in vec4 a;layout(location=1)in vec4 n;layout(location=2)in vec4 h;uniform mat4 V;uniform vec4 O;uniform float X;uniform vec3 E;out vec3 p,q,m,w;out float t;invariant gl_Position;
+void main(){vec3 s=a.xyz*O.w+O.xyz;q=s;s.x*=X;m=n.xyz*vec3(X,1,1);p=s;w=h.xyz/32.;t=a.w/255.;gl_Position=V*vec4(s,1);}`;
+const FS=`#version 300 es
+precision highp float;in vec3 p,q,m,w;in float t;uniform vec3 E,U,Rr,A,B;uniform vec4 H;uniform int T;uniform float S;out vec4 o;
+float hh(vec3 i){i=fract(i*.1031);i+=dot(i,i.zyx+31.32);return fract((i.x+i.y)*i.z);}
+float ns(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);vec2 e=vec2(0,1);return mix(mix(mix(hh(i),hh(i+e.yxx),f.x),mix(hh(i+e.xyx),hh(i+e.yyx),f.x),f.y),mix(mix(hh(i+e.xxy),hh(i+e.yxy),f.x),mix(hh(i+e.xyy),hh(i+1.),f.x),f.y),f.z);}
+void main(){vec3 v=normalize(E-p),n=normalize(m);if(dot(n,v)<0.)n=-n;vec3 c;float g=.1;
+if(T==1){vec3 k=w+300.;float px=length(fwidth(w))*1.2,l=clamp(1.3-px,0.,1.),f=mix(.5,.6*ns(k)+.4*ns(k*vec3(2.2,2.2,1)),l),b=ns(q/14.+90.),x=clamp(.52-1.68*(f-.5)-.35*(b-.5),0.,1.);c=mix(A,B,x);float d=clamp(t+(f-.5)*.5*step(.04,t)*step(t,.96),0.,1.);c=mix(c,vec3(.80,.69,.51)*(1.-.22*(1.-f)),d);}
+else{float f=.6*ns(q/(7.*S)+90.)+.4*ns(q/(1.8*S)+50.);c=mix(A,B,clamp(.18+.7*(f-.5),0.,1.));}
+vec3 L1=normalize(U*.75-Rr*.55+v*.9),L2=normalize(Rr*.9+v*.5-U*.1);float d=max(dot(n,L1),0.),r=1.-max(dot(n,v),0.);
+vec3 col=c*(vec3(1.,.97,.92)*d*1.15+vec3(.55,.62,.72)*max(dot(n,L2),0.)*.42+mix(.13,.3,.5+.5*n.z))*(1.-.45*r*r);col+=vec3(pow(max(dot(n,normalize(L1+v)),0.),28.))*.09;
+col=mix(col,H.rgb,H.a*(.35+.65*r));col=pow(col/(1.+col*.18),vec3(1./2.2));float a=H.a<0.?-H.a*(.35+1.4*r*r):1.;o=vec4(col*a,a);}`;
+const FI=`#version 300 es
+precision highp float;uniform vec3 D;out vec4 o;void main(){o=vec4(D,1);}`;
+function prog(f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}gl.linkProgram(p);const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a]=gl.getUniformLocation(p,a)}return{p,u}}
+let fb,ft,fr,fw=0,fh=0,ids;
+function build(raw){const nv=M.reduce((a,m)=>a+m.v,0),nf=M.reduce((a,m)=>a+m.f,0),pos=new Uint16Array(nv*4),nor=new Int8Array(nv*4),fib=new Int16Array(nv*4),ix=new Uint32Array(nf*3);let o=0,vb=0,ib=0;
+ const pl=(n,f)=>{for(let i=0;i<n;i++)f(i,raw[o+i]|raw[o+n+i]<<8);o+=2*n},un=u=>u&1?-(u+1>>1):u>>1;
+ for(const g of G)g.m=[];
+ M.forEach((m,mi)=>{const g=G[m.g],mus=g.k==='muscle';for(let c=0;c<3;c++){let a=0;pl(m.v,(i,u)=>{a+=un(u);pos[(vb+i)*4+c]=a})}
+  let hi=0;pl(m.f*3,(i,u)=>{const x=hi-u;ix[ib+i]=x+vb;if(x===hi)hi++});
+  if(mus){for(let c=0;c<3;c++){let a=0;pl(m.v,(i,u)=>{a+=un(u);fib[(vb+i)*4+c]=a})}for(let i=0;i<m.v;i++)pos[(vb+i)*4+3]=raw[o+i];o+=m.v}
+  const N=new Float32Array(m.v*3);for(let i=ib;i<ib+m.f*3;i+=3){const a=ix[i]*4,b=ix[i+1]*4,c=ix[i+2]*4,ux=pos[b]-pos[a],uy=pos[b+1]-pos[a+1],uz=pos[b+2]-pos[a+2],vx=pos[c]-pos[a],vy=pos[c+1]-pos[a+1],vz=pos[c+2]-pos[a+2],x=uy*vz-uz*vy,y=uz*vx-ux*vz,z=ux*vy-uy*vx,l=Math.sqrt(x*x+y*y+z*z)||1,s=1/Math.sqrt(l);for(const k of[a,b,c]){const j=(k/4-vb)*3;N[j]+=x*s;N[j+1]+=y*s;N[j+2]+=z*s}}
+  for(let i=0;i<m.v;i++){const x=N[i*3],y=N[i*3+1],z=N[i*3+2],l=127/(Math.hypot(x,y,z)||1),j=(vb+i)*4;nor[j]=x*l;nor[j+1]=y*l;nor[j+2]=z*l}
+  m.i0=ib;m.id=mi;g.m.push(m);vb+=m.v;ib+=m.f*3});if(o!==raw.length)throw Error('데이터 길이가 맞지 않습니다');
+ const vao=gl.createVertexArray();gl.bindVertexArray(vao);[[pos,4,gl.UNSIGNED_SHORT],[nor,4,gl.BYTE],[fib,4,gl.SHORT]].forEach(([d,n,t],i)=>{gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,d,gl.STATIC_DRAW);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,t,false,0,0)});gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);total=nf}
+function cam(){const cp=Math.cos(C.p),sp=Math.sin(C.p),sy=Math.sin(C.y),cy=Math.cos(C.y),f=[sy*cp,-cy*cp,sp],r=[cy,sy,0],u=[-sy*sp,cy*sp,cp],e=C.t.map((v,i)=>v+f[i]*C.d),n=Math.max(C.d-1100,C.d*.05,2),z=C.d+1900,k=1/Math.tan(FOV/2),a=cv.clientWidth/Math.max(1,cv.clientHeight),ox=inset()/cv.clientWidth,D=(x,y)=>x[0]*y[0]+x[1]*y[1]+x[2]*y[2],q=(z+n)/(n-z),w=2*z*n/(n-z);
+ const row=[r,u,f].map(v=>[...v,-D(v,e)]),m=[row[0].map((v,i)=>v*k/a+row[2][i]*ox),row[1].map((v,i)=>v*k-row[2][i]*low()),row[2].map((v,i)=>v*q+(i===3?w:0)),row[2].map(v=>-v)],V=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)V[j*4+i]=m[i][j];return{V,e,r,u,f}}
+const shown=()=>{const S=new Set(sel.flatMap(i=>I[i].g)),a=[],b=[];G.forEach((g,i)=>{if(S.has(i))a.push(i);else if(vis[i]&&!(sel.length&&mode==='solo'))b.push(i)});return{a,b}};
+const lin=h=>[1,3,5].map(i=>(parseInt(h.slice(i,i+2),16)/255)**2.2),ACC=lin('#35d0c6');
+function pass(pr,list,fn,q){const u=pr.u;for(const g of list){const k=K[G[g].k];if(fn(g,k)===false)continue;for(const mi of insts(g))for(const m of G[g].m){gl.uniform4f(u.O,m.o[0],m.o[1],m.o[2],m.s);gl.uniform1f(u.X,mi?-1:1);if(q){const d=m.id*2+mi+1;gl.uniform3f(u.D,(d&255)/255,(d>>8&255)/255,(d>>16)/255)}gl.drawElements(gl.TRIANGLES,m.f*3,gl.UNSIGNED_INT,m.i0*4)}}}
+const LENS=g=>I[G[g].p].id==='lens',CLEAR=g=>I[G[g].p].id==='cornea';
+function render(){dirty=false;pickOK=false;const dpr=Math.min(devicePixelRatio||1,2),W=Math.round(cv.clientWidth*dpr),H=Math.round(cv.clientHeight*dpr);if(!W||!H)return;if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+ const c=cam(),pr=P.m,u=pr.u,{a,b}=shown(),gh=sel.length&&mode==='ghost';gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(16640);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.useProgram(pr.p);gl.uniformMatrix4fv(u.V,false,c.V);gl.uniform3fv(u.E,c.e);gl.uniform3fv(u.U,c.u);gl.uniform3fv(u.Rr,c.r);
+ const mat=al=>(g,k)=>{const dk=LENS(g)&&!(sel.length===1&&I[sel[0]].id==='lens');gl.uniform3fv(u.A,dk?[.012,.01,.01]:k[0]);gl.uniform3fv(u.B,dk?[.008,.006,.006]:k[1]);gl.uniform1i(u.T,G[g].k==='muscle'?1:0);gl.uniform1f(u.S,Math.min(1.6,Math.max(.1,G[g].z/170)));if(al!==null)gl.uniform4f(u.H,...al)},op=mat(null);
+ const hl=mode==='mark'?.75:0;gl.uniform4f(u.H,...ACC,hl);pass(pr,a,op);gl.uniform4f(u.H,0,0,0,0);const cl=b.filter(CLEAR),so=gh?b:b.filter(g=>!CLEAR(g));
+ if(!gh)pass(pr,so,op);
+ const soft=(l,al)=>{gl.colorMask(false,false,false,false);pass(pr,l,()=>{});gl.colorMask(true,true,true,true);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.uniform4f(u.H,0,0,0,-al);pass(pr,l,op);gl.depthMask(true);gl.disable(gl.BLEND)};
+ if(gh)soft(so,.16);else if(cl.length)soft(cl,.14)}
+let raf=0;function draw(){dirty=true;if(!raf&&total)raf=requestAnimationFrame(()=>{raf=0;if(dirty)render()})}
+function at(x,y){if(!total)return null;const W=Math.ceil(cv.clientWidth),H=Math.ceil(cv.clientHeight);
+ if(!pickOK){if(!fb){fb=gl.createFramebuffer();ft=gl.createRenderbuffer();fr=gl.createRenderbuffer()}gl.bindFramebuffer(gl.FRAMEBUFFER,fb);if(fw!==W||fh!==H){fw=W;fh=H;gl.bindRenderbuffer(gl.RENDERBUFFER,ft);gl.renderbufferStorage(gl.RENDERBUFFER,gl.RGBA8,W,H);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.RENDERBUFFER,ft);gl.bindRenderbuffer(gl.RENDERBUFFER,fr);gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT24,W,H);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,fr);ids=new Uint8Array(W*H*4)}
+  gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(16640);gl.enable(gl.DEPTH_TEST);const c=cam(),{a,b}=shown();gl.useProgram(P.i.p);gl.uniformMatrix4fv(P.i.u.V,false,c.V);pass(P.i,[...a,...b.filter(g=>!CLEAR(g)||!vis[g])],()=>{},1);gl.readPixels(0,0,W,H,gl.RGBA,gl.UNSIGNED_BYTE,ids);gl.bindFramebuffer(gl.FRAMEBUFFER,null);pickOK=true}
+ let best=null,bd=99;for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const X=Math.round(x)+dx,Y=H-1-Math.round(y)+dy,d=dx*dx+dy*dy;if(X<0||Y<0||X>=W||Y>=H||d>=bd)continue;const j=(Y*W+X)*4,v=ids[j]|ids[j+1]<<8|ids[j+2]<<16;if(v){best=v-1;bd=d}}
+ if(best===null)return null;const m=M[best>>1],g=G[m.g];return{i:g.p,side:best&1?'왼쪽 ':g.s==='R'?'오른쪽 ':g.s==='L'?'왼쪽 ':''}}
+// ---------- 조작 ----------
+const pt=new Map();let moved=0,pin=0,hv=0;const xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+function pan(dx,dy){const c=cam(),k=2*C.d*Math.tan(FOV/2)/cv.clientHeight;C.t=C.t.map((v,i)=>v-c.r[i]*dx*k+c.u[i]*dy*k)}
+function zoom(f,x,y){const d=Math.min(7000,Math.max(25,C.d*f)),r=1-d/C.d;pan(-(x-(cv.clientWidth-inset())/2)*r,-(y-cv.clientHeight*(1-low())/2)*r);C.d=d;draw()}
+cv.onpointerdown=e=>{cancelAnimationFrame(A);cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,xy(e));if(pt.size===1)moved=0;$('tip').style.display='none'};
+cv.onpointermove=e=>{const n=xy(e),o=pt.get(e.pointerId);if(!o){if(e.pointerType==='mouse'){clearTimeout(hv);hv=setTimeout(()=>{const h=at(...n),t=$('tip');if(h&&cv.matches(':hover')){t.textContent=h.side+I[h.i].ko;t.style.display='block';t.style.left=Math.min(n[0]+14,cv.clientWidth-180)+'px';t.style.top=n[1]+16+'px'}else t.style.display='none'},60)}return}
+ const dx=n[0]-o[0],dy=n[1]-o[1];moved+=Math.abs(dx)+Math.abs(dy);if(pt.size===2){const q=[...pt].find(([k])=>k!==e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]);pan(dx/2,dy/2);if(a>5&&b>5)zoom(a/b,(n[0]+q[0])/2,(n[1]+q[1])/2)}
+ else if(e.buttons&6||e.shiftKey)pan(dx,dy);else{C.y-=dx*.008;C.p=Math.max(-1.55,Math.min(1.55,C.p+dy*.008))}pt.set(e.pointerId,n);draw()};
+cv.onpointerup=e=>{if(pt.size===1&&moved<6&&e.button===0){const h=at(...xy(e));pick(h?[h.i]:[])}pt.delete(e.pointerId)};cv.onpointercancel=e=>pt.delete(e.pointerId);cv.onpointerleave=()=>{clearTimeout(hv);$('tip').style.display='none'};
+cv.ondblclick=()=>{if(sel.length)focus(sel)};cv.oncontextmenu=e=>e.preventDefault();cv.addEventListener('wheel',e=>{e.preventDefault();cancelAnimationFrame(A);zoom(Math.exp(Math.max(-200,Math.min(200,e.deltaY*(e.deltaMode?30:1)))*.0014),...xy(e))},{passive:false});
+addEventListener('keydown',e=>{if(e.key==='Escape')pick([])});const ro=new ResizeObserver(()=>draw());ro.observe(cv);
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();load.style.display='grid';load.textContent='그래픽 연결이 끊겼습니다. 페이지를 새로 고치세요.'});
+tree();
+(async()=>{if(!gl)throw Error('이 브라우저는 3D(WebGL2)를 지원하지 않습니다. 최신 Chrome이나 Edge로 열어 주세요.');let z;const b=$('data');
+ if(b){const s=atob(b.textContent.trim());z=new Uint8Array(s.length);for(let i=0;i<s.length;i++)z[i]=s.charCodeAt(i);b.remove()}
+ else{const r=await fetch('body.bin');if(!r.ok)throw Error('모형 파일을 불러오지 못했습니다. 새로 고쳐 주세요.');const rd=r.body.getReader(),a=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;a.push(value);n+=value.length;load.textContent=`인체 모형을 불러오는 중입니다 (${(n/1e6).toFixed(1)} / ${(META.size/1e6).toFixed(1)} MB)`}z=new Uint8Array(n);n=0;for(const v of a){z.set(v,n);n+=v.length}}
+ const raw=new Uint8Array(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer());P={m:prog(FS),i:prog(FI)};build(raw);load.style.display='none';C.t=mid(TOP);C.d=fit(TOP);sync()})().catch(e=>{load.style.display='grid';load.textContent=e.message;console.error(e)});
+window.__map={C,pick,byId,at,I,G,view,render,vis,draw,get sel(){return sel},gl};
+}</script></body></html>

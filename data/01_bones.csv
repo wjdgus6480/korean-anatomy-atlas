@@ -1,0 +1,120 @@
+﻿부위,뼈,2D 방향,3D,전문가 검수
+01_머리뼈,Frontal bone_이마뼈(전두골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Parietal bone_마루뼈(두정골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Temporal bone_관자뼈(측두골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Occipital bone_뒤통수뼈(후두골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Sphenoid bone_나비뼈(접형골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Ethmoid_벌집뼈(사골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Vomer_보습뼈(서골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Mandible_아래턱뼈(하악골),"anterior, lateral, posterior, superior",있음,미완료
+01_머리뼈,Maxilla_위턱뼈(상악골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Zygomatic bone_광대뼈(협골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Nasal bone_코뼈(비골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Lacrimal bone_눈물뼈(누골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Palatine bone_입천장뼈(구개골),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Inferior nasal concha_아래코선반(하비갑개),"anterior, lateral, medial, posterior",있음,미완료
+01_머리뼈,Hyoid bone_목뿔뼈(설골),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C1 Atlas_고리뼈(환추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C2 Axis_중쇠뼈(축추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C3 vertebra_셋째목뼈(제3경추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C4 vertebra_넷째목뼈(제4경추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C5 vertebra_다섯째목뼈(제5경추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C6 vertebra_여섯째목뼈(제6경추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,C7 vertebra_일곱째목뼈(제7경추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T1 vertebra_첫째등뼈(제1흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T2 vertebra_둘째등뼈(제2흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T3 vertebra_셋째등뼈(제3흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T4 vertebra_넷째등뼈(제4흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T5 vertebra_다섯째등뼈(제5흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T6 vertebra_여섯째등뼈(제6흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T7 vertebra_일곱째등뼈(제7흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T8 vertebra_여덟째등뼈(제8흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T9 vertebra_아홉째등뼈(제9흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T10 vertebra_열째등뼈(제10흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T11 vertebra_열한째등뼈(제11흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,T12 vertebra_열두째등뼈(제12흉추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,L1 vertebra_첫째허리뼈(제1요추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,L2 vertebra_둘째허리뼈(제2요추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,L3 vertebra_셋째허리뼈(제3요추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,L4 vertebra_넷째허리뼈(제4요추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,L5 vertebra_다섯째허리뼈(제5요추),"anterior, lateral, posterior, superior",있음,미완료
+02_척추,Sacrum_엉치뼈(천골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Manubrium of sternum_복장뼈자루(흉골병),"anterior, lateral, posterior",있음,미완료
+03_가슴,Body of sternum_복장뼈몸통(흉골체),"anterior, lateral, posterior",있음,미완료
+03_가슴,Xiphoid process_칼돌기(검상돌기),"anterior, lateral, posterior",있음,미완료
+03_가슴,Rib 01_첫째갈비뼈(제1늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 02_둘째갈비뼈(제2늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 03_셋째갈비뼈(제3늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 04_넷째갈비뼈(제4늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 05_다섯째갈비뼈(제5늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 06_여섯째갈비뼈(제6늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 07_일곱째갈비뼈(제7늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 08_여덟째갈비뼈(제8늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 09_아홉째갈비뼈(제9늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 10_열째갈비뼈(제10늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 11_열한째갈비뼈(제11늑골),"anterior, lateral, posterior, superior",있음,미완료
+03_가슴,Rib 12_열두째갈비뼈(제12늑골),"anterior, lateral, posterior, superior",있음,미완료
+04_팔,Clavicle_빗장뼈(쇄골),"anterior, inferior, posterior, superior",있음,미완료
+04_팔,Scapula_어깨뼈(견갑골),"anterior, lateral, medial, posterior",있음,미완료
+04_팔,Humerus_위팔뼈(상완골),"anterior, lateral, medial, posterior",있음,미완료
+04_팔,Radius_노뼈(요골),"anterior, lateral, medial, posterior",있음,미완료
+04_팔,Ulna_자뼈(척골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Scaphoid_손배뼈(주상골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Lunate_반달뼈(월상골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Triquetral_세모뼈(삼각골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Pisiform_콩알뼈(두상골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Trapezium_큰마름뼈(대능형골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Trapezoid_작은마름뼈(소능형골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Capitate_알머리뼈(유두골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Hamate_갈고리뼈(유구골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Metacarpal 1_첫째손허리뼈(제1중수골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Metacarpal 2_둘째손허리뼈(제2중수골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Metacarpal 3_셋째손허리뼈(제3중수골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Metacarpal 4_넷째손허리뼈(제4중수골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Metacarpal 5_다섯째손허리뼈(제5중수골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골),"anterior, lateral, medial, posterior",있음,미완료
+05_손,Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골),"anterior, lateral, medial, posterior",있음,미완료
+06_다리,Hip bone_볼기뼈(관골),"anterior, lateral, medial, posterior",있음,미완료
+06_다리,Femur_넙다리뼈(대퇴골),"anterior, lateral, medial, posterior",있음,미완료
+06_다리,Patella_무릎뼈(슬개골),"anterior, lateral, medial, posterior",있음,미완료
+06_다리,Tibia_정강뼈(경골),"anterior, lateral, medial, posterior",있음,미완료
+06_다리,Fibula_종아리뼈(비골),"anterior, lateral, medial, posterior",있음,미완료
+07_발,Talus_목말뼈(거골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Calcaneus_발꿈치뼈(종골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Navicular_발배뼈(족주상골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Cuboid_입방뼈(입방골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Medial cuneiform_안쪽쐐기뼈(내측설상골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Intermediate cuneiform_중간쐐기뼈(중간설상골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Lateral cuneiform_가쪽쐐기뼈(외측설상골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Sesamoid bones of foot_발종자뼈(족종자골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Metatarsal 1_첫째발허리뼈(제1중족골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Metatarsal 2_둘째발허리뼈(제2중족골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Metatarsal 3_셋째발허리뼈(제3중족골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Metatarsal 4_넷째발허리뼈(제4중족골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Metatarsal 5_다섯째발허리뼈(제5중족골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골),"inferior, lateral, medial, superior",있음,미완료
+07_발,Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골),"inferior, lateral, medial, superior",있음,미완료

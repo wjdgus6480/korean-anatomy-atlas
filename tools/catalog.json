@@ -1,0 +1,7090 @@
+[
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Frontal bone",
+  "ko": "이마뼈",
+  "old": "전두골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3200",
+    "FMA52734",
+    "frontal bone"
+   ]
+  ],
+  "name": "Frontal bone_이마뼈(전두골)",
+  "id": "frontal_bone",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Parietal bone",
+  "ko": "마루뼈",
+  "old": "두정골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3380",
+    "FMA52788",
+    "right parietal bone"
+   ]
+  ],
+  "name": "Parietal bone_마루뼈(두정골)",
+  "id": "parietal_bone",
+  "left": [
+   "FJ3274"
+  ],
+  "suffix": "_right",
+  "meanx": -27.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Temporal bone",
+  "ko": "관자뼈",
+  "old": "측두골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3386",
+    "FMA52738",
+    "right temporal bone"
+   ]
+  ],
+  "name": "Temporal bone_관자뼈(측두골)",
+  "id": "temporal_bone",
+  "left": [
+   "FJ3281"
+  ],
+  "suffix": "_right",
+  "meanx": -49.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Occipital bone",
+  "ko": "뒤통수뼈",
+  "old": "후두골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3309",
+    "FMA52735",
+    "occipital bone"
+   ]
+  ],
+  "name": "Occipital bone_뒤통수뼈(후두골)",
+  "id": "occipital_bone",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Sphenoid bone",
+  "ko": "나비뼈",
+  "old": "접형골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3394",
+    "FMA52736",
+    "sphenoid bone"
+   ]
+  ],
+  "name": "Sphenoid bone_나비뼈(접형골)",
+  "id": "sphenoid_bone",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Ethmoid",
+  "ko": "벌집뼈",
+  "old": "사골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3199",
+    "FMA52740",
+    "ethmoid"
+   ]
+  ],
+  "name": "Ethmoid_벌집뼈(사골)",
+  "id": "ethmoid",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Vomer",
+  "ko": "보습뼈",
+  "old": "서골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3395",
+    "FMA9710",
+    "vomer"
+   ]
+  ],
+  "name": "Vomer_보습뼈(서골)",
+  "id": "vomer",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Mandible",
+  "ko": "아래턱뼈",
+  "old": "하악골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3289",
+    "FMA52748",
+    "mandible"
+   ]
+  ],
+  "name": "Mandible_아래턱뼈(하악골)",
+  "id": "mandible",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Maxilla",
+  "ko": "위턱뼈",
+  "old": "상악골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3375",
+    "FMA53649",
+    "right maxilla"
+   ]
+  ],
+  "name": "Maxilla_위턱뼈(상악골)",
+  "id": "maxilla",
+  "left": [
+   "FJ3269"
+  ],
+  "suffix": "_right",
+  "meanx": -18.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Zygomatic bone",
+  "ko": "광대뼈",
+  "old": "협골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3392",
+    "FMA52892",
+    "right zygomatic bone"
+   ]
+  ],
+  "name": "Zygomatic bone_광대뼈(협골)",
+  "id": "zygomatic_bone",
+  "left": [
+   "FJ3287"
+  ],
+  "suffix": "_right",
+  "meanx": -46.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Nasal bone",
+  "ko": "코뼈",
+  "old": "비골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3378",
+    "FMA53647",
+    "right nasal bone"
+   ]
+  ],
+  "name": "Nasal bone_코뼈(비골)",
+  "id": "nasal_bone",
+  "left": [
+   "FJ3272"
+  ],
+  "suffix": "_right",
+  "meanx": -4.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Lacrimal bone",
+  "ko": "눈물뼈",
+  "old": "누골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3371",
+    "FMA53645",
+    "right lacrimal bone"
+   ]
+  ],
+  "name": "Lacrimal bone_눈물뼈(누골)",
+  "id": "lacrimal_bone",
+  "left": [
+   "FJ3265"
+  ],
+  "suffix": "_right",
+  "meanx": -11.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Palatine bone",
+  "ko": "입천장뼈",
+  "old": "구개골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3379",
+    "FMA53655",
+    "right palatine bone"
+   ]
+  ],
+  "name": "Palatine bone_입천장뼈(구개골)",
+  "id": "palatine_bone",
+  "left": [
+   "FJ3273"
+  ],
+  "suffix": "_right",
+  "meanx": -14.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Inferior nasal concha",
+  "ko": "아래코선반",
+  "old": "하비갑개",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3369",
+    "FMA54737",
+    "right inferior nasal concha"
+   ]
+  ],
+  "name": "Inferior nasal concha_아래코선반(하비갑개)",
+  "id": "inferior_nasal_concha",
+  "left": [
+   "FJ3263"
+  ],
+  "suffix": "_right",
+  "meanx": -11.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "01_머리뼈",
+  "en": "Hyoid bone",
+  "ko": "목뿔뼈",
+  "old": "설골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ2772",
+    "FMA52749",
+    "hyoid bone"
+   ],
+   [
+    "FJ3201",
+    "FMA52749",
+    "hyoid bone"
+   ]
+  ],
+  "name": "Hyoid bone_목뿔뼈(설골)",
+  "id": "hyoid_bone",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C1 Atlas",
+  "ko": "고리뼈",
+  "old": "환추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3176",
+    "FMA12519",
+    "atlas"
+   ]
+  ],
+  "name": "C1 Atlas_고리뼈(환추)",
+  "id": "c1_atlas",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C2 Axis",
+  "ko": "중쇠뼈",
+  "old": "축추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3177",
+    "FMA12520",
+    "axis"
+   ]
+  ],
+  "name": "C2 Axis_중쇠뼈(축추)",
+  "id": "c2_axis",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C3 vertebra",
+  "ko": "셋째목뼈",
+  "old": "제3경추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3161",
+    "FMA12521",
+    "third cervical vertebra"
+   ]
+  ],
+  "name": "C3 vertebra_셋째목뼈(제3경추)",
+  "id": "c3_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C4 vertebra",
+  "ko": "넷째목뼈",
+  "old": "제4경추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3164",
+    "FMA12522",
+    "fourth cervical vertebra"
+   ]
+  ],
+  "name": "C4 vertebra_넷째목뼈(제4경추)",
+  "id": "c4_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C5 vertebra",
+  "ko": "다섯째목뼈",
+  "old": "제5경추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3167",
+    "FMA12523",
+    "fifth cervical vertebra"
+   ]
+  ],
+  "name": "C5 vertebra_다섯째목뼈(제5경추)",
+  "id": "c5_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C6 vertebra",
+  "ko": "여섯째목뼈",
+  "old": "제6경추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3170",
+    "FMA12524",
+    "sixth cervical vertebra"
+   ]
+  ],
+  "name": "C6 vertebra_여섯째목뼈(제6경추)",
+  "id": "c6_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "C7 vertebra",
+  "ko": "일곱째목뼈",
+  "old": "제7경추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3172",
+    "FMA12525",
+    "seventh cervical vertebra"
+   ]
+  ],
+  "name": "C7 vertebra_일곱째목뼈(제7경추)",
+  "id": "c7_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T1 vertebra",
+  "ko": "첫째등뼈",
+  "old": "제1흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3158",
+    "FMA9165",
+    "first thoracic vertebra"
+   ]
+  ],
+  "name": "T1 vertebra_첫째등뼈(제1흉추)",
+  "id": "t1_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T2 vertebra",
+  "ko": "둘째등뼈",
+  "old": "제2흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3160",
+    "FMA9187",
+    "second thoracic vertebra"
+   ]
+  ],
+  "name": "T2 vertebra_둘째등뼈(제2흉추)",
+  "id": "t2_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T3 vertebra",
+  "ko": "셋째등뼈",
+  "old": "제3흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3163",
+    "FMA9209",
+    "third thoracic vertebra"
+   ]
+  ],
+  "name": "T3 vertebra_셋째등뼈(제3흉추)",
+  "id": "t3_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T4 vertebra",
+  "ko": "넷째등뼈",
+  "old": "제4흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3166",
+    "FMA9248",
+    "fourth thoracic vertebra"
+   ]
+  ],
+  "name": "T4 vertebra_넷째등뼈(제4흉추)",
+  "id": "t4_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T5 vertebra",
+  "ko": "다섯째등뼈",
+  "old": "제5흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3169",
+    "FMA9922",
+    "fifth thoracic vertebra"
+   ]
+  ],
+  "name": "T5 vertebra_다섯째등뼈(제5흉추)",
+  "id": "t5_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T6 vertebra",
+  "ko": "여섯째등뼈",
+  "old": "제6흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3171",
+    "FMA9945",
+    "sixth thoracic vertebra"
+   ]
+  ],
+  "name": "T6 vertebra_여섯째등뼈(제6흉추)",
+  "id": "t6_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T7 vertebra",
+  "ko": "일곱째등뼈",
+  "old": "제7흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3173",
+    "FMA9968",
+    "seventh thoracic vertebra"
+   ]
+  ],
+  "name": "T7 vertebra_일곱째등뼈(제7흉추)",
+  "id": "t7_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T8 vertebra",
+  "ko": "여덟째등뼈",
+  "old": "제8흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3174",
+    "FMA9991",
+    "eighth thoracic vertebra"
+   ]
+  ],
+  "name": "T8 vertebra_여덟째등뼈(제8흉추)",
+  "id": "t8_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T9 vertebra",
+  "ko": "아홉째등뼈",
+  "old": "제9흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3175",
+    "FMA10014",
+    "ninth thoracic vertebra"
+   ]
+  ],
+  "name": "T9 vertebra_아홉째등뼈(제9흉추)",
+  "id": "t9_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.6,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T10 vertebra",
+  "ko": "열째등뼈",
+  "old": "제10흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3154",
+    "FMA10037",
+    "tenth thoracic vertebra"
+   ]
+  ],
+  "name": "T10 vertebra_열째등뼈(제10흉추)",
+  "id": "t10_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T11 vertebra",
+  "ko": "열한째등뼈",
+  "old": "제11흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3155",
+    "FMA10059",
+    "eleventh thoracic vertebra"
+   ]
+  ],
+  "name": "T11 vertebra_열한째등뼈(제11흉추)",
+  "id": "t11_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "T12 vertebra",
+  "ko": "열두째등뼈",
+  "old": "제12흉추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3156",
+    "FMA10081",
+    "twelfth thoracic vertebra"
+   ]
+  ],
+  "name": "T12 vertebra_열두째등뼈(제12흉추)",
+  "id": "t12_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "L1 vertebra",
+  "ko": "첫째허리뼈",
+  "old": "제1요추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3157",
+    "FMA13072",
+    "first lumbar vertebra"
+   ]
+  ],
+  "name": "L1 vertebra_첫째허리뼈(제1요추)",
+  "id": "l1_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "L2 vertebra",
+  "ko": "둘째허리뼈",
+  "old": "제2요추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3159",
+    "FMA13073",
+    "second lumbar vertebra"
+   ]
+  ],
+  "name": "L2 vertebra_둘째허리뼈(제2요추)",
+  "id": "l2_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "L3 vertebra",
+  "ko": "셋째허리뼈",
+  "old": "제3요추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3162",
+    "FMA13074",
+    "third lumbar vertebra"
+   ]
+  ],
+  "name": "L3 vertebra_셋째허리뼈(제3요추)",
+  "id": "l3_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "L4 vertebra",
+  "ko": "넷째허리뼈",
+  "old": "제4요추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3165",
+    "FMA13075",
+    "fourth lumbar vertebra"
+   ]
+  ],
+  "name": "L4 vertebra_넷째허리뼈(제4요추)",
+  "id": "l4_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "L5 vertebra",
+  "ko": "다섯째허리뼈",
+  "old": "제5요추",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3168",
+    "FMA13076",
+    "fifth lumbar vertebra"
+   ]
+  ],
+  "name": "L5 vertebra_다섯째허리뼈(제5요추)",
+  "id": "l5_vertebra",
+  "left": [],
+  "suffix": "",
+  "meanx": -1.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "02_척추",
+  "en": "Sacrum",
+  "ko": "엉치뼈",
+  "old": "천골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3393",
+    "FMA16202",
+    "sacrum"
+   ]
+  ],
+  "name": "Sacrum_엉치뼈(천골)",
+  "id": "sacrum",
+  "left": [],
+  "suffix": "",
+  "meanx": -0.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Manubrium of sternum",
+  "ko": "복장뼈자루",
+  "old": "흉골병",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3290",
+    "FMA7486",
+    "manubrium"
+   ]
+  ],
+  "name": "Manubrium of sternum_복장뼈자루(흉골병)",
+  "id": "manubrium_of_sternum",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Body of sternum",
+  "ko": "복장뼈몸통",
+  "old": "흉골체",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3178",
+    "FMA7487",
+    "body of sternum"
+   ]
+  ],
+  "name": "Body of sternum_복장뼈몸통(흉골체)",
+  "id": "body_of_sternum",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Xiphoid process",
+  "ko": "칼돌기",
+  "old": "검상돌기",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3153",
+    "FMA7488",
+    "xiphoid process"
+   ]
+  ],
+  "name": "Xiphoid process_칼돌기(검상돌기)",
+  "id": "xiphoid_process",
+  "left": [],
+  "suffix": "",
+  "meanx": 0.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 01",
+  "ko": "첫째갈비뼈",
+  "old": "제1늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3334",
+    "FMA7857",
+    "right first rib"
+   ]
+  ],
+  "name": "Rib 01_첫째갈비뼈(제1늑골)",
+  "id": "rib_01",
+  "left": [
+   "FJ3228"
+  ],
+  "suffix": "_right",
+  "meanx": -42.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 02",
+  "ko": "둘째갈비뼈",
+  "old": "제2늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3336",
+    "FMA7882",
+    "right second rib"
+   ]
+  ],
+  "name": "Rib 02_둘째갈비뼈(제2늑골)",
+  "id": "rib_02",
+  "left": [
+   "FJ3229"
+  ],
+  "suffix": "_right",
+  "meanx": -54.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 03",
+  "ko": "셋째갈비뼈",
+  "old": "제3늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3338",
+    "FMA7909",
+    "right third rib"
+   ]
+  ],
+  "name": "Rib 03_셋째갈비뼈(제3늑골)",
+  "id": "rib_03",
+  "left": [
+   "FJ3230"
+  ],
+  "suffix": "_right",
+  "meanx": -60.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 04",
+  "ko": "넷째갈비뼈",
+  "old": "제4늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3340",
+    "FMA7957",
+    "right fourth rib"
+   ]
+  ],
+  "name": "Rib 04_넷째갈비뼈(제4늑골)",
+  "id": "rib_04",
+  "left": [
+   "FJ3231"
+  ],
+  "suffix": "_right",
+  "meanx": -70.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 05",
+  "ko": "다섯째갈비뼈",
+  "old": "제5늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3342",
+    "FMA8066",
+    "right fifth rib"
+   ]
+  ],
+  "name": "Rib 05_다섯째갈비뼈(제5늑골)",
+  "id": "rib_05",
+  "left": [
+   "FJ3232"
+  ],
+  "suffix": "_right",
+  "meanx": -75.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 06",
+  "ko": "여섯째갈비뼈",
+  "old": "제6늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3344",
+    "FMA8175",
+    "right sixth rib"
+   ]
+  ],
+  "name": "Rib 06_여섯째갈비뼈(제6늑골)",
+  "id": "rib_06",
+  "left": [
+   "FJ3233"
+  ],
+  "suffix": "_right",
+  "meanx": -83.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 07",
+  "ko": "일곱째갈비뼈",
+  "old": "제7늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3346",
+    "FMA8229",
+    "right seventh rib"
+   ]
+  ],
+  "name": "Rib 07_일곱째갈비뼈(제7늑골)",
+  "id": "rib_07",
+  "left": [
+   "FJ3234"
+  ],
+  "suffix": "_right",
+  "meanx": -82.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 08",
+  "ko": "여덟째갈비뼈",
+  "old": "제8늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3347",
+    "FMA8283",
+    "right eighth rib"
+   ]
+  ],
+  "name": "Rib 08_여덟째갈비뼈(제8늑골)",
+  "id": "rib_08",
+  "left": [
+   "FJ3235"
+  ],
+  "suffix": "_right",
+  "meanx": -79.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 09",
+  "ko": "아홉째갈비뼈",
+  "old": "제9늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3348",
+    "FMA8364",
+    "right ninth rib"
+   ]
+  ],
+  "name": "Rib 09_아홉째갈비뼈(제9늑골)",
+  "id": "rib_09",
+  "left": [
+   "FJ3236"
+  ],
+  "suffix": "_right",
+  "meanx": -75.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 10",
+  "ko": "열째갈비뼈",
+  "old": "제10늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3330",
+    "FMA8445",
+    "right tenth rib"
+   ]
+  ],
+  "name": "Rib 10_열째갈비뼈(제10늑골)",
+  "id": "rib_10",
+  "left": [
+   "FJ3225"
+  ],
+  "suffix": "_right",
+  "meanx": -70.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 11",
+  "ko": "열한째갈비뼈",
+  "old": "제11늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3331",
+    "FMA8531",
+    "right eleventh rib"
+   ]
+  ],
+  "name": "Rib 11_열한째갈비뼈(제11늑골)",
+  "id": "rib_11",
+  "left": [
+   "FJ3226"
+  ],
+  "suffix": "_right",
+  "meanx": -66.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "03_가슴",
+  "en": "Rib 12",
+  "ko": "열두째갈비뼈",
+  "old": "제12늑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "superior"
+  ],
+  "parts": [
+   [
+    "FJ3332",
+    "FMA8533",
+    "right twelfth rib"
+   ]
+  ],
+  "name": "Rib 12_열두째갈비뼈(제12늑골)",
+  "id": "rib_12",
+  "left": [
+   "FJ3227"
+  ],
+  "suffix": "_right",
+  "meanx": -50.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "04_팔",
+  "en": "Clavicle",
+  "ko": "빗장뼈",
+  "old": "쇄골",
+  "views": [
+   "superior",
+   "inferior",
+   "anterior",
+   "posterior"
+  ],
+  "parts": [
+   [
+    "FJ3362",
+    "FMA13322",
+    "right clavicle"
+   ]
+  ],
+  "name": "Clavicle_빗장뼈(쇄골)",
+  "id": "clavicle",
+  "left": [
+   "FJ3237"
+  ],
+  "suffix": "_right",
+  "meanx": -78.9,
+  "done": true
+ },
+ {
+  "kind": "bone",
+  "region": "04_팔",
+  "en": "Scapula",
+  "ko": "어깨뼈",
+  "old": "견갑골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3384",
+    "FMA13395",
+    "right scapula"
+   ]
+  ],
+  "name": "Scapula_어깨뼈(견갑골)",
+  "id": "scapula",
+  "left": [
+   "FJ3279"
+  ],
+  "suffix": "_right",
+  "meanx": -118.9,
+  "done": true
+ },
+ {
+  "kind": "bone",
+  "region": "04_팔",
+  "en": "Humerus",
+  "ko": "위팔뼈",
+  "old": "상완골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3368",
+    "FMA23130",
+    "right humerus"
+   ]
+  ],
+  "name": "Humerus_위팔뼈(상완골)",
+  "id": "humerus",
+  "left": [
+   "FJ3262"
+  ],
+  "suffix": "_right",
+  "meanx": -184.2,
+  "done": true
+ },
+ {
+  "kind": "bone",
+  "region": "04_팔",
+  "en": "Radius",
+  "ko": "노뼈",
+  "old": "요골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3349",
+    "FMA23464",
+    "right radius"
+   ]
+  ],
+  "name": "Radius_노뼈(요골)",
+  "id": "radius",
+  "left": [
+   "FJ3277"
+  ],
+  "suffix": "_right",
+  "meanx": -250.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "04_팔",
+  "en": "Ulna",
+  "ko": "자뼈",
+  "old": "척골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3391",
+    "FMA23467",
+    "right ulna"
+   ]
+  ],
+  "name": "Ulna_자뼈(척골)",
+  "id": "ulna",
+  "left": [
+   "FJ3286"
+  ],
+  "suffix": "_right",
+  "meanx": -219.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Scaphoid",
+  "ko": "손배뼈",
+  "old": "주상골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3383",
+    "FMA24435",
+    "right scaphoid"
+   ]
+  ],
+  "name": "Scaphoid_손배뼈(주상골)",
+  "id": "scaphoid",
+  "left": [
+   "FJ3278"
+  ],
+  "suffix": "_right",
+  "meanx": -262.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Lunate",
+  "ko": "반달뼈",
+  "old": "월상골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3374",
+    "FMA24437",
+    "right lunate"
+   ]
+  ],
+  "name": "Lunate_반달뼈(월상골)",
+  "id": "lunate",
+  "left": [
+   "FJ3268"
+  ],
+  "suffix": "_right",
+  "meanx": -245.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Triquetral",
+  "ko": "세모뼈",
+  "old": "삼각골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3390",
+    "FMA24439",
+    "right triquetral"
+   ]
+  ],
+  "name": "Triquetral_세모뼈(삼각골)",
+  "id": "triquetral",
+  "left": [
+   "FJ3285"
+  ],
+  "suffix": "_right",
+  "meanx": -237.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Pisiform",
+  "ko": "콩알뼈",
+  "old": "두상골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3382",
+    "FMA24441",
+    "right pisiform"
+   ]
+  ],
+  "name": "Pisiform_콩알뼈(두상골)",
+  "id": "pisiform",
+  "left": [
+   "FJ3276"
+  ],
+  "suffix": "_right",
+  "meanx": -236.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Trapezium",
+  "ko": "큰마름뼈",
+  "old": "대능형골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3388",
+    "FMA24443",
+    "right trapezium"
+   ]
+  ],
+  "name": "Trapezium_큰마름뼈(대능형골)",
+  "id": "trapezium",
+  "left": [
+   "FJ3283"
+  ],
+  "suffix": "_right",
+  "meanx": -272.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Trapezoid",
+  "ko": "작은마름뼈",
+  "old": "소능형골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3389",
+    "FMA23725",
+    "right trapezoid"
+   ]
+  ],
+  "name": "Trapezoid_작은마름뼈(소능형골)",
+  "id": "trapezoid",
+  "left": [
+   "FJ3284"
+  ],
+  "suffix": "_right",
+  "meanx": -266.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Capitate",
+  "ko": "알머리뼈",
+  "old": "유두골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3361",
+    "FMA24446",
+    "right capitate"
+   ]
+  ],
+  "name": "Capitate_알머리뼈(유두골)",
+  "id": "capitate",
+  "left": [
+   "FJ3257"
+  ],
+  "suffix": "_right",
+  "meanx": -256.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Hamate",
+  "ko": "갈고리뼈",
+  "old": "유구골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3367",
+    "FMA24448",
+    "right hamate"
+   ]
+  ],
+  "name": "Hamate_갈고리뼈(유구골)",
+  "id": "hamate",
+  "left": [
+   "FJ3261"
+  ],
+  "suffix": "_right",
+  "meanx": -245.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Metacarpal 1",
+  "ko": "첫째손허리뼈",
+  "old": "제1중수골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3350",
+    "FMA24464",
+    "right first metacarpal bone"
+   ]
+  ],
+  "name": "Metacarpal 1_첫째손허리뼈(제1중수골)",
+  "id": "metacarpal_1",
+  "left": [
+   "FJ3240"
+  ],
+  "suffix": "_right",
+  "meanx": -293.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Metacarpal 2",
+  "ko": "둘째손허리뼈",
+  "old": "제2중수골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3352",
+    "FMA24466",
+    "right second metacarpal bone"
+   ]
+  ],
+  "name": "Metacarpal 2_둘째손허리뼈(제2중수골)",
+  "id": "metacarpal_2",
+  "left": [
+   "FJ3243"
+  ],
+  "suffix": "_right",
+  "meanx": -276.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Metacarpal 3",
+  "ko": "셋째손허리뼈",
+  "old": "제3중수골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3354",
+    "FMA24468",
+    "right third metacarpal bone"
+   ]
+  ],
+  "name": "Metacarpal 3_셋째손허리뼈(제3중수골)",
+  "id": "metacarpal_3",
+  "left": [
+   "FJ3246"
+  ],
+  "suffix": "_right",
+  "meanx": -261.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Metacarpal 4",
+  "ko": "넷째손허리뼈",
+  "old": "제4중수골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3356",
+    "FMA24470",
+    "right fourth metacarpal bone"
+   ]
+  ],
+  "name": "Metacarpal 4_넷째손허리뼈(제4중수골)",
+  "id": "metacarpal_4",
+  "left": [
+   "FJ3249"
+  ],
+  "suffix": "_right",
+  "meanx": -248.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Metacarpal 5",
+  "ko": "다섯째손허리뼈",
+  "old": "제5중수골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3358",
+    "FMA24472",
+    "right fifth metacarpal bone"
+   ]
+  ],
+  "name": "Metacarpal 5_다섯째손허리뼈(제5중수골)",
+  "id": "metacarpal_5",
+  "left": [
+   "FJ3252"
+  ],
+  "suffix": "_right",
+  "meanx": -235.6,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Proximal phalanx of thumb",
+  "ko": "엄지손가락 첫마디뼈",
+  "old": "제1수지 기절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3327",
+    "FMA24450",
+    "proximal phalanx of right thumb"
+   ]
+  ],
+  "name": "Proximal phalanx of thumb_엄지손가락 첫마디뼈(제1수지 기절골)",
+  "id": "proximal_phalanx_of_thumb",
+  "left": [
+   "FJ3318"
+  ],
+  "suffix": "_right",
+  "meanx": -309.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Distal phalanx of thumb",
+  "ko": "엄지손가락 끝마디뼈",
+  "old": "제1수지 말절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3198",
+    "FMA24459",
+    "distal phalanx of right thumb"
+   ]
+  ],
+  "name": "Distal phalanx of thumb_엄지손가락 끝마디뼈(제1수지 말절골)",
+  "id": "distal_phalanx_of_thumb",
+  "left": [
+   "FJ3188"
+  ],
+  "suffix": "_right",
+  "meanx": -317.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Proximal phalanx of index finger",
+  "ko": "집게손가락 첫마디뼈",
+  "old": "제2수지 기절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3322",
+    "FMA24451",
+    "proximal phalanx of right index finger"
+   ]
+  ],
+  "name": "Proximal phalanx of index finger_집게손가락 첫마디뼈(제2수지 기절골)",
+  "id": "proximal_phalanx_of_index_finger",
+  "left": [
+   "FJ3313"
+  ],
+  "suffix": "_right",
+  "meanx": -293.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Middle phalanx of index finger",
+  "ko": "집게손가락 중간마디뼈",
+  "old": "제2수지 중절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3303",
+    "FMA24455",
+    "middle phalanx of right index finger"
+   ]
+  ],
+  "name": "Middle phalanx of index finger_집게손가락 중간마디뼈(제2수지 중절골)",
+  "id": "middle_phalanx_of_index_finger",
+  "left": [
+   "FJ3296"
+  ],
+  "suffix": "_right",
+  "meanx": -302.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Distal phalanx of index finger",
+  "ko": "집게손가락 끝마디뼈",
+  "old": "제2수지 말절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3193",
+    "FMA24460",
+    "distal phalanx of right index finger"
+   ]
+  ],
+  "name": "Distal phalanx of index finger_집게손가락 끝마디뼈(제2수지 말절골)",
+  "id": "distal_phalanx_of_index_finger",
+  "left": [
+   "FJ3183"
+  ],
+  "suffix": "_right",
+  "meanx": -306.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Proximal phalanx of middle finger",
+  "ko": "가운데손가락 첫마디뼈",
+  "old": "제3수지 기절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3325",
+    "FMA24452",
+    "proximal phalanx of right middle finger"
+   ]
+  ],
+  "name": "Proximal phalanx of middle finger_가운데손가락 첫마디뼈(제3수지 기절골)",
+  "id": "proximal_phalanx_of_middle_finger",
+  "left": [
+   "FJ3316"
+  ],
+  "suffix": "_right",
+  "meanx": -269.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Middle phalanx of middle finger",
+  "ko": "가운데손가락 중간마디뼈",
+  "old": "제3수지 중절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3306",
+    "FMA24456",
+    "middle phalanx of right middle finger"
+   ]
+  ],
+  "name": "Middle phalanx of middle finger_가운데손가락 중간마디뼈(제3수지 중절골)",
+  "id": "middle_phalanx_of_middle_finger",
+  "left": [
+   "FJ3299"
+  ],
+  "suffix": "_right",
+  "meanx": -273.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Distal phalanx of middle finger",
+  "ko": "가운데손가락 끝마디뼈",
+  "old": "제3수지 말절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3196",
+    "FMA24461",
+    "distal phalanx of right middle finger"
+   ]
+  ],
+  "name": "Distal phalanx of middle finger_가운데손가락 끝마디뼈(제3수지 말절골)",
+  "id": "distal_phalanx_of_middle_finger",
+  "left": [
+   "FJ3186"
+  ],
+  "suffix": "_right",
+  "meanx": -276.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Proximal phalanx of ring finger",
+  "ko": "반지손가락 첫마디뼈",
+  "old": "제4수지 기절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3326",
+    "FMA24453",
+    "proximal phalanx of right ring finger"
+   ]
+  ],
+  "name": "Proximal phalanx of ring finger_반지손가락 첫마디뼈(제4수지 기절골)",
+  "id": "proximal_phalanx_of_ring_finger",
+  "left": [
+   "FJ3317"
+  ],
+  "suffix": "_right",
+  "meanx": -247.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Middle phalanx of ring finger",
+  "ko": "반지손가락 중간마디뼈",
+  "old": "제4수지 중절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3292",
+    "FMA24457",
+    "middle phalanx of right ring finger"
+   ]
+  ],
+  "name": "Middle phalanx of ring finger_반지손가락 중간마디뼈(제4수지 중절골)",
+  "id": "middle_phalanx_of_ring_finger",
+  "left": [
+   "FJ3291"
+  ],
+  "suffix": "_right",
+  "meanx": -249.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Distal phalanx of ring finger",
+  "ko": "반지손가락 끝마디뼈",
+  "old": "제4수지 말절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3197",
+    "FMA24462",
+    "distal phalanx of right ring finger"
+   ]
+  ],
+  "name": "Distal phalanx of ring finger_반지손가락 끝마디뼈(제4수지 말절골)",
+  "id": "distal_phalanx_of_ring_finger",
+  "left": [
+   "FJ3187"
+  ],
+  "suffix": "_right",
+  "meanx": -249.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Proximal phalanx of little finger",
+  "ko": "새끼손가락 첫마디뼈",
+  "old": "제5수지 기절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3323",
+    "FMA24454",
+    "proximal phalanx of right little finger"
+   ]
+  ],
+  "name": "Proximal phalanx of little finger_새끼손가락 첫마디뼈(제5수지 기절골)",
+  "id": "proximal_phalanx_of_little_finger",
+  "left": [
+   "FJ3314"
+  ],
+  "suffix": "_right",
+  "meanx": -227.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Middle phalanx of little finger",
+  "ko": "새끼손가락 중간마디뼈",
+  "old": "제5수지 중절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3304",
+    "FMA24458",
+    "middle phalanx of right little finger"
+   ]
+  ],
+  "name": "Middle phalanx of little finger_새끼손가락 중간마디뼈(제5수지 중절골)",
+  "id": "middle_phalanx_of_little_finger",
+  "left": [
+   "FJ3297"
+  ],
+  "suffix": "_right",
+  "meanx": -224.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "05_손",
+  "en": "Distal phalanx of little finger",
+  "ko": "새끼손가락 끝마디뼈",
+  "old": "제5수지 말절골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3194",
+    "FMA24463",
+    "distal phalanx of right little finger"
+   ]
+  ],
+  "name": "Distal phalanx of little finger_새끼손가락 끝마디뼈(제5수지 말절골)",
+  "id": "distal_phalanx_of_little_finger",
+  "left": [
+   "FJ3184"
+  ],
+  "suffix": "_right",
+  "meanx": -222.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "06_다리",
+  "en": "Hip bone",
+  "ko": "볼기뼈",
+  "old": "관골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3152",
+    "FMA16586",
+    "right hip bone"
+   ]
+  ],
+  "name": "Hip bone_볼기뼈(관골)",
+  "id": "hip_bone",
+  "left": [
+   "FJ3288"
+  ],
+  "suffix": "_right",
+  "meanx": -68.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "06_다리",
+  "en": "Femur",
+  "ko": "넙다리뼈",
+  "old": "대퇴골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3365",
+    "FMA24474",
+    "right femur"
+   ]
+  ],
+  "name": "Femur_넙다리뼈(대퇴골)",
+  "id": "femur",
+  "left": [
+   "FJ3259"
+  ],
+  "suffix": "_right",
+  "meanx": -91.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "06_다리",
+  "en": "Patella",
+  "ko": "무릎뼈",
+  "old": "슬개골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3381",
+    "FMA24486",
+    "right patella"
+   ]
+  ],
+  "name": "Patella_무릎뼈(슬개골)",
+  "id": "patella",
+  "left": [
+   "FJ3275"
+  ],
+  "suffix": "_right",
+  "meanx": -82.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "06_다리",
+  "en": "Tibia",
+  "ko": "정강뼈",
+  "old": "경골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3387",
+    "FMA24477",
+    "right tibia"
+   ]
+  ],
+  "name": "Tibia_정강뼈(경골)",
+  "id": "tibia",
+  "left": [
+   "FJ3282"
+  ],
+  "suffix": "_right",
+  "meanx": -71.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "06_다리",
+  "en": "Fibula",
+  "ko": "종아리뼈",
+  "old": "비골",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3366",
+    "FMA24480",
+    "right fibula"
+   ]
+  ],
+  "name": "Fibula_종아리뼈(비골)",
+  "id": "fibula",
+  "left": [
+   "FJ3260"
+  ],
+  "suffix": "_right",
+  "meanx": -100.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Talus",
+  "ko": "목말뼈",
+  "old": "거골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3385",
+    "FMA24482",
+    "right talus"
+   ]
+  ],
+  "name": "Talus_목말뼈(거골)",
+  "id": "talus",
+  "left": [
+   "FJ3280"
+  ],
+  "suffix": "_right",
+  "meanx": -71.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Calcaneus",
+  "ko": "발꿈치뼈",
+  "old": "종골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3360",
+    "FMA24497",
+    "right calcaneus"
+   ]
+  ],
+  "name": "Calcaneus_발꿈치뼈(종골)",
+  "id": "calcaneus",
+  "left": [
+   "FJ3256"
+  ],
+  "suffix": "_right",
+  "meanx": -75.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Navicular",
+  "ko": "발배뼈",
+  "old": "족주상골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3308",
+    "FMA24500",
+    "navicular bone of right foot"
+   ]
+  ],
+  "name": "Navicular_발배뼈(족주상골)",
+  "id": "navicular",
+  "left": [
+   "FJ3307"
+  ],
+  "suffix": "_right",
+  "meanx": -79.7,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Cuboid",
+  "ko": "입방뼈",
+  "old": "입방골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3364",
+    "FMA24528",
+    "right cuboid bone"
+   ]
+  ],
+  "name": "Cuboid_입방뼈(입방골)",
+  "id": "cuboid",
+  "left": [
+   "FJ3258"
+  ],
+  "suffix": "_right",
+  "meanx": -98.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Medial cuneiform",
+  "ko": "안쪽쐐기뼈",
+  "old": "내측설상골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3377",
+    "FMA24521",
+    "right medial cuneiform bone"
+   ]
+  ],
+  "name": "Medial cuneiform_안쪽쐐기뼈(내측설상골)",
+  "id": "medial_cuneiform",
+  "left": [
+   "FJ3271"
+  ],
+  "suffix": "_right",
+  "meanx": -80.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Intermediate cuneiform",
+  "ko": "중간쐐기뼈",
+  "old": "중간설상골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3370",
+    "FMA24523",
+    "right intermediate cuneiform bone"
+   ]
+  ],
+  "name": "Intermediate cuneiform_중간쐐기뼈(중간설상골)",
+  "id": "intermediate_cuneiform",
+  "left": [
+   "FJ3264"
+  ],
+  "suffix": "_right",
+  "meanx": -91.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Lateral cuneiform",
+  "ko": "가쪽쐐기뼈",
+  "old": "외측설상골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3373",
+    "FMA24525",
+    "right lateral cuneiform bone"
+   ]
+  ],
+  "name": "Lateral cuneiform_가쪽쐐기뼈(외측설상골)",
+  "id": "lateral_cuneiform",
+  "left": [
+   "FJ3267"
+  ],
+  "suffix": "_right",
+  "meanx": -97.6,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Sesamoid bones of foot",
+  "ko": "발종자뼈",
+  "old": "족종자골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3376",
+    "FMA45097",
+    "sesamoid bone of right foot"
+   ],
+   [
+    "FJ3372",
+    "FMA45097",
+    "sesamoid bone of right foot"
+   ]
+  ],
+  "name": "Sesamoid bones of foot_발종자뼈(족종자골)",
+  "id": "sesamoid_bones_of_foot",
+  "left": [
+   "FJ3266",
+   "FJ3270"
+  ],
+  "suffix": "_right",
+  "meanx": -94.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Metatarsal 1",
+  "ko": "첫째발허리뼈",
+  "old": "제1중족골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3351",
+    "FMA24507",
+    "right first metatarsal bone"
+   ]
+  ],
+  "name": "Metatarsal 1_첫째발허리뼈(제1중족골)",
+  "id": "metatarsal_1",
+  "left": [
+   "FJ3241"
+  ],
+  "suffix": "_right",
+  "meanx": -90.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Metatarsal 2",
+  "ko": "둘째발허리뼈",
+  "old": "제2중족골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3353",
+    "FMA24509",
+    "right second metatarsal bone"
+   ]
+  ],
+  "name": "Metatarsal 2_둘째발허리뼈(제2중족골)",
+  "id": "metatarsal_2",
+  "left": [
+   "FJ3244"
+  ],
+  "suffix": "_right",
+  "meanx": -105.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Metatarsal 3",
+  "ko": "셋째발허리뼈",
+  "old": "제3중족골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3355",
+    "FMA24511",
+    "right third metatarsal bone"
+   ]
+  ],
+  "name": "Metatarsal 3_셋째발허리뼈(제3중족골)",
+  "id": "metatarsal_3",
+  "left": [
+   "FJ3247"
+  ],
+  "suffix": "_right",
+  "meanx": -115.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Metatarsal 4",
+  "ko": "넷째발허리뼈",
+  "old": "제4중족골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3357",
+    "FMA24513",
+    "right fourth metatarsal bone"
+   ]
+  ],
+  "name": "Metatarsal 4_넷째발허리뼈(제4중족골)",
+  "id": "metatarsal_4",
+  "left": [
+   "FJ3250"
+  ],
+  "suffix": "_right",
+  "meanx": -119.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Metatarsal 5",
+  "ko": "다섯째발허리뼈",
+  "old": "제5중족골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3359",
+    "FMA24515",
+    "right fifth metatarsal bone"
+   ]
+  ],
+  "name": "Metatarsal 5_다섯째발허리뼈(제5중족골)",
+  "id": "metatarsal_5",
+  "left": [
+   "FJ3253"
+  ],
+  "suffix": "_right",
+  "meanx": -127.5,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Proximal phalanx of big toe",
+  "ko": "엄지발가락 첫마디뼈",
+  "old": "제1족지 기절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3310",
+    "FMA43253",
+    "proximal phalanx of right big toe"
+   ]
+  ],
+  "name": "Proximal phalanx of big toe_엄지발가락 첫마디뼈(제1족지 기절골)",
+  "id": "proximal_phalanx_of_big_toe",
+  "left": [
+   "FJ3329"
+  ],
+  "suffix": "_right",
+  "meanx": -103.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Distal phalanx of big toe",
+  "ko": "엄지발가락 끝마디뼈",
+  "old": "제1족지 말절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3192",
+    "FMA32650",
+    "distal phalanx of right big toe"
+   ]
+  ],
+  "name": "Distal phalanx of big toe_엄지발가락 끝마디뼈(제1족지 말절골)",
+  "id": "distal_phalanx_of_big_toe",
+  "left": [
+   "FJ3182"
+  ],
+  "suffix": "_right",
+  "meanx": -115.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Proximal phalanx of second toe",
+  "ko": "둘째발가락 첫마디뼈",
+  "old": "제2족지 기절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3319",
+    "FMA32634",
+    "proximal phalanx of right second toe"
+   ]
+  ],
+  "name": "Proximal phalanx of second toe_둘째발가락 첫마디뼈(제2족지 기절골)",
+  "id": "proximal_phalanx_of_second_toe",
+  "left": [
+   "FJ3328"
+  ],
+  "suffix": "_right",
+  "meanx": -123.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Middle phalanx of second toe",
+  "ko": "둘째발가락 중간마디뼈",
+  "old": "제2족지 중절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3300",
+    "FMA32642",
+    "middle phalanx of right second toe"
+   ]
+  ],
+  "name": "Middle phalanx of second toe_둘째발가락 중간마디뼈(제2족지 중절골)",
+  "id": "middle_phalanx_of_second_toe",
+  "left": [
+   "FJ3293"
+  ],
+  "suffix": "_right",
+  "meanx": -133.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Distal phalanx of second toe",
+  "ko": "둘째발가락 끝마디뼈",
+  "old": "제2족지 말절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3189",
+    "FMA32652",
+    "distal phalanx of right second toe"
+   ]
+  ],
+  "name": "Distal phalanx of second toe_둘째발가락 끝마디뼈(제2족지 말절골)",
+  "id": "distal_phalanx_of_second_toe",
+  "left": [
+   "FJ3179"
+  ],
+  "suffix": "_right",
+  "meanx": -138.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Proximal phalanx of third toe",
+  "ko": "셋째발가락 첫마디뼈",
+  "old": "제3족지 기절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3320",
+    "FMA32636",
+    "proximal phalanx of right third toe"
+   ]
+  ],
+  "name": "Proximal phalanx of third toe_셋째발가락 첫마디뼈(제3족지 기절골)",
+  "id": "proximal_phalanx_of_third_toe",
+  "left": [
+   "FJ3311"
+  ],
+  "suffix": "_right",
+  "meanx": -135.3,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Middle phalanx of third toe",
+  "ko": "셋째발가락 중간마디뼈",
+  "old": "제3족지 중절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3301",
+    "FMA32644",
+    "middle phalanx of right third toe"
+   ]
+  ],
+  "name": "Middle phalanx of third toe_셋째발가락 중간마디뼈(제3족지 중절골)",
+  "id": "middle_phalanx_of_third_toe",
+  "left": [
+   "FJ3294"
+  ],
+  "suffix": "_right",
+  "meanx": -145.1,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Distal phalanx of third toe",
+  "ko": "셋째발가락 끝마디뼈",
+  "old": "제3족지 말절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3190",
+    "FMA32654",
+    "distal phalanx of right third toe"
+   ]
+  ],
+  "name": "Distal phalanx of third toe_셋째발가락 끝마디뼈(제3족지 말절골)",
+  "id": "distal_phalanx_of_third_toe",
+  "left": [
+   "FJ3180"
+  ],
+  "suffix": "_right",
+  "meanx": -151.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Proximal phalanx of fourth toe",
+  "ko": "넷째발가락 첫마디뼈",
+  "old": "제4족지 기절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3321",
+    "FMA32638",
+    "proximal phalanx of right fourth toe"
+   ]
+  ],
+  "name": "Proximal phalanx of fourth toe_넷째발가락 첫마디뼈(제4족지 기절골)",
+  "id": "proximal_phalanx_of_fourth_toe",
+  "left": [
+   "FJ3312"
+  ],
+  "suffix": "_right",
+  "meanx": -145.0,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Middle phalanx of fourth toe",
+  "ko": "넷째발가락 중간마디뼈",
+  "old": "제4족지 중절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3302",
+    "FMA32646",
+    "middle phalanx of right fourth toe"
+   ]
+  ],
+  "name": "Middle phalanx of fourth toe_넷째발가락 중간마디뼈(제4족지 중절골)",
+  "id": "middle_phalanx_of_fourth_toe",
+  "left": [
+   "FJ3295"
+  ],
+  "suffix": "_right",
+  "meanx": -155.2,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Distal phalanx of fourth toe",
+  "ko": "넷째발가락 끝마디뼈",
+  "old": "제4족지 말절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3191",
+    "FMA32656",
+    "distal phalanx of right fourth toe"
+   ]
+  ],
+  "name": "Distal phalanx of fourth toe_넷째발가락 끝마디뼈(제4족지 말절골)",
+  "id": "distal_phalanx_of_fourth_toe",
+  "left": [
+   "FJ3181"
+  ],
+  "suffix": "_right",
+  "meanx": -159.8,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Proximal phalanx of little toe",
+  "ko": "새끼발가락 첫마디뼈",
+  "old": "제5족지 기절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3324",
+    "FMA32640",
+    "proximal phalanx of right little toe"
+   ]
+  ],
+  "name": "Proximal phalanx of little toe_새끼발가락 첫마디뼈(제5족지 기절골)",
+  "id": "proximal_phalanx_of_little_toe",
+  "left": [
+   "FJ3315"
+  ],
+  "suffix": "_right",
+  "meanx": -154.4,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Middle phalanx of little toe",
+  "ko": "새끼발가락 중간마디뼈",
+  "old": "제5족지 중절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3305",
+    "FMA230986",
+    "middle phalanx of right little toe"
+   ]
+  ],
+  "name": "Middle phalanx of little toe_새끼발가락 중간마디뼈(제5족지 중절골)",
+  "id": "middle_phalanx_of_little_toe",
+  "left": [
+   "FJ3298"
+  ],
+  "suffix": "_right",
+  "meanx": -161.9,
+  "done": false
+ },
+ {
+  "kind": "bone",
+  "region": "07_발",
+  "en": "Distal phalanx of little toe",
+  "ko": "새끼발가락 끝마디뼈",
+  "old": "제5족지 말절골",
+  "views": [
+   "superior",
+   "inferior",
+   "lateral",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ3195",
+    "FMA32658",
+    "distal phalanx of right little toe"
+   ]
+  ],
+  "name": "Distal phalanx of little toe_새끼발가락 끝마디뼈(제5족지 말절골)",
+  "id": "distal_phalanx_of_little_toe",
+  "left": [
+   "FJ3185"
+  ],
+  "suffix": "_right",
+  "meanx": -166.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Sternocleidomastoid",
+  "ko": "목빗근",
+  "old": "흉쇄유돌근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1595",
+    "FMA13408",
+    "right sternocleidomastoid"
+   ]
+  ],
+  "name": "Sternocleidomastoid_목빗근(흉쇄유돌근)",
+  "id": "sternocleidomastoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -39.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Platysma",
+  "ko": "넓은목근",
+  "old": "광경근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1587",
+    "FMA45739",
+    "right platysma"
+   ]
+  ],
+  "name": "Platysma_넓은목근(광경근)",
+  "id": "platysma",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -41.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Digastric",
+  "ko": "두힘살근",
+  "old": "악이복근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1556",
+    "FMA46292",
+    "right digastric"
+   ],
+   [
+    "FJ1579",
+    "FMA46292",
+    "right digastric"
+   ],
+   [
+    "FJ1581",
+    "FMA258850",
+    "right intermediate tendon"
+   ]
+  ],
+  "name": "Digastric_두힘살근(악이복근)",
+  "id": "digastric",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -21.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Stylohyoid",
+  "ko": "붓목뿔근",
+  "old": "경상설골근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1598",
+    "FMA45826",
+    "right stylohyoid"
+   ]
+  ],
+  "name": "Stylohyoid_붓목뿔근(경상설골근)",
+  "id": "stylohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -23.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Mylohyoid",
+  "ko": "턱목뿔근",
+  "old": "악설골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1583",
+    "FMA46321",
+    "right mylohyoid"
+   ]
+  ],
+  "name": "Mylohyoid_턱목뿔근(악설골근)",
+  "id": "mylohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -9.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Geniohyoid",
+  "ko": "턱끝목뿔근",
+  "old": "이설골근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1580",
+    "FMA46326",
+    "right geniohyoid"
+   ]
+  ],
+  "name": "Geniohyoid_턱끝목뿔근(이설골근)",
+  "id": "geniohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -4.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Sternohyoid",
+  "ko": "복장목뿔근",
+  "old": "흉골설골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1596",
+    "FMA13346",
+    "right sternohyoid"
+   ]
+  ],
+  "name": "Sternohyoid_복장목뿔근(흉골설골근)",
+  "id": "sternohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -13.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Sternothyroid",
+  "ko": "복장방패근",
+  "old": "흉골갑상근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1597",
+    "FMA13350",
+    "right sternothyroid"
+   ]
+  ],
+  "name": "Sternothyroid_복장방패근(흉골갑상근)",
+  "id": "sternothyroid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -14.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Thyrohyoid",
+  "ko": "방패목뿔근",
+  "old": "갑상설골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1599",
+    "FMA13352",
+    "right thyrohyoid"
+   ]
+  ],
+  "name": "Thyrohyoid_방패목뿔근(갑상설골근)",
+  "id": "thyrohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -13.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Omohyoid",
+  "ko": "어깨목뿔근",
+  "old": "견갑설골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1586",
+    "FMA13348",
+    "right omohyoid"
+   ]
+  ],
+  "name": "Omohyoid_어깨목뿔근(견갑설골근)",
+  "id": "omohyoid",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -63.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Scalenus anterior",
+  "ko": "앞목갈비근",
+  "old": "전사각근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1592",
+    "FMA13392",
+    "right scalenus anterior"
+   ]
+  ],
+  "name": "Scalenus anterior_앞목갈비근(전사각근)",
+  "id": "scalenus_anterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -33.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Scalenus medius",
+  "ko": "중간목갈비근",
+  "old": "중사각근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1593",
+    "FMA13390",
+    "right scalenus medius"
+   ]
+  ],
+  "name": "Scalenus medius_중간목갈비근(중사각근)",
+  "id": "scalenus_medius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -35.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Scalenus posterior",
+  "ko": "뒤목갈비근",
+  "old": "후사각근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1594",
+    "FMA13388",
+    "right scalenus posterior"
+   ]
+  ],
+  "name": "Scalenus posterior_뒤목갈비근(후사각근)",
+  "id": "scalenus_posterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -48.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Longus colli",
+  "ko": "긴목근",
+  "old": "경장근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1600",
+    "FMA46280",
+    "superior oblique part of longus colli"
+   ],
+   [
+    "FJ1601",
+    "FMA46282",
+    "vertical intermediate part of longus colli"
+   ],
+   [
+    "FJ1557",
+    "FMA46281",
+    "inferior oblique part of longus colli"
+   ]
+  ],
+  "name": "Longus colli_긴목근(경장근)",
+  "id": "longus_colli",
+  "left": [],
+  "suffix": "_right",
+  "mirror": true,
+  "meanx": 10.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Longus capitis",
+  "ko": "긴머리근",
+  "old": "두장근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1582",
+    "FMA46309",
+    "right longus capitis"
+   ]
+  ],
+  "name": "Longus capitis_긴머리근(두장근)",
+  "id": "longus_capitis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -18.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Rectus capitis anterior",
+  "ko": "앞머리곧은근",
+  "old": "전두직근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1588",
+    "FMA46313",
+    "right rectus capitis anterior"
+   ]
+  ],
+  "name": "Rectus capitis anterior_앞머리곧은근(전두직근)",
+  "id": "rectus_capitis_anterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -17.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Rectus capitis lateralis",
+  "ko": "가쪽머리곧은근",
+  "old": "외측두직근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1591",
+    "FMA46317",
+    "right rectus capitis lateralis"
+   ]
+  ],
+  "name": "Rectus capitis lateralis_가쪽머리곧은근(외측두직근)",
+  "id": "rectus_capitis_lateralis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -36.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Rectus capitis posterior major",
+  "ko": "큰뒤머리곧은근",
+  "old": "대후두직근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1589",
+    "FMA32530",
+    "right rectus capitis posterior major"
+   ]
+  ],
+  "name": "Rectus capitis posterior major_큰뒤머리곧은근(대후두직근)",
+  "id": "rectus_capitis_posterior_major",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -21.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Rectus capitis posterior minor",
+  "ko": "작은뒤머리곧은근",
+  "old": "소후두직근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1590",
+    "FMA32532",
+    "right rectus capitis posterior minor"
+   ]
+  ],
+  "name": "Rectus capitis posterior minor_작은뒤머리곧은근(소후두직근)",
+  "id": "rectus_capitis_posterior_minor",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -11.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Obliquus capitis superior",
+  "ko": "위머리빗근",
+  "old": "상두사근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1585",
+    "FMA32534",
+    "right obliquus capitis superior"
+   ]
+  ],
+  "name": "Obliquus capitis superior_위머리빗근(상두사근)",
+  "id": "obliquus_capitis_superior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -38.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Obliquus capitis inferior",
+  "ko": "아래머리빗근",
+  "old": "하두사근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1584",
+    "FMA32536",
+    "right obliquus capitis inferior"
+   ]
+  ],
+  "name": "Obliquus capitis inferior_아래머리빗근(하두사근)",
+  "id": "obliquus_capitis_inferior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -20.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Splenius capitis",
+  "ko": "머리널판근",
+  "old": "두판상근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1545",
+    "FMA22728",
+    "right splenius capitis"
+   ]
+  ],
+  "name": "Splenius capitis_머리널판근(두판상근)",
+  "id": "splenius_capitis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -19.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Splenius cervicis",
+  "ko": "목널판근",
+  "old": "경판상근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1546",
+    "FMA22726",
+    "right splenius cervicis"
+   ]
+  ],
+  "name": "Splenius cervicis_목널판근(경판상근)",
+  "id": "splenius_cervicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -12.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Genioglossus",
+  "ko": "턱끝혀근",
+  "old": "이설근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2750",
+    "FMA46698",
+    "right genioglossus"
+   ]
+  ],
+  "name": "Genioglossus_턱끝혀근(이설근)",
+  "id": "genioglossus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -4.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Hyoglossus",
+  "ko": "목뿔혀근",
+  "old": "설골설근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2751",
+    "FMA46703",
+    "right hyoglossus"
+   ]
+  ],
+  "name": "Hyoglossus_목뿔혀근(설골설근)",
+  "id": "hyoglossus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -10.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Levator palpebrae superioris",
+  "ko": "위눈꺼풀올림근",
+  "old": "상안검거근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1357",
+    "FMA49048",
+    "right levator palpebrae superioris"
+   ]
+  ],
+  "name": "Levator palpebrae superioris_위눈꺼풀올림근(상안검거근)",
+  "id": "levator_palpebrae_superioris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -29.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Superior rectus",
+  "ko": "위곧은근",
+  "old": "상직근",
+  "best": "superior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1374",
+    "FMA49044",
+    "right superior rectus"
+   ]
+  ],
+  "name": "Superior rectus_위곧은근(상직근)",
+  "id": "superior_rectus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -27.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Inferior rectus",
+  "ko": "아래곧은근",
+  "old": "하직근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1346",
+    "FMA49046",
+    "right inferior rectus"
+   ]
+  ],
+  "name": "Inferior rectus_아래곧은근(하직근)",
+  "id": "inferior_rectus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -24.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Lateral rectus",
+  "ko": "가쪽곧은근",
+  "old": "외직근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1355",
+    "FMA49054",
+    "right lateral rectus"
+   ]
+  ],
+  "name": "Lateral rectus_가쪽곧은근(외직근)",
+  "id": "lateral_rectus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -37.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Medial rectus",
+  "ko": "안쪽곧은근",
+  "old": "내직근",
+  "best": "superior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1359",
+    "FMA49056",
+    "right medial rectus"
+   ]
+  ],
+  "name": "Medial rectus_안쪽곧은근(내직근)",
+  "id": "medial_rectus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -17.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Superior oblique",
+  "ko": "위빗근",
+  "old": "상사근",
+  "best": "superior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1373",
+    "FMA49052",
+    "right superior oblique"
+   ]
+  ],
+  "name": "Superior oblique_위빗근(상사근)",
+  "id": "superior_oblique",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -23.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "01_머리와목",
+  "en": "Inferior oblique",
+  "ko": "아래빗근",
+  "old": "하사근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1345",
+    "FMA49050",
+    "right inferior oblique"
+   ]
+  ],
+  "name": "Inferior oblique_아래빗근(하사근)",
+  "id": "inferior_oblique",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -33.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Trapezius",
+  "ko": "등세모근",
+  "old": "승모근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1520",
+    "FMA33581",
+    "ascending part of right trapezius"
+   ],
+   [
+    "FJ1554",
+    "FMA33584",
+    "transverse part of right trapezius"
+   ],
+   [
+    "FJ1521",
+    "FMA33586",
+    "descending part of right trapezius"
+   ]
+  ],
+  "name": "Trapezius_등세모근(승모근)",
+  "id": "trapezius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -42.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Rhomboid major",
+  "ko": "큰마름근",
+  "old": "대능형근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1536",
+    "FMA13381",
+    "right rhomboid major"
+   ]
+  ],
+  "name": "Rhomboid major_큰마름근(대능형근)",
+  "id": "rhomboid_major",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -34.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Rhomboid minor",
+  "ko": "작은마름근",
+  "old": "소능형근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1537",
+    "FMA13383",
+    "right rhomboid minor"
+   ]
+  ],
+  "name": "Rhomboid minor_작은마름근(소능형근)",
+  "id": "rhomboid_minor",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -30.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Levator scapulae",
+  "ko": "어깨올림근",
+  "old": "견갑거근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1532",
+    "FMA32540",
+    "right levator scapulae"
+   ]
+  ],
+  "name": "Levator scapulae_어깨올림근(견갑거근)",
+  "id": "levator_scapulae",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -46.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Serratus posterior superior",
+  "ko": "위뒤톱니근",
+  "old": "상후거근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1542",
+    "FMA13403",
+    "right serratus posterior superior"
+   ]
+  ],
+  "name": "Serratus posterior superior_위뒤톱니근(상후거근)",
+  "id": "serratus_posterior_superior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -50.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Serratus posterior inferior",
+  "ko": "아래뒤톱니근",
+  "old": "하후거근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1541",
+    "FMA13405",
+    "right serratus posterior inferior"
+   ]
+  ],
+  "name": "Serratus posterior inferior_아래뒤톱니근(하후거근)",
+  "id": "serratus_posterior_inferior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -41.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Iliocostalis cervicis",
+  "ko": "목엉덩갈비근",
+  "old": "경장늑근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1526",
+    "FMA22744",
+    "right iliocostalis cervicis"
+   ]
+  ],
+  "name": "Iliocostalis cervicis_목엉덩갈비근(경장늑근)",
+  "id": "iliocostalis_cervicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -52.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Iliocostalis thoracis",
+  "ko": "등엉덩갈비근",
+  "old": "흉장늑근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1528",
+    "FMA22742",
+    "right iliocostalis thoracis"
+   ]
+  ],
+  "name": "Iliocostalis thoracis_등엉덩갈비근(흉장늑근)",
+  "id": "iliocostalis_thoracis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -69.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Iliocostalis lumborum",
+  "ko": "허리엉덩갈비근",
+  "old": "요장늑근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1527",
+    "FMA22740",
+    "right iliocostalis lumborum"
+   ]
+  ],
+  "name": "Iliocostalis lumborum_허리엉덩갈비근(요장늑근)",
+  "id": "iliocostalis_lumborum",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -49.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Longissimus capitis",
+  "ko": "머리가장긴근",
+  "old": "두최장근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1533",
+    "FMA22754",
+    "right longissimus capitis"
+   ]
+  ],
+  "name": "Longissimus capitis_머리가장긴근(두최장근)",
+  "id": "longissimus_capitis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -35.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Longissimus cervicis",
+  "ko": "목가장긴근",
+  "old": "경최장근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1534",
+    "FMA22757",
+    "right longissimus cervicis"
+   ]
+  ],
+  "name": "Longissimus cervicis_목가장긴근(경최장근)",
+  "id": "longissimus_cervicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -30.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Longissimus thoracis",
+  "ko": "등가장긴근",
+  "old": "흉최장근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1535",
+    "FMA22751",
+    "right longissimus thoracis"
+   ]
+  ],
+  "name": "Longissimus thoracis_등가장긴근(흉최장근)",
+  "id": "longissimus_thoracis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -33.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Spinalis thoracis",
+  "ko": "등가시근",
+  "old": "흉극근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1544",
+    "FMA22779",
+    "right spinalis thoracis"
+   ]
+  ],
+  "name": "Spinalis thoracis_등가시근(흉극근)",
+  "id": "spinalis_thoracis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -4.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Semispinalis capitis",
+  "ko": "머리반가시근",
+  "old": "두반극근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1538",
+    "FMA22876",
+    "right semispinalis capitis"
+   ]
+  ],
+  "name": "Semispinalis capitis_머리반가시근(두반극근)",
+  "id": "semispinalis_capitis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -26.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Semispinalis cervicis",
+  "ko": "목반가시근",
+  "old": "경반극근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1539",
+    "FMA22874",
+    "right semispinalis cervicis"
+   ]
+  ],
+  "name": "Semispinalis cervicis_목반가시근(경반극근)",
+  "id": "semispinalis_cervicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -15.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Semispinalis thoracis",
+  "ko": "등반가시근",
+  "old": "흉반극근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1540",
+    "FMA22872",
+    "right semispinalis thoracis"
+   ]
+  ],
+  "name": "Semispinalis thoracis_등반가시근(흉반극근)",
+  "id": "semispinalis_thoracis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -14.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Pectoralis major",
+  "ko": "큰가슴근",
+  "old": "대흉근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1447",
+    "FMA34690",
+    "clavicular part of right pectoralis major"
+   ],
+   [
+    "FJ1464",
+    "FMA79979",
+    "sternocostal part of right pectoralis major"
+   ],
+   [
+    "FJ1446",
+    "FMA45874",
+    "abdominal part of right pectoralis major"
+   ]
+  ],
+  "name": "Pectoralis major_큰가슴근(대흉근)",
+  "id": "pectoralis_major",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -102.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Pectoralis minor",
+  "ko": "작은가슴근",
+  "old": "소흉근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1456",
+    "FMA13375",
+    "right pectoralis minor"
+   ]
+  ],
+  "name": "Pectoralis minor_작은가슴근(소흉근)",
+  "id": "pectoralis_minor",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -102.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Subclavius",
+  "ko": "빗장밑근",
+  "old": "쇄골하근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1460",
+    "FMA13412",
+    "right subclavius"
+   ]
+  ],
+  "name": "Subclavius_빗장밑근(쇄골하근)",
+  "id": "subclavius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -64.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Serratus anterior",
+  "ko": "앞톱니근",
+  "old": "전거근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1459",
+    "FMA13398",
+    "right serratus anterior"
+   ]
+  ],
+  "name": "Serratus anterior_앞톱니근(전거근)",
+  "id": "serratus_anterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -110.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Transversus thoracis",
+  "ko": "가슴가로근",
+  "old": "흉횡근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1461",
+    "FMA9761",
+    "right transversus thoracis"
+   ]
+  ],
+  "name": "Transversus thoracis_가슴가로근(흉횡근)",
+  "id": "transversus_thoracis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -29.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "External intercostal",
+  "ko": "바깥갈비사이근",
+  "old": "외늑간근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1451",
+    "FMA9756",
+    "external intercostal muscle"
+   ]
+  ],
+  "name": "External intercostal_바깥갈비사이근(외늑간근)",
+  "id": "external_intercostal",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -94.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Internal intercostal",
+  "ko": "속갈비사이근",
+  "old": "내늑간근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1455",
+    "FMA9757",
+    "internal intercostal muscle"
+   ]
+  ],
+  "name": "Internal intercostal_속갈비사이근(내늑간근)",
+  "id": "internal_intercostal",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -100.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "Diaphragm",
+  "ko": "가로막",
+  "old": "횡격막",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ3131",
+    "FMA13295",
+    "diaphragm"
+   ]
+  ],
+  "name": "Diaphragm_가로막(횡격막)",
+  "id": "diaphragm",
+  "left": [],
+  "suffix": "",
+  "meanx": -6.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "02_몸통",
+  "en": "External oblique",
+  "ko": "배바깥빗근",
+  "old": "외복사근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1452",
+    "FMA13336",
+    "right external oblique"
+   ]
+  ],
+  "name": "External oblique_배바깥빗근(외복사근)",
+  "id": "external_oblique",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -62.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "03_어깨와위팔",
+  "en": "Teres major",
+  "ko": "큰원근",
+  "old": "대원근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1507",
+    "FMA32551",
+    "right teres major"
+   ]
+  ],
+  "name": "Teres major_큰원근(대원근)",
+  "id": "teres_major",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -132.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "03_어깨와위팔",
+  "en": "Coracobrachialis",
+  "ko": "부리위팔근",
+  "old": "오훼완근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1488",
+    "FMA37665",
+    "right coracobrachialis"
+   ]
+  ],
+  "name": "Coracobrachialis_부리위팔근(오훼완근)",
+  "id": "coracobrachialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -158.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "03_어깨와위팔",
+  "en": "Brachialis",
+  "ko": "위팔근",
+  "old": "상완근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1486",
+    "FMA37668",
+    "right brachialis"
+   ]
+  ],
+  "name": "Brachialis_위팔근(상완근)",
+  "id": "brachialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -207.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "03_어깨와위팔",
+  "en": "Triceps brachii",
+  "ko": "위팔세갈래근",
+  "old": "상완삼두근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1479",
+    "FMA37699",
+    "long head of right triceps brachii"
+   ],
+   [
+    "FJ1477",
+    "FMA37697",
+    "lateral head of right triceps brachii"
+   ],
+   [
+    "FJ1480",
+    "FMA37695",
+    "medial head of right triceps brachii"
+   ]
+  ],
+  "name": "Triceps brachii_위팔세갈래근(상완삼두근)",
+  "id": "triceps_brachii",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -194.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "03_어깨와위팔",
+  "en": "Anconeus",
+  "ko": "팔꿈치근",
+  "old": "주근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1485",
+    "FMA37705",
+    "right anconeus"
+   ]
+  ],
+  "name": "Anconeus_팔꿈치근(주근)",
+  "id": "anconeus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -218.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Brachioradialis",
+  "ko": "위팔노근",
+  "old": "상완요골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1487",
+    "FMA38486",
+    "right brachioradialis"
+   ]
+  ],
+  "name": "Brachioradialis_위팔노근(상완요골근)",
+  "id": "brachioradialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -251.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Pronator teres",
+  "ko": "원엎침근",
+  "old": "원회내근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1474",
+    "FMA38560",
+    "humeral head of right pronator teres"
+   ],
+   [
+    "FJ1516",
+    "FMA38562",
+    "ulnar head of right pronator teres"
+   ]
+  ],
+  "name": "Pronator teres_원엎침근(원회내근)",
+  "id": "pronator_teres",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -237.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Flexor carpi radialis",
+  "ko": "노쪽손목굽힘근",
+  "old": "요측수근굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1496",
+    "FMA38460",
+    "right flexor carpi radialis"
+   ]
+  ],
+  "name": "Flexor carpi radialis_노쪽손목굽힘근(요측수근굴근)",
+  "id": "flexor_carpi_radialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -224.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Palmaris longus",
+  "ko": "긴손바닥근",
+  "old": "장장근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1502",
+    "FMA38463",
+    "right palmaris longus"
+   ]
+  ],
+  "name": "Palmaris longus_긴손바닥근(장장근)",
+  "id": "palmaris_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -243.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Flexor carpi ulnaris",
+  "ko": "자쪽손목굽힘근",
+  "old": "척측수근굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1473",
+    "FMA38617",
+    "humeral head of right flexor carpi ulnaris"
+   ],
+   [
+    "FJ1518",
+    "FMA38619",
+    "ulnar head of right flexor carpi ulnaris"
+   ]
+  ],
+  "name": "Flexor carpi ulnaris_자쪽손목굽힘근(척측수근굴근)",
+  "id": "flexor_carpi_ulnaris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -206.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Flexor digitorum superficialis",
+  "ko": "얕은손가락굽힘근",
+  "old": "천지굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1475",
+    "FMA38470",
+    "right flexor digitorum superficialis"
+   ],
+   [
+    "FJ1499",
+    "FMA38470",
+    "right flexor digitorum superficialis"
+   ]
+  ],
+  "name": "Flexor digitorum superficialis_얕은손가락굽힘근(천지굴근)",
+  "id": "flexor_digitorum_superficialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -236.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Flexor digitorum profundus",
+  "ko": "깊은손가락굽힘근",
+  "old": "심지굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1497",
+    "FMA38479",
+    "right flexor digitorum profundus"
+   ]
+  ],
+  "name": "Flexor digitorum profundus_깊은손가락굽힘근(심지굴근)",
+  "id": "flexor_digitorum_profundus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -245.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Flexor pollicis longus",
+  "ko": "긴엄지굽힘근",
+  "old": "장무지굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1498",
+    "FMA38482",
+    "right flexor pollicis longus"
+   ]
+  ],
+  "name": "Flexor pollicis longus_긴엄지굽힘근(장무지굴근)",
+  "id": "flexor_pollicis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -271.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Pronator quadratus",
+  "ko": "네모엎침근",
+  "old": "방형회내근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1503",
+    "FMA38454",
+    "right pronator quadratus"
+   ]
+  ],
+  "name": "Pronator quadratus_네모엎침근(방형회내근)",
+  "id": "pronator_quadratus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -237.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor carpi radialis longus",
+  "ko": "긴노쪽손목폄근",
+  "old": "장요측수근신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1490",
+    "FMA38495",
+    "right extensor carpi radialis longus"
+   ]
+  ],
+  "name": "Extensor carpi radialis longus_긴노쪽손목폄근(장요측수근신근)",
+  "id": "extensor_carpi_radialis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -255.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor carpi radialis brevis",
+  "ko": "짧은노쪽손목폄근",
+  "old": "단요측수근신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1489",
+    "FMA38498",
+    "right extensor carpi radialis brevis"
+   ]
+  ],
+  "name": "Extensor carpi radialis brevis_짧은노쪽손목폄근(단요측수근신근)",
+  "id": "extensor_carpi_radialis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -252.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor digitorum",
+  "ko": "손가락폄근",
+  "old": "총지신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1492",
+    "FMA38501",
+    "right extensor digitorum"
+   ]
+  ],
+  "name": "Extensor digitorum_손가락폄근(총지신근)",
+  "id": "extensor_digitorum",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -256.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor digiti minimi",
+  "ko": "새끼폄근",
+  "old": "소지신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1491",
+    "FMA38504",
+    "right extensor digiti minimi"
+   ]
+  ],
+  "name": "Extensor digiti minimi_새끼폄근(소지신근)",
+  "id": "extensor_digiti_minimi",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -235.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor carpi ulnaris",
+  "ko": "자쪽손목폄근",
+  "old": "척측수근신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1472",
+    "FMA38507",
+    "right extensor carpi ulnaris"
+   ],
+   [
+    "FJ1517",
+    "FMA38507",
+    "right extensor carpi ulnaris"
+   ]
+  ],
+  "name": "Extensor carpi ulnaris_자쪽손목폄근(척측수근신근)",
+  "id": "extensor_carpi_ulnaris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -227.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Supinator",
+  "ko": "손뒤침근",
+  "old": "회외근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1505",
+    "FMA38513",
+    "right supinator"
+   ]
+  ],
+  "name": "Supinator_손뒤침근(회외근)",
+  "id": "supinator",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -240.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Abductor pollicis longus",
+  "ko": "긴엄지벌림근",
+  "old": "장무지외전근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1484",
+    "FMA38516",
+    "right abductor pollicis longus"
+   ]
+  ],
+  "name": "Abductor pollicis longus_긴엄지벌림근(장무지외전근)",
+  "id": "abductor_pollicis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -255.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor pollicis brevis",
+  "ko": "짧은엄지폄근",
+  "old": "단무지신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1494",
+    "FMA38519",
+    "right extensor pollicis brevis"
+   ]
+  ],
+  "name": "Extensor pollicis brevis_짧은엄지폄근(단무지신근)",
+  "id": "extensor_pollicis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -271.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor pollicis longus",
+  "ko": "긴엄지폄근",
+  "old": "장무지신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1495",
+    "FMA38522",
+    "right extensor pollicis longus"
+   ]
+  ],
+  "name": "Extensor pollicis longus_긴엄지폄근(장무지신근)",
+  "id": "extensor_pollicis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -272.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "04_아래팔",
+  "en": "Extensor indicis",
+  "ko": "집게폄근",
+  "old": "시지신근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1493",
+    "FMA38525",
+    "right extensor indicis"
+   ]
+  ],
+  "name": "Extensor indicis_집게폄근(시지신근)",
+  "id": "extensor_indicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -258.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Abductor pollicis brevis",
+  "ko": "짧은엄지벌림근",
+  "old": "단무지외전근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1483",
+    "FMA37386",
+    "right abductor pollicis brevis"
+   ]
+  ],
+  "name": "Abductor pollicis brevis_짧은엄지벌림근(단무지외전근)",
+  "id": "abductor_pollicis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -277.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Flexor pollicis brevis",
+  "ko": "짧은엄지굽힘근",
+  "old": "단무지굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1514",
+    "FMA65198",
+    "superficial head of right flexor pollicis brevis"
+   ]
+  ],
+  "name": "Flexor pollicis brevis_짧은엄지굽힘근(단무지굴근)",
+  "id": "flexor_pollicis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -268.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Opponens pollicis",
+  "ko": "엄지맞섬근",
+  "old": "무지대립근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1501",
+    "FMA37390",
+    "right opponens pollicis"
+   ]
+  ],
+  "name": "Opponens pollicis_엄지맞섬근(무지대립근)",
+  "id": "opponens_pollicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -283.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Adductor pollicis",
+  "ko": "엄지모음근",
+  "old": "무지내전근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1481",
+    "FMA46121",
+    "oblique head of right adductor pollicis"
+   ],
+   [
+    "FJ1515",
+    "FMA46123",
+    "transverse head of right adductor pollicis"
+   ]
+  ],
+  "name": "Adductor pollicis_엄지모음근(무지내전근)",
+  "id": "adductor_pollicis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -273.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Abductor digiti minimi (hand)",
+  "ko": "새끼벌림근",
+  "old": "소지외전근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1466",
+    "FMA37396",
+    "abductor digiti minimi of right hand"
+   ]
+  ],
+  "name": "Abductor digiti minimi (hand)_새끼벌림근(소지외전근)",
+  "id": "abductor_digiti_minimi_hand",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -228.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Flexor digiti minimi brevis (hand)",
+  "ko": "짧은새끼굽힘근",
+  "old": "단소지굴근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1470",
+    "FMA37398",
+    "flexor digiti minimi brevis of right hand"
+   ]
+  ],
+  "name": "Flexor digiti minimi brevis (hand)_짧은새끼굽힘근(단소지굴근)",
+  "id": "flexor_digiti_minimi_brevis_hand",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -232.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Opponens digiti minimi (hand)",
+  "ko": "새끼맞섬근",
+  "old": "소지대립근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1482",
+    "FMA37400",
+    "opponens digiti minimi of right hand"
+   ]
+  ],
+  "name": "Opponens digiti minimi (hand)_새끼맞섬근(소지대립근)",
+  "id": "opponens_digiti_minimi_hand",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -231.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Psoas major",
+  "ko": "큰허리근",
+  "old": "대요근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1431",
+    "FMA22342",
+    "right psoas major"
+   ]
+  ],
+  "name": "Psoas major_큰허리근(대요근)",
+  "id": "psoas_major",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -42.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Iliacus",
+  "ko": "엉덩근",
+  "old": "장골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1422",
+    "FMA22322",
+    "right iliacus"
+   ]
+  ],
+  "name": "Iliacus_엉덩근(장골근)",
+  "id": "iliacus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -96.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Gluteus maximus",
+  "ko": "큰볼기근",
+  "old": "대둔근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1418",
+    "FMA22328",
+    "right gluteus maximus"
+   ]
+  ],
+  "name": "Gluteus maximus_큰볼기근(대둔근)",
+  "id": "gluteus_maximus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -86.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Gluteus medius",
+  "ko": "중간볼기근",
+  "old": "중둔근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1419",
+    "FMA22330",
+    "right gluteus medius"
+   ]
+  ],
+  "name": "Gluteus medius_중간볼기근(중둔근)",
+  "id": "gluteus_medius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -113.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Gluteus minimus",
+  "ko": "작은볼기근",
+  "old": "소둔근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1420",
+    "FMA22332",
+    "right gluteus minimus"
+   ]
+  ],
+  "name": "Gluteus minimus_작은볼기근(소둔근)",
+  "id": "gluteus_minimus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -113.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Tensor fasciae latae",
+  "ko": "넙다리근막긴장근",
+  "old": "대퇴근막장근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1438",
+    "FMA22425",
+    "right tensor fasciae latae"
+   ]
+  ],
+  "name": "Tensor fasciae latae_넙다리근막긴장근(대퇴근막장근)",
+  "id": "tensor_fasciae_latae",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -147.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Piriformis",
+  "ko": "궁둥구멍근",
+  "old": "이상근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1428",
+    "FMA22340",
+    "right piriformis"
+   ]
+  ],
+  "name": "Piriformis_궁둥구멍근(이상근)",
+  "id": "piriformis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -68.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Gemellus superior",
+  "ko": "위쌍동이근",
+  "old": "상쌍자근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1417",
+    "FMA22334",
+    "right gemellus superior"
+   ]
+  ],
+  "name": "Gemellus superior_위쌍동이근(상쌍자근)",
+  "id": "gemellus_superior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -72.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Gemellus inferior",
+  "ko": "아래쌍동이근",
+  "old": "하쌍자근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1416",
+    "FMA22336",
+    "right gemellus inferior"
+   ]
+  ],
+  "name": "Gemellus inferior_아래쌍동이근(하쌍자근)",
+  "id": "gemellus_inferior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -77.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Obturator internus",
+  "ko": "속폐쇄근",
+  "old": "내폐쇄근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1426",
+    "FMA22324",
+    "right obturator internus"
+   ]
+  ],
+  "name": "Obturator internus_속폐쇄근(내폐쇄근)",
+  "id": "obturator_internus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -49.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Obturator externus",
+  "ko": "바깥폐쇄근",
+  "old": "외폐쇄근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1425",
+    "FMA22326",
+    "right obturator externus"
+   ]
+  ],
+  "name": "Obturator externus_바깥폐쇄근(외폐쇄근)",
+  "id": "obturator_externus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -59.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Quadratus femoris",
+  "ko": "넙다리네모근",
+  "old": "대퇴방형근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1432",
+    "FMA22338",
+    "right quadratus femoris"
+   ]
+  ],
+  "name": "Quadratus femoris_넙다리네모근(대퇴방형근)",
+  "id": "quadratus_femoris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -104.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Coccygeus",
+  "ko": "꼬리근",
+  "old": "미골근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2547",
+    "FMA46443",
+    "right coccygeus"
+   ]
+  ],
+  "name": "Coccygeus_꼬리근(미골근)",
+  "id": "coccygeus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -22.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Iliococcygeus",
+  "ko": "엉덩꼬리근",
+  "old": "장골미골근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2549",
+    "FMA45858",
+    "right iliococcygeus"
+   ]
+  ],
+  "name": "Iliococcygeus_엉덩꼬리근(장골미골근)",
+  "id": "iliococcygeus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -29.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Pubococcygeus",
+  "ko": "두덩꼬리근",
+  "old": "치골미골근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2550",
+    "FMA45854",
+    "right pubococcygeus"
+   ]
+  ],
+  "name": "Pubococcygeus_두덩꼬리근(치골미골근)",
+  "id": "pubococcygeus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -17.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "06_골반과엉덩이",
+  "en": "Puborectalis",
+  "ko": "두덩곧창자근",
+  "old": "치골직장근",
+  "best": "superior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ2551",
+    "FMA45856",
+    "right puborectalis"
+   ]
+  ],
+  "name": "Puborectalis_두덩곧창자근(치골직장근)",
+  "id": "puborectalis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -14.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Sartorius",
+  "ko": "넙다리빗근",
+  "old": "봉공근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1434",
+    "FMA22354",
+    "right sartorius"
+   ]
+  ],
+  "name": "Sartorius_넙다리빗근(봉공근)",
+  "id": "sartorius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -75.6,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Rectus femoris",
+  "ko": "넙다리곧은근",
+  "old": "대퇴직근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1433",
+    "FMA38928",
+    "right rectus femoris"
+   ]
+  ],
+  "name": "Rectus femoris_넙다리곧은근(대퇴직근)",
+  "id": "rectus_femoris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -106.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Vastus lateralis",
+  "ko": "가쪽넓은근",
+  "old": "외측광근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1442",
+    "FMA38930",
+    "right vastus lateralis"
+   ]
+  ],
+  "name": "Vastus lateralis_가쪽넓은근(외측광근)",
+  "id": "vastus_lateralis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -122.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Vastus medialis",
+  "ko": "안쪽넓은근",
+  "old": "내측광근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1443",
+    "FMA38932",
+    "right vastus medialis"
+   ]
+  ],
+  "name": "Vastus medialis_안쪽넓은근(내측광근)",
+  "id": "vastus_medialis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -75.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Vastus intermedius",
+  "ko": "중간넓은근",
+  "old": "중간광근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1441",
+    "FMA38934",
+    "right vastus intermedius"
+   ]
+  ],
+  "name": "Vastus intermedius_중간넓은근(중간광근)",
+  "id": "vastus_intermedius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -104.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Pectineus",
+  "ko": "두덩근",
+  "old": "치골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1427",
+    "FMA22450",
+    "right pectineus"
+   ]
+  ],
+  "name": "Pectineus_두덩근(치골근)",
+  "id": "pectineus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -60.5,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Adductor longus",
+  "ko": "긴모음근",
+  "old": "장내전근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1402",
+    "FMA22456",
+    "right adductor longus"
+   ]
+  ],
+  "name": "Adductor longus_긴모음근(장내전근)",
+  "id": "adductor_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -61.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Adductor brevis",
+  "ko": "짧은모음근",
+  "old": "단내전근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1401",
+    "FMA22452",
+    "right adductor brevis"
+   ]
+  ],
+  "name": "Adductor brevis_짧은모음근(단내전근)",
+  "id": "adductor_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -80.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Adductor magnus",
+  "ko": "큰모음근",
+  "old": "대내전근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1403",
+    "FMA22459",
+    "right adductor magnus"
+   ],
+   [
+    "FJ1404",
+    "FMA43886",
+    "right adductor minimus"
+   ]
+  ],
+  "name": "Adductor magnus_큰모음근(대내전근)",
+  "id": "adductor_magnus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -78.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Gracilis",
+  "ko": "두덩정강근",
+  "old": "박근",
+  "best": "medial",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1421",
+    "FMA43883",
+    "right gracilis"
+   ]
+  ],
+  "name": "Gracilis_두덩정강근(박근)",
+  "id": "gracilis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -34.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Biceps femoris",
+  "ko": "넙다리두갈래근",
+  "old": "대퇴이두근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1395",
+    "FMA45888",
+    "long head of right biceps femoris"
+   ],
+   [
+    "FJ1444",
+    "FMA45891",
+    "short head of right biceps femoris"
+   ]
+  ],
+  "name": "Biceps femoris_넙다리두갈래근(대퇴이두근)",
+  "id": "biceps_femoris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -98.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Semitendinosus",
+  "ko": "반힘줄근",
+  "old": "반건양근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1436",
+    "FMA22358",
+    "right semitendinosus"
+   ]
+  ],
+  "name": "Semitendinosus_반힘줄근(반건양근)",
+  "id": "semitendinosus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -50.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "07_넓적다리",
+  "en": "Semimembranosus",
+  "ko": "반막근",
+  "old": "반막양근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1435",
+    "FMA22448",
+    "right semimembranosus"
+   ]
+  ],
+  "name": "Semimembranosus_반막근(반막양근)",
+  "id": "semimembranosus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -41.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Tibialis anterior",
+  "ko": "앞정강근",
+  "old": "전경골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1439",
+    "FMA22544",
+    "right tibialis anterior"
+   ]
+  ],
+  "name": "Tibialis anterior_앞정강근(전경골근)",
+  "id": "tibialis_anterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -86.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Extensor hallucis longus",
+  "ko": "긴엄지발가락폄근",
+  "old": "장족무지신근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1408",
+    "FMA22546",
+    "right extensor hallucis longus"
+   ]
+  ],
+  "name": "Extensor hallucis longus_긴엄지발가락폄근(장족무지신근)",
+  "id": "extensor_hallucis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -95.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Extensor digitorum longus",
+  "ko": "긴발가락폄근",
+  "old": "장족지신근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1406",
+    "FMA22548",
+    "right extensor digitorum longus"
+   ]
+  ],
+  "name": "Extensor digitorum longus_긴발가락폄근(장족지신근)",
+  "id": "extensor_digitorum_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -120.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Fibularis tertius",
+  "ko": "셋째종아리근",
+  "old": "제3비골근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1411",
+    "FMA22550",
+    "right fibularis tertius"
+   ]
+  ],
+  "name": "Fibularis tertius_셋째종아리근(제3비골근)",
+  "id": "fibularis_tertius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -106.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Fibularis longus",
+  "ko": "긴종아리근",
+  "old": "장비골근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1410",
+    "FMA22552",
+    "right fibularis longus"
+   ]
+  ],
+  "name": "Fibularis longus_긴종아리근(장비골근)",
+  "id": "fibularis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -102.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Fibularis brevis",
+  "ko": "짧은종아리근",
+  "old": "단비골근",
+  "best": "lateral",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1409",
+    "FMA22554",
+    "right fibularis brevis"
+   ]
+  ],
+  "name": "Fibularis brevis_짧은종아리근(단비골근)",
+  "id": "fibularis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -99.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Gastrocnemius",
+  "ko": "장딴지근",
+  "old": "비복근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1394",
+    "FMA45960",
+    "lateral head of right gastrocnemius"
+   ],
+   [
+    "FJ1397",
+    "FMA45957",
+    "medial head of right gastrocnemius"
+   ]
+  ],
+  "name": "Gastrocnemius_장딴지근(비복근)",
+  "id": "gastrocnemius",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -72.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Soleus",
+  "ko": "가자미근",
+  "old": "넙치근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1437",
+    "FMA22558",
+    "right soleus"
+   ]
+  ],
+  "name": "Soleus_가자미근(넙치근)",
+  "id": "soleus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -80.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Plantaris",
+  "ko": "장딴지빗근",
+  "old": "족척근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1429",
+    "FMA22560",
+    "right plantaris"
+   ]
+  ],
+  "name": "Plantaris_장딴지빗근(족척근)",
+  "id": "plantaris",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -68.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Popliteus",
+  "ko": "오금근",
+  "old": "슬와근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1430",
+    "FMA22591",
+    "right popliteus"
+   ]
+  ],
+  "name": "Popliteus_오금근(슬와근)",
+  "id": "popliteus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -78.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Tibialis posterior",
+  "ko": "뒤정강근",
+  "old": "후경골근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1440",
+    "FMA65018",
+    "right tibialis posterior"
+   ]
+  ],
+  "name": "Tibialis posterior_뒤정강근(후경골근)",
+  "id": "tibialis_posterior",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -76.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Flexor digitorum longus",
+  "ko": "긴발가락굽힘근",
+  "old": "장족지굴근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1414",
+    "FMA65016",
+    "right flexor digitorum longus"
+   ]
+  ],
+  "name": "Flexor digitorum longus_긴발가락굽힘근(장족지굴근)",
+  "id": "flexor_digitorum_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -98.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "08_종아리",
+  "en": "Flexor hallucis longus",
+  "ko": "긴엄지발가락굽힘근",
+  "old": "장족무지굴근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1415",
+    "FMA65014",
+    "right flexor hallucis longus"
+   ]
+  ],
+  "name": "Flexor hallucis longus_긴엄지발가락굽힘근(장족무지굴근)",
+  "id": "flexor_hallucis_longus",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -90.2,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Extensor hallucis brevis",
+  "ko": "짧은엄지발가락폄근",
+  "old": "단족무지신근",
+  "best": "superior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1407",
+    "FMA51144",
+    "right extensor hallucis brevis"
+   ]
+  ],
+  "name": "Extensor hallucis brevis_짧은엄지발가락폄근(단족무지신근)",
+  "id": "extensor_hallucis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -96.3,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Abductor hallucis",
+  "ko": "엄지발가락벌림근",
+  "old": "족무지외전근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1400",
+    "FMA37459",
+    "right abductor hallucis"
+   ]
+  ],
+  "name": "Abductor hallucis_엄지발가락벌림근(족무지외전근)",
+  "id": "abductor_hallucis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -72.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Flexor digitorum brevis",
+  "ko": "짧은발가락굽힘근",
+  "old": "단족지굴근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1413",
+    "FMA37461",
+    "right flexor digitorum brevis"
+   ]
+  ],
+  "name": "Flexor digitorum brevis_짧은발가락굽힘근(단족지굴근)",
+  "id": "flexor_digitorum_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -114.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Abductor digiti minimi (foot)",
+  "ko": "새끼발가락벌림근",
+  "old": "족소지외전근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1390",
+    "FMA37463",
+    "abductor digiti minimi of right foot"
+   ]
+  ],
+  "name": "Abductor digiti minimi (foot)_새끼발가락벌림근(족소지외전근)",
+  "id": "abductor_digiti_minimi_foot",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -101.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Quadratus plantae",
+  "ko": "발바닥네모근",
+  "old": "족척방형근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1412",
+    "FMA37465",
+    "right flexor accessorius"
+   ]
+  ],
+  "name": "Quadratus plantae_발바닥네모근(족척방형근)",
+  "id": "quadratus_plantae",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -87.7,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Lumbricals (foot)",
+  "ko": "발벌레근",
+  "old": "족충양근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1383",
+    "FMA37717",
+    "first lumbrical of right foot"
+   ],
+   [
+    "FJ1385",
+    "FMA37719",
+    "second lumbrical of right foot"
+   ],
+   [
+    "FJ1387",
+    "FMA37485",
+    "third lumbrical of right foot"
+   ],
+   [
+    "FJ1389",
+    "FMA37483",
+    "fourth lumbrical of right foot"
+   ]
+  ],
+  "name": "Lumbricals (foot)_발벌레근(족충양근)",
+  "id": "lumbricals_foot",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -107.9,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Flexor hallucis brevis",
+  "ko": "짧은엄지발가락굽힘근",
+  "old": "단족무지굴근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1393",
+    "FMA45973",
+    "lateral head of right flexor hallucis brevis"
+   ],
+   [
+    "FJ1396",
+    "FMA45971",
+    "medial head of right flexor hallucis brevis"
+   ]
+  ],
+  "name": "Flexor hallucis brevis_짧은엄지발가락굽힘근(단족무지굴근)",
+  "id": "flexor_hallucis_brevis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -82.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Adductor hallucis",
+  "ko": "엄지발가락모음근",
+  "old": "족무지내전근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1398",
+    "FMA46018",
+    "oblique head of right adductor hallucis"
+   ],
+   [
+    "FJ1445",
+    "FMA46020",
+    "transverse head of right adductor hallucis"
+   ]
+  ],
+  "name": "Adductor hallucis_엄지발가락모음근(족무지내전근)",
+  "id": "adductor_hallucis",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -111.1,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Flexor digiti minimi brevis (foot)",
+  "ko": "짧은새끼발가락굽힘근",
+  "old": "단족소지굴근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1391",
+    "FMA37471",
+    "flexor digiti minimi brevis of right foot"
+   ]
+  ],
+  "name": "Flexor digiti minimi brevis (foot)_짧은새끼발가락굽힘근(단족소지굴근)",
+  "id": "flexor_digiti_minimi_brevis_foot",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -130.0,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "09_발",
+  "en": "Plantar interossei",
+  "ko": "바닥쪽뼈사이근",
+  "old": "척측골간근",
+  "best": "inferior",
+  "views": [
+   "superior",
+   "inferior",
+   "medial"
+  ],
+  "parts": [
+   [
+    "FJ1384",
+    "FMA37745",
+    "first plantar interosseous of right foot"
+   ],
+   [
+    "FJ1386",
+    "FMA37743",
+    "second plantar interosseous of right foot"
+   ],
+   [
+    "FJ1388",
+    "FMA37741",
+    "third plantar interosseous of right foot"
+   ]
+  ],
+  "name": "Plantar interossei_바닥쪽뼈사이근(척측골간근)",
+  "id": "plantar_interossei",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -123.4,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Palmar interossei",
+  "ko": "바닥쪽뼈사이근",
+  "old": "장측골간근",
+  "best": "anterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1511",
+    "FMA42402",
+    "set of palmar interossei of right hand"
+   ]
+  ],
+  "name": "Palmar interossei_바닥쪽뼈사이근(장측골간근)",
+  "id": "palmar_interossei",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -259.8,
+  "done": false
+ },
+ {
+  "kind": "muscle",
+  "region": "05_손",
+  "en": "Dorsal interossei (hand)",
+  "ko": "등쪽뼈사이근",
+  "old": "배측골간근",
+  "best": "posterior",
+  "views": [
+   "anterior",
+   "posterior",
+   "lateral"
+  ],
+  "parts": [
+   [
+    "FJ1509",
+    "FMA42404",
+    "set of dorsal interossei of right hand"
+   ]
+  ],
+  "name": "Dorsal interossei (hand)_등쪽뼈사이근(배측골간근)",
+  "id": "dorsal_interossei_hand",
+  "left": [],
+  "suffix": "_right",
+  "meanx": -263.6,
+  "done": false
+ }
+]

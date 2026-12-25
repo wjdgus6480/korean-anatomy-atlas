@@ -1,0 +1,3134 @@
+[
+ {
+  "id": "accessory_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Accessory nerve",
+   "ko": "더부신경",
+   "ko_old": "부신경",
+   "display": "Accessory nerve_더부신경(부신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제11번",
+  "roots": "XI",
+  "innervates": [
+   {
+    "id": "sternocleidomastoid",
+    "display": "Sternocleidomastoid_목빗근(흉쇄유돌근)"
+   },
+   {
+    "id": "trapezius",
+    "display": "Trapezius_등세모근(승모근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "lateral": "03_신경/2D/01_뇌신경/Accessory nerve_더부신경(부신경)/Accessory nerve_더부신경(부신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/01_뇌신경/Accessory nerve_더부신경(부신경)/Accessory nerve_더부신경(부신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Accessory nerve_더부신경(부신경)/Accessory nerve_더부신경(부신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Accessory nerve_더부신경(부신경)/Accessory nerve_더부신경(부신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "facial_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Facial nerve",
+   "ko": "얼굴신경",
+   "ko_old": "안면신경",
+   "display": "Facial nerve_얼굴신경(안면신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제7번",
+  "roots": "VII",
+  "innervates": [
+   {
+    "id": "platysma",
+    "display": "Platysma_넓은목근(광경근)"
+   },
+   {
+    "id": "digastric",
+    "display": "Digastric_두힘살근(악이복근)"
+   },
+   {
+    "id": "stylohyoid",
+    "display": "Stylohyoid_붓목뿔근(경상설골근)"
+   },
+   {
+    "id": "occipitofrontalis",
+    "display": "Occipitofrontalis_뒤통수이마근(후두전두근)"
+   },
+   {
+    "id": "orbicularis_oculi",
+    "display": "Orbicularis oculi_눈둘레근(안륜근)"
+   },
+   {
+    "id": "orbicularis_oris",
+    "display": "Orbicularis oris_입둘레근(구륜근)"
+   },
+   {
+    "id": "zygomaticus_major",
+    "display": "Zygomaticus major_큰광대근(대관골근)"
+   },
+   {
+    "id": "buccinator",
+    "display": "Buccinator_볼근(협근)"
+   },
+   {
+    "id": "corrugator_supercilii",
+    "display": "Corrugator supercilii_눈썹주름근(추미근)"
+   },
+   {
+    "id": "procerus",
+    "display": "Procerus_눈살근(비근근)"
+   },
+   {
+    "id": "nasalis",
+    "display": "Nasalis_코근(비근)"
+   },
+   {
+    "id": "levator_labii_superioris_alaeque_nasi",
+    "display": "Levator labii superioris alaeque nasi_위입술콧방울올림근(상순비익거근)"
+   },
+   {
+    "id": "levator_labii_superioris",
+    "display": "Levator labii superioris_위입술올림근(상순거근)"
+   },
+   {
+    "id": "zygomaticus_minor",
+    "display": "Zygomaticus minor_작은광대근(소관골근)"
+   },
+   {
+    "id": "levator_anguli_oris",
+    "display": "Levator anguli oris_입꼬리올림근(구각거근)"
+   },
+   {
+    "id": "risorius",
+    "display": "Risorius_입꼬리당김근(소근)"
+   },
+   {
+    "id": "depressor_anguli_oris",
+    "display": "Depressor anguli oris_입꼬리내림근(구각하제근)"
+   },
+   {
+    "id": "depressor_labii_inferioris",
+    "display": "Depressor labii inferioris_아래입술내림근(하순하제근)"
+   },
+   {
+    "id": "mentalis",
+    "display": "Mentalis_턱끝근(이근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Facial nerve_얼굴신경(안면신경)/Facial nerve_얼굴신경(안면신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Facial nerve_얼굴신경(안면신경)/Facial nerve_얼굴신경(안면신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Facial nerve_얼굴신경(안면신경)/Facial nerve_얼굴신경(안면신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Facial nerve_얼굴신경(안면신경)/Facial nerve_얼굴신경(안면신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_mylohyoid",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to mylohyoid",
+   "ko": "턱목뿔근신경",
+   "ko_old": "악설골근신경",
+   "display": "Nerve to mylohyoid_턱목뿔근신경(악설골근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "아래턱신경(V3)의 가지",
+  "roots": "V3",
+  "innervates": [
+   {
+    "id": "digastric",
+    "display": "Digastric_두힘살근(악이복근)"
+   },
+   {
+    "id": "mylohyoid",
+    "display": "Mylohyoid_턱목뿔근(악설골근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)_right_schematic_anterior.png",
+   "medial": "03_신경/2D/01_뇌신경/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/01_뇌신경/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "c1_fibres_via_hypoglossal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "C1 fibres via hypoglossal nerve",
+   "ko": "혀밑신경을 따라가는 첫째목신경 섬유",
+   "ko_old": "설하신경 경유 제1경신경 섬유",
+   "display": "C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)"
+  },
+  "fma_id": null,
+  "plexus_origin": "첫째목신경 앞가지",
+  "roots": "C1",
+  "innervates": [
+   {
+    "id": "geniohyoid",
+    "display": "Geniohyoid_턱끝목뿔근(이설골근)"
+   },
+   {
+    "id": "thyrohyoid",
+    "display": "Thyrohyoid_방패목뿔근(갑상설골근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "05_목",
+  "images_2d": {
+   "anterior": "03_신경/2D/05_목/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/05_목/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/05_목/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/05_목/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "ansa_cervicalis",
+  "category": "nerve",
+  "name": {
+   "en": "Ansa cervicalis",
+   "ko": "목신경고리",
+   "ko_old": "경신경고리",
+   "display": "Ansa cervicalis_목신경고리(경신경고리)"
+  },
+  "fma_id": null,
+  "plexus_origin": "목신경얼기",
+  "roots": "C1–C3",
+  "innervates": [
+   {
+    "id": "sternohyoid",
+    "display": "Sternohyoid_복장목뿔근(흉골설골근)"
+   },
+   {
+    "id": "sternothyroid",
+    "display": "Sternothyroid_복장방패근(흉골갑상근)"
+   },
+   {
+    "id": "omohyoid",
+    "display": "Omohyoid_어깨목뿔근(견갑설골근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "05_목",
+  "images_2d": {
+   "anterior": "03_신경/2D/05_목/Ansa cervicalis_목신경고리(경신경고리)/Ansa cervicalis_목신경고리(경신경고리)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/05_목/Ansa cervicalis_목신경고리(경신경고리)/Ansa cervicalis_목신경고리(경신경고리)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/05_목/Ansa cervicalis_목신경고리(경신경고리)/Ansa cervicalis_목신경고리(경신경고리)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/05_목/Ansa cervicalis_목신경고리(경신경고리)/Ansa cervicalis_목신경고리(경신경고리)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "anterior_rami_of_cervical_nerves",
+  "category": "nerve",
+  "name": {
+   "en": "Anterior rami of cervical nerves",
+   "ko": "목신경 앞가지",
+   "ko_old": "경신경 전지",
+   "display": "Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "목신경 앞가지",
+  "roots": "C1–C8",
+  "innervates": [
+   {
+    "id": "scalenus_anterior",
+    "display": "Scalenus anterior_앞목갈비근(전사각근)"
+   },
+   {
+    "id": "scalenus_medius",
+    "display": "Scalenus medius_중간목갈비근(중사각근)"
+   },
+   {
+    "id": "scalenus_posterior",
+    "display": "Scalenus posterior_뒤목갈비근(후사각근)"
+   },
+   {
+    "id": "longus_colli",
+    "display": "Longus colli_긴목근(경장근)"
+   },
+   {
+    "id": "longus_capitis",
+    "display": "Longus capitis_긴머리근(두장근)"
+   },
+   {
+    "id": "rectus_capitis_anterior",
+    "display": "Rectus capitis anterior_앞머리곧은근(전두직근)"
+   },
+   {
+    "id": "rectus_capitis_lateralis",
+    "display": "Rectus capitis lateralis_가쪽머리곧은근(외측두직근)"
+   },
+   {
+    "id": "levator_scapulae",
+    "display": "Levator scapulae_어깨올림근(견갑거근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "05_목",
+  "images_2d": {
+   "anterior": "03_신경/2D/05_목/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/05_목/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/05_목/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/05_목/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "suboccipital_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Suboccipital nerve",
+   "ko": "뒤통수밑신경",
+   "ko_old": "후두하신경",
+   "display": "Suboccipital nerve_뒤통수밑신경(후두하신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "첫째목신경 뒤가지",
+  "roots": "C1",
+  "innervates": [
+   {
+    "id": "rectus_capitis_posterior_major",
+    "display": "Rectus capitis posterior major_큰뒤머리곧은근(대후두직근)"
+   },
+   {
+    "id": "rectus_capitis_posterior_minor",
+    "display": "Rectus capitis posterior minor_작은뒤머리곧은근(소후두직근)"
+   },
+   {
+    "id": "obliquus_capitis_superior",
+    "display": "Obliquus capitis superior_위머리빗근(상두사근)"
+   },
+   {
+    "id": "obliquus_capitis_inferior",
+    "display": "Obliquus capitis inferior_아래머리빗근(하두사근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "05_목",
+  "images_2d": {
+   "lateral": "03_신경/2D/05_목/Suboccipital nerve_뒤통수밑신경(후두하신경)/Suboccipital nerve_뒤통수밑신경(후두하신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/05_목/Suboccipital nerve_뒤통수밑신경(후두하신경)/Suboccipital nerve_뒤통수밑신경(후두하신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/05_목/Suboccipital nerve_뒤통수밑신경(후두하신경)/Suboccipital nerve_뒤통수밑신경(후두하신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/05_목/Suboccipital nerve_뒤통수밑신경(후두하신경)/Suboccipital nerve_뒤통수밑신경(후두하신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "posterior_rami_of_spinal_nerves",
+  "category": "nerve",
+  "name": {
+   "en": "Posterior rami of spinal nerves",
+   "ko": "척수신경 뒤가지",
+   "ko_old": "척수신경 후지",
+   "display": "Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "각 분절 척수신경 뒤가지",
+  "roots": "각 분절",
+  "innervates": [
+   {
+    "id": "splenius_capitis",
+    "display": "Splenius capitis_머리널판근(두판상근)"
+   },
+   {
+    "id": "splenius_cervicis",
+    "display": "Splenius cervicis_목널판근(경판상근)"
+   },
+   {
+    "id": "iliocostalis_cervicis",
+    "display": "Iliocostalis cervicis_목엉덩갈비근(경장늑근)"
+   },
+   {
+    "id": "iliocostalis_thoracis",
+    "display": "Iliocostalis thoracis_등엉덩갈비근(흉장늑근)"
+   },
+   {
+    "id": "iliocostalis_lumborum",
+    "display": "Iliocostalis lumborum_허리엉덩갈비근(요장늑근)"
+   },
+   {
+    "id": "longissimus_capitis",
+    "display": "Longissimus capitis_머리가장긴근(두최장근)"
+   },
+   {
+    "id": "longissimus_cervicis",
+    "display": "Longissimus cervicis_목가장긴근(경최장근)"
+   },
+   {
+    "id": "longissimus_thoracis",
+    "display": "Longissimus thoracis_등가장긴근(흉최장근)"
+   },
+   {
+    "id": "spinalis_thoracis",
+    "display": "Spinalis thoracis_등가시근(흉극근)"
+   },
+   {
+    "id": "semispinalis_capitis",
+    "display": "Semispinalis capitis_머리반가시근(두반극근)"
+   },
+   {
+    "id": "semispinalis_cervicis",
+    "display": "Semispinalis cervicis_목반가시근(경반극근)"
+   },
+   {
+    "id": "semispinalis_thoracis",
+    "display": "Semispinalis thoracis_등반가시근(흉반극근)"
+   },
+   {
+    "id": "multifidus",
+    "display": "Multifidus_뭇갈래근(다열근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "03_몸통",
+  "images_2d": {
+   "lateral": "03_신경/2D/03_몸통/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/03_몸통/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/03_몸통/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/03_몸통/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "hypoglossal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Hypoglossal nerve",
+   "ko": "혀밑신경",
+   "ko_old": "설하신경",
+   "display": "Hypoglossal nerve_혀밑신경(설하신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제12번",
+  "roots": "XII",
+  "innervates": [
+   {
+    "id": "genioglossus",
+    "display": "Genioglossus_턱끝혀근(이설근)"
+   },
+   {
+    "id": "hyoglossus",
+    "display": "Hyoglossus_목뿔혀근(설골설근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Hypoglossal nerve_혀밑신경(설하신경)/Hypoglossal nerve_혀밑신경(설하신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Hypoglossal nerve_혀밑신경(설하신경)/Hypoglossal nerve_혀밑신경(설하신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Hypoglossal nerve_혀밑신경(설하신경)/Hypoglossal nerve_혀밑신경(설하신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Hypoglossal nerve_혀밑신경(설하신경)/Hypoglossal nerve_혀밑신경(설하신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "oculomotor_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Oculomotor nerve",
+   "ko": "눈돌림신경",
+   "ko_old": "동안신경",
+   "display": "Oculomotor nerve_눈돌림신경(동안신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제3번",
+  "roots": "III",
+  "innervates": [
+   {
+    "id": "levator_palpebrae_superioris",
+    "display": "Levator palpebrae superioris_위눈꺼풀올림근(상안검거근)"
+   },
+   {
+    "id": "superior_rectus",
+    "display": "Superior rectus_위곧은근(상직근)"
+   },
+   {
+    "id": "inferior_rectus",
+    "display": "Inferior rectus_아래곧은근(하직근)"
+   },
+   {
+    "id": "medial_rectus",
+    "display": "Medial rectus_안쪽곧은근(내직근)"
+   },
+   {
+    "id": "inferior_oblique",
+    "display": "Inferior oblique_아래빗근(하사근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Oculomotor nerve_눈돌림신경(동안신경)/Oculomotor nerve_눈돌림신경(동안신경)_right_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Oculomotor nerve_눈돌림신경(동안신경)/Oculomotor nerve_눈돌림신경(동안신경)_right_lateral.png",
+   "superior": "03_신경/2D/01_뇌신경/Oculomotor nerve_눈돌림신경(동안신경)/Oculomotor nerve_눈돌림신경(동안신경)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Oculomotor nerve_눈돌림신경(동안신경)/Oculomotor nerve_눈돌림신경(동안신경)_right.glb"
+  },
+  "image_type": "source_model",
+  "image_note": "",
+  "image_source": "BodyParts3D 4.0 (FJ1344, FJ1372)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "abducens_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Abducens nerve",
+   "ko": "갓돌림신경",
+   "ko_old": "외전신경",
+   "display": "Abducens nerve_갓돌림신경(외전신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제6번",
+  "roots": "VI",
+  "innervates": [
+   {
+    "id": "lateral_rectus",
+    "display": "Lateral rectus_가쪽곧은근(외직근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "lateral": "03_신경/2D/01_뇌신경/Abducens nerve_갓돌림신경(외전신경)/Abducens nerve_갓돌림신경(외전신경)_right_schematic_lateral.png",
+   "superior": "03_신경/2D/01_뇌신경/Abducens nerve_갓돌림신경(외전신경)/Abducens nerve_갓돌림신경(외전신경)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/01_뇌신경/Abducens nerve_갓돌림신경(외전신경)/Abducens nerve_갓돌림신경(외전신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Abducens nerve_갓돌림신경(외전신경)/Abducens nerve_갓돌림신경(외전신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "trochlear_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Trochlear nerve",
+   "ko": "도르래신경",
+   "ko_old": "활차신경",
+   "display": "Trochlear nerve_도르래신경(활차신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뇌신경 제4번",
+  "roots": "IV",
+  "innervates": [
+   {
+    "id": "superior_oblique",
+    "display": "Superior oblique_위빗근(상사근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Trochlear nerve_도르래신경(활차신경)/Trochlear nerve_도르래신경(활차신경)_right_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Trochlear nerve_도르래신경(활차신경)/Trochlear nerve_도르래신경(활차신경)_right_lateral.png",
+   "superior": "03_신경/2D/01_뇌신경/Trochlear nerve_도르래신경(활차신경)/Trochlear nerve_도르래신경(활차신경)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Trochlear nerve_도르래신경(활차신경)/Trochlear nerve_도르래신경(활차신경)_right.glb"
+  },
+  "image_type": "source_model",
+  "image_note": "",
+  "image_source": "BodyParts3D 4.0 (FJ1381)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "dorsal_scapular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Dorsal scapular nerve",
+   "ko": "등쪽어깨신경",
+   "ko_old": "견갑배신경",
+   "display": "Dorsal scapular nerve_등쪽어깨신경(견갑배신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "팔신경얼기 뿌리",
+  "roots": "C5",
+  "innervates": [
+   {
+    "id": "rhomboid_major",
+    "display": "Rhomboid major_큰마름근(대능형근)"
+   },
+   {
+    "id": "rhomboid_minor",
+    "display": "Rhomboid minor_작은마름근(소능형근)"
+   },
+   {
+    "id": "levator_scapulae",
+    "display": "Levator scapulae_어깨올림근(견갑거근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "lateral": "03_신경/2D/02_팔/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/02_팔/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "intercostal_nerves",
+  "category": "nerve",
+  "name": {
+   "en": "Intercostal nerves",
+   "ko": "갈비사이신경",
+   "ko_old": "늑간신경",
+   "display": "Intercostal nerves_갈비사이신경(늑간신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "가슴신경 앞가지",
+  "roots": "T1–T11",
+  "innervates": [
+   {
+    "id": "serratus_posterior_superior",
+    "display": "Serratus posterior superior_위뒤톱니근(상후거근)"
+   },
+   {
+    "id": "serratus_posterior_inferior",
+    "display": "Serratus posterior inferior_아래뒤톱니근(하후거근)"
+   },
+   {
+    "id": "transversus_thoracis",
+    "display": "Transversus thoracis_가슴가로근(흉횡근)"
+   },
+   {
+    "id": "external_intercostal",
+    "display": "External intercostal_바깥갈비사이근(외늑간근)"
+   },
+   {
+    "id": "internal_intercostal",
+    "display": "Internal intercostal_속갈비사이근(내늑간근)"
+   },
+   {
+    "id": "external_oblique",
+    "display": "External oblique_배바깥빗근(외복사근)"
+   },
+   {
+    "id": "rectus_abdominis",
+    "display": "Rectus abdominis_배곧은근(복직근)"
+   },
+   {
+    "id": "internal_oblique",
+    "display": "Internal oblique_배속빗근(내복사근)"
+   },
+   {
+    "id": "transversus_abdominis",
+    "display": "Transversus abdominis_배가로근(복횡근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "03_몸통",
+  "images_2d": {
+   "anterior": "03_신경/2D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "subcostal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Subcostal nerve",
+   "ko": "갈비밑신경",
+   "ko_old": "늑하신경",
+   "display": "Subcostal nerve_갈비밑신경(늑하신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "가슴신경 앞가지",
+  "roots": "T12",
+  "innervates": [
+   {
+    "id": "serratus_posterior_inferior",
+    "display": "Serratus posterior inferior_아래뒤톱니근(하후거근)"
+   },
+   {
+    "id": "external_oblique",
+    "display": "External oblique_배바깥빗근(외복사근)"
+   },
+   {
+    "id": "rectus_abdominis",
+    "display": "Rectus abdominis_배곧은근(복직근)"
+   },
+   {
+    "id": "internal_oblique",
+    "display": "Internal oblique_배속빗근(내복사근)"
+   },
+   {
+    "id": "transversus_abdominis",
+    "display": "Transversus abdominis_배가로근(복횡근)"
+   },
+   {
+    "id": "pyramidalis",
+    "display": "Pyramidalis_배세모근(추체근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "03_몸통",
+  "images_2d": {
+   "lateral": "03_신경/2D/03_몸통/Subcostal nerve_갈비밑신경(늑하신경)/Subcostal nerve_갈비밑신경(늑하신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/03_몸통/Subcostal nerve_갈비밑신경(늑하신경)/Subcostal nerve_갈비밑신경(늑하신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/03_몸통/Subcostal nerve_갈비밑신경(늑하신경)/Subcostal nerve_갈비밑신경(늑하신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/03_몸통/Subcostal nerve_갈비밑신경(늑하신경)/Subcostal nerve_갈비밑신경(늑하신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lateral_pectoral_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Lateral pectoral nerve",
+   "ko": "가쪽가슴근신경",
+   "ko_old": "외측흉근신경",
+   "display": "Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "가쪽다발 (lateral cord)",
+  "roots": "C5–C7",
+  "innervates": [
+   {
+    "id": "pectoralis_major",
+    "display": "Pectoralis major_큰가슴근(대흉근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "medial_pectoral_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Medial pectoral nerve",
+   "ko": "안쪽가슴근신경",
+   "ko_old": "내측흉근신경",
+   "display": "Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "안쪽다발 (medial cord)",
+  "roots": "C8–T1",
+  "innervates": [
+   {
+    "id": "pectoralis_major",
+    "display": "Pectoralis major_큰가슴근(대흉근)"
+   },
+   {
+    "id": "pectoralis_minor",
+    "display": "Pectoralis minor_작은가슴근(소흉근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "subclavian_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Subclavian nerve",
+   "ko": "빗장밑근신경",
+   "ko_old": "쇄골하근신경",
+   "display": "Subclavian nerve_빗장밑근신경(쇄골하근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "위신경줄기 (upper trunk)",
+  "roots": "C5–C6",
+  "innervates": [
+   {
+    "id": "subclavius",
+    "display": "Subclavius_빗장밑근(쇄골하근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Subclavian nerve_빗장밑근신경(쇄골하근신경)/Subclavian nerve_빗장밑근신경(쇄골하근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Subclavian nerve_빗장밑근신경(쇄골하근신경)/Subclavian nerve_빗장밑근신경(쇄골하근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Subclavian nerve_빗장밑근신경(쇄골하근신경)/Subclavian nerve_빗장밑근신경(쇄골하근신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Subclavian nerve_빗장밑근신경(쇄골하근신경)/Subclavian nerve_빗장밑근신경(쇄골하근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "long_thoracic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Long thoracic nerve",
+   "ko": "긴가슴신경",
+   "ko_old": "장흉신경",
+   "display": "Long thoracic nerve_긴가슴신경(장흉신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "팔신경얼기 뿌리",
+  "roots": "C5–C7",
+  "innervates": [
+   {
+    "id": "serratus_anterior",
+    "display": "Serratus anterior_앞톱니근(전거근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Long thoracic nerve_긴가슴신경(장흉신경)/Long thoracic nerve_긴가슴신경(장흉신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Long thoracic nerve_긴가슴신경(장흉신경)/Long thoracic nerve_긴가슴신경(장흉신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/02_팔/Long thoracic nerve_긴가슴신경(장흉신경)/Long thoracic nerve_긴가슴신경(장흉신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Long thoracic nerve_긴가슴신경(장흉신경)/Long thoracic nerve_긴가슴신경(장흉신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "phrenic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Phrenic nerve",
+   "ko": "가로막신경",
+   "ko_old": "횡격막신경",
+   "display": "Phrenic nerve_가로막신경(횡격막신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "목신경얼기",
+  "roots": "C3–C5",
+  "innervates": [
+   {
+    "id": "diaphragm",
+    "display": "Diaphragm_가로막(횡격막)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "03_몸통",
+  "images_2d": {
+   "anterior": "03_신경/2D/03_몸통/Phrenic nerve_가로막신경(횡격막신경)/Phrenic nerve_가로막신경(횡격막신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/03_몸통/Phrenic nerve_가로막신경(횡격막신경)/Phrenic nerve_가로막신경(횡격막신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/03_몸통/Phrenic nerve_가로막신경(횡격막신경)/Phrenic nerve_가로막신경(횡격막신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/03_몸통/Phrenic nerve_가로막신경(횡격막신경)/Phrenic nerve_가로막신경(횡격막신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lower_subscapular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Lower subscapular nerve",
+   "ko": "아래어깨밑신경",
+   "ko_old": "하견갑하신경",
+   "display": "Lower subscapular nerve_아래어깨밑신경(하견갑하신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뒤다발 (posterior cord)",
+  "roots": "C5–C6",
+  "innervates": [
+   {
+    "id": "subscapularis",
+    "display": "Subscapularis_어깨밑근(견갑하근)"
+   },
+   {
+    "id": "teres_major",
+    "display": "Teres major_큰원근(대원근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "https://en.wikipedia.org/wiki/Lower_subscapular_nerve"
+  ],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "musculocutaneous_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Musculocutaneous nerve",
+   "ko": "근육피부신경",
+   "ko_old": "근피신경",
+   "display": "Musculocutaneous nerve_근육피부신경(근피신경)"
+  },
+  "fma_id": "FMA37064",
+  "plexus_origin": "가쪽다발 (lateral cord)",
+  "roots": "C5–C7",
+  "innervates": [
+   {
+    "id": "biceps_brachii",
+    "display": "Biceps brachii_위팔두갈래근(상완이두근)"
+   },
+   {
+    "id": "coracobrachialis",
+    "display": "Coracobrachialis_부리위팔근(오훼완근)"
+   },
+   {
+    "id": "brachialis",
+    "display": "Brachialis_위팔근(상완근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "https://en.wikipedia.org/wiki/Musculocutaneous_nerve"
+  ],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Musculocutaneous nerve_근육피부신경(근피신경)/Musculocutaneous nerve_근육피부신경(근피신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Musculocutaneous nerve_근육피부신경(근피신경)/Musculocutaneous nerve_근육피부신경(근피신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Musculocutaneous nerve_근육피부신경(근피신경)/Musculocutaneous nerve_근육피부신경(근피신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Musculocutaneous nerve_근육피부신경(근피신경)/Musculocutaneous nerve_근육피부신경(근피신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "thoracodorsal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Thoracodorsal nerve",
+   "ko": "가슴등신경",
+   "ko_old": "흉배신경",
+   "display": "Thoracodorsal nerve_가슴등신경(흉배신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뒤다발 (posterior cord)",
+  "roots": "C6–C8",
+  "innervates": [
+   {
+    "id": "latissimus_dorsi",
+    "display": "Latissimus dorsi_넓은등근(광배근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Thoracodorsal nerve_가슴등신경(흉배신경)/Thoracodorsal nerve_가슴등신경(흉배신경)_right_schematic_anterior.png",
+   "posterior": "03_신경/2D/02_팔/Thoracodorsal nerve_가슴등신경(흉배신경)/Thoracodorsal nerve_가슴등신경(흉배신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Thoracodorsal nerve_가슴등신경(흉배신경)/Thoracodorsal nerve_가슴등신경(흉배신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Thoracodorsal nerve_가슴등신경(흉배신경)/Thoracodorsal nerve_가슴등신경(흉배신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "radial_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Radial nerve",
+   "ko": "노신경",
+   "ko_old": "요골신경",
+   "display": "Radial nerve_노신경(요골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "뒤다발 (posterior cord)",
+  "roots": "C5–T1",
+  "innervates": [
+   {
+    "id": "brachialis",
+    "display": "Brachialis_위팔근(상완근)"
+   },
+   {
+    "id": "triceps_brachii",
+    "display": "Triceps brachii_위팔세갈래근(상완삼두근)"
+   },
+   {
+    "id": "anconeus",
+    "display": "Anconeus_팔꿈치근(주근)"
+   },
+   {
+    "id": "brachioradialis",
+    "display": "Brachioradialis_위팔노근(상완요골근)"
+   },
+   {
+    "id": "extensor_carpi_radialis_longus",
+    "display": "Extensor carpi radialis longus_긴노쪽손목폄근(장요측수근신근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "deep_branch_of_radial_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Deep branch of radial nerve",
+   "ko": "노신경 깊은가지",
+   "ko_old": "요골신경 심지",
+   "display": "Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "노신경의 가지",
+  "roots": "C5–C8",
+  "innervates": [
+   {
+    "id": "extensor_carpi_radialis_brevis",
+    "display": "Extensor carpi radialis brevis_짧은노쪽손목폄근(단요측수근신근)"
+   },
+   {
+    "id": "supinator",
+    "display": "Supinator_손뒤침근(회외근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "posterior_interosseous_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Posterior interosseous nerve",
+   "ko": "뒤뼈사이신경",
+   "ko_old": "후골간신경",
+   "display": "Posterior interosseous nerve_뒤뼈사이신경(후골간신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "노신경 깊은가지에서 이어짐",
+  "roots": "C7–C8",
+  "innervates": [
+   {
+    "id": "extensor_digitorum",
+    "display": "Extensor digitorum_손가락폄근(총지신근)"
+   },
+   {
+    "id": "extensor_digiti_minimi",
+    "display": "Extensor digiti minimi_새끼폄근(소지신근)"
+   },
+   {
+    "id": "extensor_carpi_ulnaris",
+    "display": "Extensor carpi ulnaris_자쪽손목폄근(척측수근신근)"
+   },
+   {
+    "id": "abductor_pollicis_longus",
+    "display": "Abductor pollicis longus_긴엄지벌림근(장무지외전근)"
+   },
+   {
+    "id": "extensor_pollicis_brevis",
+    "display": "Extensor pollicis brevis_짧은엄지폄근(단무지신근)"
+   },
+   {
+    "id": "extensor_pollicis_longus",
+    "display": "Extensor pollicis longus_긴엄지폄근(장무지신근)"
+   },
+   {
+    "id": "extensor_indicis",
+    "display": "Extensor indicis_집게폄근(시지신근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "lateral": "03_신경/2D/02_팔/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/02_팔/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "median_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Median nerve",
+   "ko": "정중신경",
+   "ko_old": "정중신경",
+   "display": "Median nerve_정중신경"
+  },
+  "fma_id": null,
+  "plexus_origin": "안쪽·가쪽다발",
+  "roots": "C5–T1",
+  "innervates": [
+   {
+    "id": "pronator_teres",
+    "display": "Pronator teres_원엎침근(원회내근)"
+   },
+   {
+    "id": "flexor_carpi_radialis",
+    "display": "Flexor carpi radialis_노쪽손목굽힘근(요측수근굴근)"
+   },
+   {
+    "id": "palmaris_longus",
+    "display": "Palmaris longus_긴손바닥근(장장근)"
+   },
+   {
+    "id": "flexor_digitorum_superficialis",
+    "display": "Flexor digitorum superficialis_얕은손가락굽힘근(천지굴근)"
+   },
+   {
+    "id": "abductor_pollicis_brevis",
+    "display": "Abductor pollicis brevis_짧은엄지벌림근(단무지외전근)"
+   },
+   {
+    "id": "flexor_pollicis_brevis",
+    "display": "Flexor pollicis brevis_짧은엄지굽힘근(단무지굴근)"
+   },
+   {
+    "id": "opponens_pollicis",
+    "display": "Opponens pollicis_엄지맞섬근(무지대립근)"
+   },
+   {
+    "id": "lumbricals_hand",
+    "display": "Lumbricals (hand)_손벌레근(수충양근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Median nerve_정중신경/Median nerve_정중신경_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Median nerve_정중신경/Median nerve_정중신경_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Median nerve_정중신경/Median nerve_정중신경_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Median nerve_정중신경/Median nerve_정중신경_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "anterior_interosseous_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Anterior interosseous nerve",
+   "ko": "앞뼈사이신경",
+   "ko_old": "전골간신경",
+   "display": "Anterior interosseous nerve_앞뼈사이신경(전골간신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "정중신경의 가지",
+  "roots": "C8–T1",
+  "innervates": [
+   {
+    "id": "flexor_digitorum_profundus",
+    "display": "Flexor digitorum profundus_깊은손가락굽힘근(심지굴근)"
+   },
+   {
+    "id": "flexor_pollicis_longus",
+    "display": "Flexor pollicis longus_긴엄지굽힘근(장무지굴근)"
+   },
+   {
+    "id": "pronator_quadratus",
+    "display": "Pronator quadratus_네모엎침근(방형회내근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Anterior interosseous nerve_앞뼈사이신경(전골간신경)/Anterior interosseous nerve_앞뼈사이신경(전골간신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Anterior interosseous nerve_앞뼈사이신경(전골간신경)/Anterior interosseous nerve_앞뼈사이신경(전골간신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Anterior interosseous nerve_앞뼈사이신경(전골간신경)/Anterior interosseous nerve_앞뼈사이신경(전골간신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Anterior interosseous nerve_앞뼈사이신경(전골간신경)/Anterior interosseous nerve_앞뼈사이신경(전골간신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "ulnar_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Ulnar nerve",
+   "ko": "자신경",
+   "ko_old": "척골신경",
+   "display": "Ulnar nerve_자신경(척골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "안쪽다발 (medial cord)",
+  "roots": "C7–T1",
+  "innervates": [
+   {
+    "id": "flexor_carpi_ulnaris",
+    "display": "Flexor carpi ulnaris_자쪽손목굽힘근(척측수근굴근)"
+   },
+   {
+    "id": "flexor_digitorum_profundus",
+    "display": "Flexor digitorum profundus_깊은손가락굽힘근(심지굴근)"
+   },
+   {
+    "id": "flexor_pollicis_brevis",
+    "display": "Flexor pollicis brevis_짧은엄지굽힘근(단무지굴근)"
+   },
+   {
+    "id": "adductor_pollicis",
+    "display": "Adductor pollicis_엄지모음근(무지내전근)"
+   },
+   {
+    "id": "abductor_digiti_minimi_hand",
+    "display": "Abductor digiti minimi (hand)_새끼벌림근(소지외전근)"
+   },
+   {
+    "id": "flexor_digiti_minimi_brevis_hand",
+    "display": "Flexor digiti minimi brevis (hand)_짧은새끼굽힘근(단소지굴근)"
+   },
+   {
+    "id": "opponens_digiti_minimi_hand",
+    "display": "Opponens digiti minimi (hand)_새끼맞섬근(소지대립근)"
+   },
+   {
+    "id": "palmar_interossei",
+    "display": "Palmar interossei_바닥쪽뼈사이근(장측골간근)"
+   },
+   {
+    "id": "dorsal_interossei_hand",
+    "display": "Dorsal interossei (hand)_등쪽뼈사이근(배측골간근)"
+   },
+   {
+    "id": "lumbricals_hand",
+    "display": "Lumbricals (hand)_손벌레근(수충양근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic_anterior.png",
+   "medial": "03_신경/2D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic_medial.png",
+   "posterior": "03_신경/2D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "anterior_rami_of_lumbar_nerves",
+  "category": "nerve",
+  "name": {
+   "en": "Anterior rami of lumbar nerves",
+   "ko": "허리신경 앞가지",
+   "ko_old": "요신경 전지",
+   "display": "Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "허리신경얼기",
+  "roots": "L1–L4",
+  "innervates": [
+   {
+    "id": "psoas_major",
+    "display": "Psoas major_큰허리근(대요근)"
+   },
+   {
+    "id": "psoas_minor",
+    "display": "Psoas minor_작은허리근(소요근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "anterior_rami_of_t12_l4",
+  "category": "nerve",
+  "name": {
+   "en": "Anterior rami of T12–L4",
+   "ko": "T12–L4 앞가지",
+   "ko_old": "T12–L4 전지",
+   "display": "Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "갈비밑신경과 허리신경",
+  "roots": "T12–L4",
+  "innervates": [
+   {
+    "id": "quadratus_lumborum",
+    "display": "Quadratus lumborum_허리네모근(요방형근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "femoral_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Femoral nerve",
+   "ko": "넙다리신경",
+   "ko_old": "대퇴신경",
+   "display": "Femoral nerve_넙다리신경(대퇴신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "허리신경얼기",
+  "roots": "L2–L4",
+  "innervates": [
+   {
+    "id": "iliacus",
+    "display": "Iliacus_엉덩근(장골근)"
+   },
+   {
+    "id": "sartorius",
+    "display": "Sartorius_넙다리빗근(봉공근)"
+   },
+   {
+    "id": "rectus_femoris",
+    "display": "Rectus femoris_넙다리곧은근(대퇴직근)"
+   },
+   {
+    "id": "vastus_lateralis",
+    "display": "Vastus lateralis_가쪽넓은근(외측광근)"
+   },
+   {
+    "id": "vastus_medialis",
+    "display": "Vastus medialis_안쪽넓은근(내측광근)"
+   },
+   {
+    "id": "vastus_intermedius",
+    "display": "Vastus intermedius_중간넓은근(중간광근)"
+   },
+   {
+    "id": "pectineus",
+    "display": "Pectineus_두덩근(치골근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Femoral nerve_넙다리신경(대퇴신경)/Femoral nerve_넙다리신경(대퇴신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Femoral nerve_넙다리신경(대퇴신경)/Femoral nerve_넙다리신경(대퇴신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Femoral nerve_넙다리신경(대퇴신경)/Femoral nerve_넙다리신경(대퇴신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Femoral nerve_넙다리신경(대퇴신경)/Femoral nerve_넙다리신경(대퇴신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "obturator_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Obturator nerve",
+   "ko": "폐쇄신경",
+   "ko_old": "폐쇄신경",
+   "display": "Obturator nerve_폐쇄신경"
+  },
+  "fma_id": null,
+  "plexus_origin": "허리신경얼기",
+  "roots": "L2–L4",
+  "innervates": [
+   {
+    "id": "obturator_externus",
+    "display": "Obturator externus_바깥폐쇄근(외폐쇄근)"
+   },
+   {
+    "id": "adductor_longus",
+    "display": "Adductor longus_긴모음근(장내전근)"
+   },
+   {
+    "id": "adductor_brevis",
+    "display": "Adductor brevis_짧은모음근(단내전근)"
+   },
+   {
+    "id": "adductor_magnus",
+    "display": "Adductor magnus_큰모음근(대내전근)"
+   },
+   {
+    "id": "gracilis",
+    "display": "Gracilis_두덩정강근(박근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Obturator nerve_폐쇄신경/Obturator nerve_폐쇄신경_right_schematic_anterior.png",
+   "medial": "03_신경/2D/04_골반과다리/Obturator nerve_폐쇄신경/Obturator nerve_폐쇄신경_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Obturator nerve_폐쇄신경/Obturator nerve_폐쇄신경_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Obturator nerve_폐쇄신경/Obturator nerve_폐쇄신경_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "iliohypogastric_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Iliohypogastric nerve",
+   "ko": "엉덩아랫배신경",
+   "ko_old": "장골하복신경",
+   "display": "Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "허리신경얼기",
+  "roots": "L1",
+  "innervates": [
+   {
+    "id": "internal_oblique",
+    "display": "Internal oblique_배속빗근(내복사근)"
+   },
+   {
+    "id": "transversus_abdominis",
+    "display": "Transversus abdominis_배가로근(복횡근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "ilioinguinal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Ilioinguinal nerve",
+   "ko": "엉덩샅굴신경",
+   "ko_old": "장골서혜신경",
+   "display": "Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "허리신경얼기",
+  "roots": "L1",
+  "innervates": [
+   {
+    "id": "internal_oblique",
+    "display": "Internal oblique_배속빗근(내복사근)"
+   },
+   {
+    "id": "transversus_abdominis",
+    "display": "Transversus abdominis_배가로근(복횡근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "inferior_gluteal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Inferior gluteal nerve",
+   "ko": "아래볼기신경",
+   "ko_old": "하둔신경",
+   "display": "Inferior gluteal nerve_아래볼기신경(하둔신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L5–S2",
+  "innervates": [
+   {
+    "id": "gluteus_maximus",
+    "display": "Gluteus maximus_큰볼기근(대둔근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Inferior gluteal nerve_아래볼기신경(하둔신경)/Inferior gluteal nerve_아래볼기신경(하둔신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Inferior gluteal nerve_아래볼기신경(하둔신경)/Inferior gluteal nerve_아래볼기신경(하둔신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Inferior gluteal nerve_아래볼기신경(하둔신경)/Inferior gluteal nerve_아래볼기신경(하둔신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Inferior gluteal nerve_아래볼기신경(하둔신경)/Inferior gluteal nerve_아래볼기신경(하둔신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "superior_gluteal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Superior gluteal nerve",
+   "ko": "위볼기신경",
+   "ko_old": "상둔신경",
+   "display": "Superior gluteal nerve_위볼기신경(상둔신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L4–S1",
+  "innervates": [
+   {
+    "id": "gluteus_medius",
+    "display": "Gluteus medius_중간볼기근(중둔근)"
+   },
+   {
+    "id": "gluteus_minimus",
+    "display": "Gluteus minimus_작은볼기근(소둔근)"
+   },
+   {
+    "id": "tensor_fasciae_latae",
+    "display": "Tensor fasciae latae_넙다리근막긴장근(대퇴근막장근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Superior gluteal nerve_위볼기신경(상둔신경)/Superior gluteal nerve_위볼기신경(상둔신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Superior gluteal nerve_위볼기신경(상둔신경)/Superior gluteal nerve_위볼기신경(상둔신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Superior gluteal nerve_위볼기신경(상둔신경)/Superior gluteal nerve_위볼기신경(상둔신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Superior gluteal nerve_위볼기신경(상둔신경)/Superior gluteal nerve_위볼기신경(상둔신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_piriformis",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to piriformis",
+   "ko": "궁둥구멍근신경",
+   "ko_old": "이상근신경",
+   "display": "Nerve to piriformis_궁둥구멍근신경(이상근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "S1–S2",
+  "innervates": [
+   {
+    "id": "piriformis",
+    "display": "Piriformis_궁둥구멍근(이상근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Nerve to piriformis_궁둥구멍근신경(이상근신경)/Nerve to piriformis_궁둥구멍근신경(이상근신경)_right_schematic_anterior.png",
+   "posterior": "03_신경/2D/04_골반과다리/Nerve to piriformis_궁둥구멍근신경(이상근신경)/Nerve to piriformis_궁둥구멍근신경(이상근신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Nerve to piriformis_궁둥구멍근신경(이상근신경)/Nerve to piriformis_궁둥구멍근신경(이상근신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Nerve to piriformis_궁둥구멍근신경(이상근신경)/Nerve to piriformis_궁둥구멍근신경(이상근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_obturator_internus",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to obturator internus",
+   "ko": "속폐쇄근신경",
+   "ko_old": "내폐쇄근신경",
+   "display": "Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L5–S2",
+  "innervates": [
+   {
+    "id": "gemellus_superior",
+    "display": "Gemellus superior_위쌍동이근(상쌍자근)"
+   },
+   {
+    "id": "obturator_internus",
+    "display": "Obturator internus_속폐쇄근(내폐쇄근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "medial": "03_신경/2D/04_골반과다리/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)_right_schematic_medial.png",
+   "posterior": "03_신경/2D/04_골반과다리/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_quadratus_femoris",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to quadratus femoris",
+   "ko": "넙다리네모근신경",
+   "ko_old": "대퇴방형근신경",
+   "display": "Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L4–S1",
+  "innervates": [
+   {
+    "id": "gemellus_inferior",
+    "display": "Gemellus inferior_아래쌍동이근(하쌍자근)"
+   },
+   {
+    "id": "quadratus_femoris",
+    "display": "Quadratus femoris_넙다리네모근(대퇴방형근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "direct_branches_of_sacral_nerves_s4_s5",
+  "category": "nerve",
+  "name": {
+   "en": "Direct branches of sacral nerves S4–S5",
+   "ko": "S4–S5 엉치신경 직접가지",
+   "ko_old": "S4–S5 천골신경 직접지",
+   "display": "Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "S4–S5",
+  "innervates": [
+   {
+    "id": "coccygeus",
+    "display": "Coccygeus_꼬리근(미골근)"
+   },
+   {
+    "id": "iliococcygeus",
+    "display": "Iliococcygeus_엉덩꼬리근(장골미골근)"
+   },
+   {
+    "id": "pubococcygeus",
+    "display": "Pubococcygeus_두덩꼬리근(치골미골근)"
+   },
+   {
+    "id": "puborectalis",
+    "display": "Puborectalis_두덩곧창자근(치골직장근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "medial": "03_신경/2D/04_골반과다리/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)_right_schematic_medial.png",
+   "posterior": "03_신경/2D/04_골반과다리/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "03_신경/2D/04_골반과다리/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "pudendal_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Pudendal nerve",
+   "ko": "음부신경",
+   "ko_old": "음부신경",
+   "display": "Pudendal nerve_음부신경"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "S2–S4",
+  "innervates": [
+   {
+    "id": "iliococcygeus",
+    "display": "Iliococcygeus_엉덩꼬리근(장골미골근)"
+   },
+   {
+    "id": "pubococcygeus",
+    "display": "Pubococcygeus_두덩꼬리근(치골미골근)"
+   },
+   {
+    "id": "puborectalis",
+    "display": "Puborectalis_두덩곧창자근(치골직장근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "medial": "03_신경/2D/04_골반과다리/Pudendal nerve_음부신경/Pudendal nerve_음부신경_right_schematic_medial.png",
+   "posterior": "03_신경/2D/04_골반과다리/Pudendal nerve_음부신경/Pudendal nerve_음부신경_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Pudendal nerve_음부신경/Pudendal nerve_음부신경_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Pudendal nerve_음부신경/Pudendal nerve_음부신경_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "tibial_part_of_sciatic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Tibial part of sciatic nerve",
+   "ko": "궁둥신경 정강부분",
+   "ko_old": "좌골신경 경골부",
+   "display": "Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L4–S3",
+  "innervates": [
+   {
+    "id": "adductor_magnus",
+    "display": "Adductor magnus_큰모음근(대내전근)"
+   },
+   {
+    "id": "biceps_femoris",
+    "display": "Biceps femoris_넙다리두갈래근(대퇴이두근)"
+   },
+   {
+    "id": "semitendinosus",
+    "display": "Semitendinosus_반힘줄근(반건양근)"
+   },
+   {
+    "id": "semimembranosus",
+    "display": "Semimembranosus_반막근(반막양근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "common_fibular_part_of_sciatic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Common fibular part of sciatic nerve",
+   "ko": "궁둥신경 온종아리부분",
+   "ko_old": "좌골신경 총비골부",
+   "display": "Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)"
+  },
+  "fma_id": null,
+  "plexus_origin": "엉치신경얼기",
+  "roots": "L4–S2",
+  "innervates": [
+   {
+    "id": "biceps_femoris",
+    "display": "Biceps femoris_넙다리두갈래근(대퇴이두근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "tibial_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Tibial nerve",
+   "ko": "정강신경",
+   "ko_old": "경골신경",
+   "display": "Tibial nerve_정강신경(경골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "궁둥신경의 가지",
+  "roots": "L4–S3",
+  "innervates": [
+   {
+    "id": "gastrocnemius",
+    "display": "Gastrocnemius_장딴지근(비복근)"
+   },
+   {
+    "id": "soleus",
+    "display": "Soleus_가자미근(넙치근)"
+   },
+   {
+    "id": "plantaris",
+    "display": "Plantaris_장딴지빗근(족척근)"
+   },
+   {
+    "id": "popliteus",
+    "display": "Popliteus_오금근(슬와근)"
+   },
+   {
+    "id": "tibialis_posterior",
+    "display": "Tibialis posterior_뒤정강근(후경골근)"
+   },
+   {
+    "id": "flexor_digitorum_longus",
+    "display": "Flexor digitorum longus_긴발가락굽힘근(장족지굴근)"
+   },
+   {
+    "id": "flexor_hallucis_longus",
+    "display": "Flexor hallucis longus_긴엄지발가락굽힘근(장족무지굴근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "medial": "03_신경/2D/04_골반과다리/Tibial nerve_정강신경(경골신경)/Tibial nerve_정강신경(경골신경)_right_schematic_medial.png",
+   "posterior": "03_신경/2D/04_골반과다리/Tibial nerve_정강신경(경골신경)/Tibial nerve_정강신경(경골신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Tibial nerve_정강신경(경골신경)/Tibial nerve_정강신경(경골신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Tibial nerve_정강신경(경골신경)/Tibial nerve_정강신경(경골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "deep_fibular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Deep fibular nerve",
+   "ko": "깊은종아리신경",
+   "ko_old": "심비골신경",
+   "display": "Deep fibular nerve_깊은종아리신경(심비골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "온종아리신경의 가지",
+  "roots": "L4–S1",
+  "innervates": [
+   {
+    "id": "tibialis_anterior",
+    "display": "Tibialis anterior_앞정강근(전경골근)"
+   },
+   {
+    "id": "extensor_hallucis_longus",
+    "display": "Extensor hallucis longus_긴엄지발가락폄근(장족무지신근)"
+   },
+   {
+    "id": "extensor_digitorum_longus",
+    "display": "Extensor digitorum longus_긴발가락폄근(장족지신근)"
+   },
+   {
+    "id": "fibularis_tertius",
+    "display": "Fibularis tertius_셋째종아리근(제3비골근)"
+   },
+   {
+    "id": "extensor_hallucis_brevis",
+    "display": "Extensor hallucis brevis_짧은엄지발가락폄근(단족무지신근)"
+   },
+   {
+    "id": "extensor_digitorum_brevis",
+    "display": "Extensor digitorum brevis_짧은발가락폄근(단족지신근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Deep fibular nerve_깊은종아리신경(심비골신경)/Deep fibular nerve_깊은종아리신경(심비골신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Deep fibular nerve_깊은종아리신경(심비골신경)/Deep fibular nerve_깊은종아리신경(심비골신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Deep fibular nerve_깊은종아리신경(심비골신경)/Deep fibular nerve_깊은종아리신경(심비골신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Deep fibular nerve_깊은종아리신경(심비골신경)/Deep fibular nerve_깊은종아리신경(심비골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "superficial_fibular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Superficial fibular nerve",
+   "ko": "얕은종아리신경",
+   "ko_old": "천비골신경",
+   "display": "Superficial fibular nerve_얕은종아리신경(천비골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "온종아리신경의 가지",
+  "roots": "L5–S2",
+  "innervates": [
+   {
+    "id": "fibularis_longus",
+    "display": "Fibularis longus_긴종아리근(장비골근)"
+   },
+   {
+    "id": "fibularis_brevis",
+    "display": "Fibularis brevis_짧은종아리근(단비골근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Superficial fibular nerve_얕은종아리신경(천비골신경)/Superficial fibular nerve_얕은종아리신경(천비골신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Superficial fibular nerve_얕은종아리신경(천비골신경)/Superficial fibular nerve_얕은종아리신경(천비골신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/04_골반과다리/Superficial fibular nerve_얕은종아리신경(천비골신경)/Superficial fibular nerve_얕은종아리신경(천비골신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Superficial fibular nerve_얕은종아리신경(천비골신경)/Superficial fibular nerve_얕은종아리신경(천비골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "medial_plantar_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Medial plantar nerve",
+   "ko": "안쪽발바닥신경",
+   "ko_old": "내측족저신경",
+   "display": "Medial plantar nerve_안쪽발바닥신경(내측족저신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "정강신경의 가지",
+  "roots": "S1–S3",
+  "innervates": [
+   {
+    "id": "abductor_hallucis",
+    "display": "Abductor hallucis_엄지발가락벌림근(족무지외전근)"
+   },
+   {
+    "id": "flexor_digitorum_brevis",
+    "display": "Flexor digitorum brevis_짧은발가락굽힘근(단족지굴근)"
+   },
+   {
+    "id": "lumbricals_foot",
+    "display": "Lumbricals (foot)_발벌레근(족충양근)"
+   },
+   {
+    "id": "flexor_hallucis_brevis",
+    "display": "Flexor hallucis brevis_짧은엄지발가락굽힘근(단족무지굴근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "inferior": "03_신경/2D/04_골반과다리/Medial plantar nerve_안쪽발바닥신경(내측족저신경)/Medial plantar nerve_안쪽발바닥신경(내측족저신경)_right_schematic_inferior.png",
+   "medial": "03_신경/2D/04_골반과다리/Medial plantar nerve_안쪽발바닥신경(내측족저신경)/Medial plantar nerve_안쪽발바닥신경(내측족저신경)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "03_신경/2D/04_골반과다리/Medial plantar nerve_안쪽발바닥신경(내측족저신경)/Medial plantar nerve_안쪽발바닥신경(내측족저신경)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Medial plantar nerve_안쪽발바닥신경(내측족저신경)/Medial plantar nerve_안쪽발바닥신경(내측족저신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lateral_plantar_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Lateral plantar nerve",
+   "ko": "가쪽발바닥신경",
+   "ko_old": "외측족저신경",
+   "display": "Lateral plantar nerve_가쪽발바닥신경(외측족저신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "정강신경의 가지",
+  "roots": "S1–S3",
+  "innervates": [
+   {
+    "id": "abductor_digiti_minimi_foot",
+    "display": "Abductor digiti minimi (foot)_새끼발가락벌림근(족소지외전근)"
+   },
+   {
+    "id": "quadratus_plantae",
+    "display": "Quadratus plantae_발바닥네모근(족척방형근)"
+   },
+   {
+    "id": "lumbricals_foot",
+    "display": "Lumbricals (foot)_발벌레근(족충양근)"
+   },
+   {
+    "id": "adductor_hallucis",
+    "display": "Adductor hallucis_엄지발가락모음근(족무지내전근)"
+   },
+   {
+    "id": "flexor_digiti_minimi_brevis_foot",
+    "display": "Flexor digiti minimi brevis (foot)_짧은새끼발가락굽힘근(단족소지굴근)"
+   },
+   {
+    "id": "plantar_interossei",
+    "display": "Plantar interossei_바닥쪽뼈사이근(척측골간근)"
+   },
+   {
+    "id": "dorsal_interossei_foot",
+    "display": "Dorsal interossei (foot)_발등쪽뼈사이근(족배측골간근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "inferior": "03_신경/2D/04_골반과다리/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)_right_schematic_inferior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "03_신경/2D/04_골반과다리/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "deep_temporal_nerves",
+  "category": "nerve",
+  "name": {
+   "en": "Deep temporal nerves",
+   "ko": "깊은관자신경",
+   "ko_old": "심측두신경",
+   "display": "Deep temporal nerves_깊은관자신경(심측두신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "아래턱신경(V3)의 가지",
+  "roots": "V3",
+  "innervates": [
+   {
+    "id": "temporalis",
+    "display": "Temporalis_관자근(측두근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Deep temporal nerves_깊은관자신경(심측두신경)/Deep temporal nerves_깊은관자신경(심측두신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Deep temporal nerves_깊은관자신경(심측두신경)/Deep temporal nerves_깊은관자신경(심측두신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Deep temporal nerves_깊은관자신경(심측두신경)/Deep temporal nerves_깊은관자신경(심측두신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Deep temporal nerves_깊은관자신경(심측두신경)/Deep temporal nerves_깊은관자신경(심측두신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "masseteric_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Masseteric nerve",
+   "ko": "깨물근신경",
+   "ko_old": "교근신경",
+   "display": "Masseteric nerve_깨물근신경(교근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "아래턱신경(V3)의 가지",
+  "roots": "V3",
+  "innervates": [
+   {
+    "id": "masseter",
+    "display": "Masseter_깨물근(교근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Masseteric nerve_깨물근신경(교근신경)/Masseteric nerve_깨물근신경(교근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Masseteric nerve_깨물근신경(교근신경)/Masseteric nerve_깨물근신경(교근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Masseteric nerve_깨물근신경(교근신경)/Masseteric nerve_깨물근신경(교근신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Masseteric nerve_깨물근신경(교근신경)/Masseteric nerve_깨물근신경(교근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_medial_pterygoid",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to medial pterygoid",
+   "ko": "안쪽날개근신경",
+   "ko_old": "내측익돌근신경",
+   "display": "Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "아래턱신경(V3)의 가지",
+  "roots": "V3",
+  "innervates": [
+   {
+    "id": "medial_pterygoid",
+    "display": "Medial pterygoid_안쪽날개근(내측익돌근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nerve_to_lateral_pterygoid",
+  "category": "nerve",
+  "name": {
+   "en": "Nerve to lateral pterygoid",
+   "ko": "가쪽날개근신경",
+   "ko_old": "외측익돌근신경",
+   "display": "Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "아래턱신경(V3)의 가지",
+  "roots": "V3",
+  "innervates": [
+   {
+    "id": "lateral_pterygoid",
+    "display": "Lateral pterygoid_가쪽날개근(외측익돌근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "03_신경/2D/01_뇌신경/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "suprascapular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Suprascapular nerve",
+   "ko": "어깨위신경",
+   "ko_old": "견갑상신경",
+   "display": "Suprascapular nerve_어깨위신경(견갑상신경)"
+  },
+  "fma_id": "FMA37025",
+  "plexus_origin": "위신경줄기 (upper trunk)",
+  "roots": "C5–C6",
+  "innervates": [
+   {
+    "id": "supraspinatus",
+    "display": "Supraspinatus_가시위근(극상근)"
+   },
+   {
+    "id": "infraspinatus",
+    "display": "Infraspinatus_가시아래근(극하근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "https://en.wikipedia.org/wiki/Suprascapular_nerve"
+  ],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Suprascapular nerve_어깨위신경(견갑상신경)/Suprascapular nerve_어깨위신경(견갑상신경)_right_schematic_anterior.png",
+   "posterior": "03_신경/2D/02_팔/Suprascapular nerve_어깨위신경(견갑상신경)/Suprascapular nerve_어깨위신경(견갑상신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Suprascapular nerve_어깨위신경(견갑상신경)/Suprascapular nerve_어깨위신경(견갑상신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Suprascapular nerve_어깨위신경(견갑상신경)/Suprascapular nerve_어깨위신경(견갑상신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "axillary_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Axillary nerve",
+   "ko": "겨드랑신경",
+   "ko_old": "액와신경",
+   "display": "Axillary nerve_겨드랑신경(액와신경)"
+  },
+  "fma_id": "FMA37072",
+  "plexus_origin": "뒤다발 (posterior cord)",
+  "roots": "C5–C6",
+  "innervates": [
+   {
+    "id": "deltoid",
+    "display": "Deltoid_어깨세모근(삼각근)"
+   },
+   {
+    "id": "teres_minor",
+    "display": "Teres minor_작은원근(소원근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "https://en.wikipedia.org/wiki/Axillary_nerve"
+  ],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "lateral": "03_신경/2D/02_팔/Axillary nerve_겨드랑신경(액와신경)/Axillary nerve_겨드랑신경(액와신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/02_팔/Axillary nerve_겨드랑신경(액와신경)/Axillary nerve_겨드랑신경(액와신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/02_팔/Axillary nerve_겨드랑신경(액와신경)/Axillary nerve_겨드랑신경(액와신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Axillary nerve_겨드랑신경(액와신경)/Axillary nerve_겨드랑신경(액와신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "upper_subscapular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Upper subscapular nerve",
+   "ko": "위어깨밑신경",
+   "ko_old": "상견갑하신경",
+   "display": "Upper subscapular nerve_위어깨밑신경(상견갑하신경)"
+  },
+  "fma_id": "FMA65304",
+  "plexus_origin": "뒤다발 (posterior cord)",
+  "roots": "C5–C6",
+  "innervates": [
+   {
+    "id": "subscapularis",
+    "display": "Subscapularis_어깨밑근(견갑하근)"
+   }
+  ],
+  "note": "",
+  "checked_against": [
+   "https://en.wikipedia.org/wiki/Upper_subscapular_nerve"
+  ],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Upper subscapular nerve_위어깨밑신경(상견갑하신경)/Upper subscapular nerve_위어깨밑신경(상견갑하신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/02_팔/Upper subscapular nerve_위어깨밑신경(상견갑하신경)/Upper subscapular nerve_위어깨밑신경(상견갑하신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Upper subscapular nerve_위어깨밑신경(상견갑하신경)/Upper subscapular nerve_위어깨밑신경(상견갑하신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Upper subscapular nerve_위어깨밑신경(상견갑하신경)/Upper subscapular nerve_위어깨밑신경(상견갑하신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "vagus_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Vagus nerve",
+   "ko": "미주신경",
+   "ko_old": "미주신경",
+   "display": "Vagus nerve_미주신경"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "X",
+  "supplies": "후두·인두, 가슴과 배의 내장",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Vagus nerve_미주신경/Vagus nerve_미주신경_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Vagus nerve_미주신경/Vagus nerve_미주신경_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/01_뇌신경/Vagus nerve_미주신경/Vagus nerve_미주신경_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Vagus nerve_미주신경/Vagus nerve_미주신경_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "brachial_plexus",
+  "category": "nerve",
+  "name": {
+   "en": "Brachial plexus",
+   "ko": "팔신경얼기",
+   "ko_old": "상완신경총",
+   "display": "Brachial plexus_팔신경얼기(상완신경총)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "C5–T1",
+  "supplies": "팔과 팔이음뼈",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "02_팔",
+  "images_2d": {
+   "anterior": "03_신경/2D/02_팔/Brachial plexus_팔신경얼기(상완신경총)/Brachial plexus_팔신경얼기(상완신경총)_right_schematic_anterior.png",
+   "posterior": "03_신경/2D/02_팔/Brachial plexus_팔신경얼기(상완신경총)/Brachial plexus_팔신경얼기(상완신경총)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/02_팔/Brachial plexus_팔신경얼기(상완신경총)/Brachial plexus_팔신경얼기(상완신경총)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/02_팔/Brachial plexus_팔신경얼기(상완신경총)/Brachial plexus_팔신경얼기(상완신경총)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lumbar_plexus",
+  "category": "nerve",
+  "name": {
+   "en": "Lumbar plexus",
+   "ko": "허리신경얼기",
+   "ko_old": "요신경총",
+   "display": "Lumbar plexus_허리신경얼기(요신경총)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L1–L4",
+  "supplies": "허리근, 넙다리 앞쪽과 안쪽",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Lumbar plexus_허리신경얼기(요신경총)/Lumbar plexus_허리신경얼기(요신경총)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Lumbar plexus_허리신경얼기(요신경총)/Lumbar plexus_허리신경얼기(요신경총)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Lumbar plexus_허리신경얼기(요신경총)/Lumbar plexus_허리신경얼기(요신경총)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Lumbar plexus_허리신경얼기(요신경총)/Lumbar plexus_허리신경얼기(요신경총)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "sacral_plexus",
+  "category": "nerve",
+  "name": {
+   "en": "Sacral plexus",
+   "ko": "엉치신경얼기",
+   "ko_old": "천골신경총",
+   "display": "Sacral plexus_엉치신경얼기(천골신경총)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L4–S4",
+  "supplies": "볼기, 넙다리 뒤쪽, 종아리와 발",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Sacral plexus_엉치신경얼기(천골신경총)/Sacral plexus_엉치신경얼기(천골신경총)_right_schematic_anterior.png",
+   "posterior": "03_신경/2D/04_골반과다리/Sacral plexus_엉치신경얼기(천골신경총)/Sacral plexus_엉치신경얼기(천골신경총)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Sacral plexus_엉치신경얼기(천골신경총)/Sacral plexus_엉치신경얼기(천골신경총)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Sacral plexus_엉치신경얼기(천골신경총)/Sacral plexus_엉치신경얼기(천골신경총)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "saphenous_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Saphenous nerve",
+   "ko": "두렁신경",
+   "ko_old": "복재신경",
+   "display": "Saphenous nerve_두렁신경(복재신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L3–L4",
+  "supplies": "종아리 안쪽 피부(감각신경)",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Saphenous nerve_두렁신경(복재신경)/Saphenous nerve_두렁신경(복재신경)_right_schematic_anterior.png",
+   "medial": "03_신경/2D/04_골반과다리/Saphenous nerve_두렁신경(복재신경)/Saphenous nerve_두렁신경(복재신경)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Saphenous nerve_두렁신경(복재신경)/Saphenous nerve_두렁신경(복재신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Saphenous nerve_두렁신경(복재신경)/Saphenous nerve_두렁신경(복재신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "lateral_femoral_cutaneous_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Lateral femoral cutaneous nerve",
+   "ko": "가쪽넙다리피부신경",
+   "ko_old": "외측대퇴피신경",
+   "display": "Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L2–L3",
+  "supplies": "넙다리 가쪽 피부(감각신경)",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/04_골반과다리/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "sciatic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Sciatic nerve",
+   "ko": "궁둥신경",
+   "ko_old": "좌골신경",
+   "display": "Sciatic nerve_궁둥신경(좌골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L4–S3",
+  "supplies": "넙다리 뒤쪽 근육, 정강신경과 온종아리신경으로 이어짐",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "lateral": "03_신경/2D/04_골반과다리/Sciatic nerve_궁둥신경(좌골신경)/Sciatic nerve_궁둥신경(좌골신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Sciatic nerve_궁둥신경(좌골신경)/Sciatic nerve_궁둥신경(좌골신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Sciatic nerve_궁둥신경(좌골신경)/Sciatic nerve_궁둥신경(좌골신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Sciatic nerve_궁둥신경(좌골신경)/Sciatic nerve_궁둥신경(좌골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "common_fibular_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Common fibular nerve",
+   "ko": "온종아리신경",
+   "ko_old": "총비골신경",
+   "display": "Common fibular nerve_온종아리신경(총비골신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "L4–S2",
+  "supplies": "깊은·얕은종아리신경으로 갈라짐",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "04_골반과다리",
+  "images_2d": {
+   "anterior": "03_신경/2D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic_anterior.png",
+   "lateral": "03_신경/2D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic_lateral.png",
+   "posterior": "03_신경/2D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "03_신경/2D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "vestibulocochlear_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Vestibulocochlear nerve",
+   "ko": "속귀신경",
+   "ko_old": "전정와우신경",
+   "display": "Vestibulocochlear nerve_속귀신경(전정와우신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "VIII",
+  "supplies": "청각과 평형감각(감각신경)",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Vestibulocochlear nerve_속귀신경(전정와우신경)/Vestibulocochlear nerve_속귀신경(전정와우신경)_right_schematic_anterior.png",
+   "superior": "03_신경/2D/01_뇌신경/Vestibulocochlear nerve_속귀신경(전정와우신경)/Vestibulocochlear nerve_속귀신경(전정와우신경)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "03_신경/2D/01_뇌신경/Vestibulocochlear nerve_속귀신경(전정와우신경)/Vestibulocochlear nerve_속귀신경(전정와우신경)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Vestibulocochlear nerve_속귀신경(전정와우신경)/Vestibulocochlear nerve_속귀신경(전정와우신경)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "nervous_system_overview",
+  "category": "nerve",
+  "name": {
+   "en": "Nervous system overview",
+   "ko": "신경계통 전체",
+   "ko_old": "신경계 전체",
+   "display": "Nervous system overview_신경계통 전체(신경계 전체)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "",
+  "supplies": "",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "00_전체",
+  "images_2d": {
+   "anterior": "03_신경/2D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic_anterior.png",
+   "lateral": "03_신경/2D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic_lateral.png",
+   "posterior": "03_신경/2D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "03_신경/2D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "03_신경/3D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "image_note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "image_source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식 경로",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "optic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Optic nerve",
+   "ko": "시각신경",
+   "ko_old": "시신경",
+   "display": "Optic nerve_시각신경(시신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "II",
+  "supplies": "시각(감각신경). 시각교차와 시각로 포함",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "inferior": "03_신경/2D/01_뇌신경/Optic nerve_시각신경(시신경)/Optic nerve_시각신경(시신경)_inferior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Optic nerve_시각신경(시신경)/Optic nerve_시각신경(시신경)_lateral.png",
+   "superior": "03_신경/2D/01_뇌신경/Optic nerve_시각신경(시신경)/Optic nerve_시각신경(시신경)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Optic nerve_시각신경(시신경)/Optic nerve_시각신경(시신경).glb"
+  },
+  "image_type": "source_model",
+  "image_note": "",
+  "image_source": "BodyParts3D 4.0 (FJ1313, FJ1364, FJ1771, FJ1772, FJ1773, FJ1818, FJ1819, FJ1820)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ },
+ {
+  "id": "ophthalmic_nerve",
+  "category": "nerve",
+  "name": {
+   "en": "Ophthalmic nerve",
+   "ko": "눈신경",
+   "ko_old": "안신경",
+   "display": "Ophthalmic nerve_눈신경(안신경)"
+  },
+  "fma_id": null,
+  "plexus_origin": "",
+  "roots": "V1",
+  "supplies": "이마, 위눈꺼풀, 코, 각막의 감각(삼차신경 첫째가지)",
+  "innervates": [],
+  "note": "",
+  "checked_against": [],
+  "expert_reviewed": false,
+  "region": "01_뇌신경",
+  "images_2d": {
+   "anterior": "03_신경/2D/01_뇌신경/Ophthalmic nerve_눈신경(안신경)/Ophthalmic nerve_눈신경(안신경)_right_anterior.png",
+   "lateral": "03_신경/2D/01_뇌신경/Ophthalmic nerve_눈신경(안신경)/Ophthalmic nerve_눈신경(안신경)_right_lateral.png",
+   "superior": "03_신경/2D/01_뇌신경/Ophthalmic nerve_눈신경(안신경)/Ophthalmic nerve_눈신경(안신경)_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "03_신경/3D/01_뇌신경/Ophthalmic nerve_눈신경(안신경)/Ophthalmic nerve_눈신경(안신경)_right.glb"
+  },
+  "image_type": "source_model",
+  "image_note": "",
+  "image_source": "BodyParts3D 4.0 (FJ1333, FJ1341, FJ1347, FJ1351, FJ1361, FJ1363, FJ1366, FJ1369, FJ1376, FJ1377)",
+  "image_license": "CC BY 4.0",
+  "image_attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+ }
+]

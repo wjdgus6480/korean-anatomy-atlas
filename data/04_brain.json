@@ -1,0 +1,752 @@
+[
+ {
+  "id": "brain",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Brain",
+   "ko": "뇌",
+   "ko_old": "뇌",
+   "display": "Brain_뇌"
+  },
+  "side": "whole",
+  "function": "감각, 운동, 언어, 기억, 감정을 조절하는 중추신경계통의 중심",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Brain_뇌/Brain_뇌_anterior.png",
+   "lateral": "04_뇌와척수/2D/Brain_뇌/Brain_뇌_lateral.png",
+   "posterior": "04_뇌와척수/2D/Brain_뇌/Brain_뇌_posterior.png",
+   "superior": "04_뇌와척수/2D/Brain_뇌/Brain_뇌_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Brain_뇌/Brain_뇌.glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에 뇌막은 없음",
+  "source": "BodyParts3D 4.0 (59개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cerebral_hemisphere",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Cerebral hemisphere",
+   "ko": "대뇌반구",
+   "ko_old": "대뇌반구",
+   "display": "Cerebral hemisphere_대뇌반구"
+  },
+  "side": "right",
+  "function": "좌우 대뇌의 한쪽. 주로 반대쪽 몸의 운동과 감각을 담당",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Cerebral hemisphere_대뇌반구/Cerebral hemisphere_대뇌반구_right_anterior.png",
+   "lateral": "04_뇌와척수/2D/Cerebral hemisphere_대뇌반구/Cerebral hemisphere_대뇌반구_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Cerebral hemisphere_대뇌반구/Cerebral hemisphere_대뇌반구_right_medial.png",
+   "superior": "04_뇌와척수/2D/Cerebral hemisphere_대뇌반구/Cerebral hemisphere_대뇌반구_right_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Cerebral hemisphere_대뇌반구/Cerebral hemisphere_대뇌반구_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (19개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "frontal_lobe",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Frontal lobe",
+   "ko": "이마엽",
+   "ko_old": "전두엽",
+   "display": "Frontal lobe_이마엽(전두엽)"
+  },
+  "side": "right",
+  "function": "수의운동, 계획과 판단, 말하기(보통 왼쪽 브로카영역)",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Frontal lobe_이마엽(전두엽)/Frontal lobe_이마엽(전두엽)_right_anterior.png",
+   "lateral": "04_뇌와척수/2D/Frontal lobe_이마엽(전두엽)/Frontal lobe_이마엽(전두엽)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Frontal lobe_이마엽(전두엽)/Frontal lobe_이마엽(전두엽)_right_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Frontal lobe_이마엽(전두엽)/Frontal lobe_이마엽(전두엽)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1745, FJ1788, FJ1801, FJ1834)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "parietal_lobe",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Parietal lobe",
+   "ko": "마루엽",
+   "ko_old": "두정엽",
+   "display": "Parietal lobe_마루엽(두정엽)"
+  },
+  "side": "right",
+  "function": "몸감각, 공간 지각, 감각 정보 통합",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Parietal lobe_마루엽(두정엽)/Parietal lobe_마루엽(두정엽)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Parietal lobe_마루엽(두정엽)/Parietal lobe_마루엽(두정엽)_right_medial.png",
+   "posterior": "04_뇌와척수/2D/Parietal lobe_마루엽(두정엽)/Parietal lobe_마루엽(두정엽)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Parietal lobe_마루엽(두정엽)/Parietal lobe_마루엽(두정엽)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1733, FJ1798, FJ1836, FJ1842)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "temporal_lobe",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Temporal lobe",
+   "ko": "관자엽",
+   "ko_old": "측두엽",
+   "display": "Temporal lobe_관자엽(측두엽)"
+  },
+  "side": "right",
+  "function": "청각, 언어 이해(보통 왼쪽 베르니케영역), 기억",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Temporal lobe_관자엽(측두엽)/Temporal lobe_관자엽(측두엽)_right_anterior.png",
+   "lateral": "04_뇌와척수/2D/Temporal lobe_관자엽(측두엽)/Temporal lobe_관자엽(측두엽)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Temporal lobe_관자엽(측두엽)/Temporal lobe_관자엽(측두엽)_right_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Temporal lobe_관자엽(측두엽)/Temporal lobe_관자엽(측두엽)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1747, FJ1784, FJ1786, FJ1790)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "occipital_lobe",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Occipital lobe",
+   "ko": "뒤통수엽",
+   "ko_old": "후두엽",
+   "display": "Occipital lobe_뒤통수엽(후두엽)"
+  },
+  "side": "right",
+  "function": "시각 정보 처리",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Occipital lobe_뒤통수엽(후두엽)/Occipital lobe_뒤통수엽(후두엽)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Occipital lobe_뒤통수엽(후두엽)/Occipital lobe_뒤통수엽(후두엽)_right_medial.png",
+   "posterior": "04_뇌와척수/2D/Occipital lobe_뒤통수엽(후두엽)/Occipital lobe_뒤통수엽(후두엽)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Occipital lobe_뒤통수엽(후두엽)/Occipital lobe_뒤통수엽(후두엽)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1792)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "limbic_lobe",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Limbic lobe",
+   "ko": "둘레엽",
+   "ko_old": "변연엽",
+   "display": "Limbic lobe_둘레엽(변연엽)"
+  },
+  "side": "right",
+  "function": "감정과 기억에 관여하는 대뇌 안쪽면 영역",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Limbic lobe_둘레엽(변연엽)/Limbic lobe_둘레엽(변연엽)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Limbic lobe_둘레엽(변연엽)/Limbic lobe_둘레엽(변연엽)_right_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Limbic lobe_둘레엽(변연엽)/Limbic lobe_둘레엽(변연엽)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1740, FJ1786, FJ1807)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "insula",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Insula",
+   "ko": "뇌섬엽",
+   "ko_old": "도피질",
+   "display": "Insula_뇌섬엽(도피질)"
+  },
+  "side": "right",
+  "function": "내장감각, 미각, 통증 지각에 관여. 가쪽고랑 깊은 곳에 있음",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Insula_뇌섬엽(도피질)/Insula_뇌섬엽(도피질)_right_lateral.png",
+   "medial": "04_뇌와척수/2D/Insula_뇌섬엽(도피질)/Insula_뇌섬엽(도피질)_right_medial.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Insula_뇌섬엽(도피질)/Insula_뇌섬엽(도피질)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1749)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cerebellum",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Cerebellum",
+   "ko": "소뇌",
+   "ko_old": "소뇌",
+   "display": "Cerebellum_소뇌"
+  },
+  "side": "whole",
+  "function": "균형, 자세, 운동의 협응과 학습",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Cerebellum_소뇌/Cerebellum_소뇌_anterior.png",
+   "posterior": "04_뇌와척수/2D/Cerebellum_소뇌/Cerebellum_소뇌_posterior.png",
+   "superior": "04_뇌와척수/2D/Cerebellum_소뇌/Cerebellum_소뇌_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Cerebellum_소뇌/Cerebellum_소뇌.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1781, FJ1830)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "brainstem",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Brainstem",
+   "ko": "뇌줄기",
+   "ko_old": "뇌간",
+   "display": "Brainstem_뇌줄기(뇌간)"
+  },
+  "side": "whole",
+  "function": "호흡·심장박동 등 생명 유지 중추. 중간뇌, 다리뇌, 숨뇌로 구성",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Brainstem_뇌줄기(뇌간)/Brainstem_뇌줄기(뇌간)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Brainstem_뇌줄기(뇌간)/Brainstem_뇌줄기(뇌간)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Brainstem_뇌줄기(뇌간)/Brainstem_뇌줄기(뇌간)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Brainstem_뇌줄기(뇌간)/Brainstem_뇌줄기(뇌간).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1738, FJ1762, FJ1769, FJ1770, FJ1775, FJ1779, FJ1810, FJ1817, FJ1822, FJ1826, FJ1831)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "midbrain",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Midbrain",
+   "ko": "중간뇌",
+   "ko_old": "중뇌",
+   "display": "Midbrain_중간뇌(중뇌)"
+  },
+  "side": "whole",
+  "function": "눈운동, 시각·청각 반사, 운동 조절(적색핵, 흑색질)",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Midbrain_중간뇌(중뇌)/Midbrain_중간뇌(중뇌)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Midbrain_중간뇌(중뇌)/Midbrain_중간뇌(중뇌)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Midbrain_중간뇌(중뇌)/Midbrain_중간뇌(중뇌)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Midbrain_중간뇌(중뇌)/Midbrain_중간뇌(중뇌).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1738, FJ1762, FJ1770, FJ1779, FJ1810, FJ1817, FJ1826)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pons",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Pons",
+   "ko": "다리뇌",
+   "ko_old": "뇌교",
+   "display": "Pons_다리뇌(뇌교)"
+  },
+  "side": "whole",
+  "function": "대뇌와 소뇌를 잇고 호흡 조절에 관여",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Pons_다리뇌(뇌교)/Pons_다리뇌(뇌교)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Pons_다리뇌(뇌교)/Pons_다리뇌(뇌교)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Pons_다리뇌(뇌교)/Pons_다리뇌(뇌교)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Pons_다리뇌(뇌교)/Pons_다리뇌(뇌교).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1775, FJ1822)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "medulla_oblongata",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Medulla oblongata",
+   "ko": "숨뇌",
+   "ko_old": "연수",
+   "display": "Medulla oblongata_숨뇌(연수)"
+  },
+  "side": "whole",
+  "function": "호흡, 심장박동, 혈압 조절 중추. 피라미드교차가 있음",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Medulla oblongata_숨뇌(연수)/Medulla oblongata_숨뇌(연수)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Medulla oblongata_숨뇌(연수)/Medulla oblongata_숨뇌(연수)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Medulla oblongata_숨뇌(연수)/Medulla oblongata_숨뇌(연수)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Medulla oblongata_숨뇌(연수)/Medulla oblongata_숨뇌(연수).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1769, FJ1831)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thalamus",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Thalamus",
+   "ko": "시상",
+   "ko_old": "시상",
+   "display": "Thalamus_시상"
+  },
+  "side": "whole",
+  "function": "후각을 제외한 감각 정보를 대뇌겉질로 중계",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Thalamus_시상/Thalamus_시상_anterior.png",
+   "lateral": "04_뇌와척수/2D/Thalamus_시상/Thalamus_시상_lateral.png",
+   "superior": "04_뇌와척수/2D/Thalamus_시상/Thalamus_시상_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Thalamus_시상/Thalamus_시상.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1782, FJ1827)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "hypothalamus",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Hypothalamus",
+   "ko": "시상하부",
+   "ko_old": "시상하부",
+   "display": "Hypothalamus_시상하부"
+  },
+  "side": "whole",
+  "function": "체온, 식욕, 갈증, 자율신경과 호르몬 조절",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Hypothalamus_시상하부/Hypothalamus_시상하부_anterior.png",
+   "lateral": "04_뇌와척수/2D/Hypothalamus_시상하부/Hypothalamus_시상하부_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Hypothalamus_시상하부/Hypothalamus_시상하부.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1760, FJ1780, FJ1808, FJ1828)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "hippocampus",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Hippocampus",
+   "ko": "해마",
+   "ko_old": "해마",
+   "display": "Hippocampus_해마"
+  },
+  "side": "whole",
+  "function": "새로운 기억의 형성",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Hippocampus_해마/Hippocampus_해마_anterior.png",
+   "lateral": "04_뇌와척수/2D/Hippocampus_해마/Hippocampus_해마_lateral.png",
+   "superior": "04_뇌와척수/2D/Hippocampus_해마/Hippocampus_해마_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Hippocampus_해마/Hippocampus_해마.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1759, FJ1807)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "amygdala",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Amygdala",
+   "ko": "편도체",
+   "ko_old": "편도체",
+   "display": "Amygdala_편도체"
+  },
+  "side": "whole",
+  "function": "두려움 등 감정 처리",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Amygdala_편도체/Amygdala_편도체_anterior.png",
+   "lateral": "04_뇌와척수/2D/Amygdala_편도체/Amygdala_편도체_lateral.png",
+   "superior": "04_뇌와척수/2D/Amygdala_편도체/Amygdala_편도체_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Amygdala_편도체/Amygdala_편도체.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1753, FJ1829)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "caudate_nucleus",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Caudate nucleus",
+   "ko": "꼬리핵",
+   "ko_old": "미상핵",
+   "display": "Caudate nucleus_꼬리핵(미상핵)"
+  },
+  "side": "whole",
+  "function": "바닥핵의 일부. 운동과 인지 조절",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Caudate nucleus_꼬리핵(미상핵)/Caudate nucleus_꼬리핵(미상핵)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Caudate nucleus_꼬리핵(미상핵)/Caudate nucleus_꼬리핵(미상핵)_lateral.png",
+   "superior": "04_뇌와척수/2D/Caudate nucleus_꼬리핵(미상핵)/Caudate nucleus_꼬리핵(미상핵)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Caudate nucleus_꼬리핵(미상핵)/Caudate nucleus_꼬리핵(미상핵).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1754, FJ1802)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "putamen",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Putamen",
+   "ko": "조가비핵",
+   "ko_old": "피각",
+   "display": "Putamen_조가비핵(피각)"
+  },
+  "side": "whole",
+  "function": "바닥핵의 일부. 운동 조절",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Putamen_조가비핵(피각)/Putamen_조가비핵(피각)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Putamen_조가비핵(피각)/Putamen_조가비핵(피각)_lateral.png",
+   "superior": "04_뇌와척수/2D/Putamen_조가비핵(피각)/Putamen_조가비핵(피각)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Putamen_조가비핵(피각)/Putamen_조가비핵(피각).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1776, FJ1823)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "globus_pallidus",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Globus pallidus",
+   "ko": "창백핵",
+   "ko_old": "담창구",
+   "display": "Globus pallidus_창백핵(담창구)"
+  },
+  "side": "whole",
+  "function": "바닥핵의 주요 출력부. 운동 조절",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Globus pallidus_창백핵(담창구)/Globus pallidus_창백핵(담창구)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Globus pallidus_창백핵(담창구)/Globus pallidus_창백핵(담창구)_lateral.png",
+   "superior": "04_뇌와척수/2D/Globus pallidus_창백핵(담창구)/Globus pallidus_창백핵(담창구)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Globus pallidus_창백핵(담창구)/Globus pallidus_창백핵(담창구).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1757, FJ1805)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "corpus_callosum",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Corpus callosum",
+   "ko": "뇌들보",
+   "ko_old": "뇌량",
+   "display": "Corpus callosum_뇌들보(뇌량)"
+  },
+  "side": "whole",
+  "function": "좌우 대뇌반구를 잇는 가장 큰 맞교차섬유",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Corpus callosum_뇌들보(뇌량)/Corpus callosum_뇌들보(뇌량)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Corpus callosum_뇌들보(뇌량)/Corpus callosum_뇌들보(뇌량)_lateral.png",
+   "superior": "04_뇌와척수/2D/Corpus callosum_뇌들보(뇌량)/Corpus callosum_뇌들보(뇌량)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Corpus callosum_뇌들보(뇌량)/Corpus callosum_뇌들보(뇌량).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1742)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "fornix",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Fornix",
+   "ko": "뇌활",
+   "ko_old": "뇌궁",
+   "display": "Fornix_뇌활(뇌궁)"
+  },
+  "side": "whole",
+  "function": "해마에서 유두체 등으로 가는 섬유다발",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Fornix_뇌활(뇌궁)/Fornix_뇌활(뇌궁)_anterior.png",
+   "lateral": "04_뇌와척수/2D/Fornix_뇌활(뇌궁)/Fornix_뇌활(뇌궁)_lateral.png",
+   "superior": "04_뇌와척수/2D/Fornix_뇌활(뇌궁)/Fornix_뇌활(뇌궁)_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Fornix_뇌활(뇌궁)/Fornix_뇌활(뇌궁).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1756, FJ1804)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ventricles_of_brain",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Ventricles of brain",
+   "ko": "뇌실",
+   "ko_old": "뇌실",
+   "display": "Ventricles of brain_뇌실"
+  },
+  "side": "whole",
+  "function": "뇌척수액이 만들어지고 흐르는 공간. 가쪽뇌실, 셋째뇌실, 넷째뇌실",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Ventricles of brain_뇌실/Ventricles of brain_뇌실_anterior.png",
+   "lateral": "04_뇌와척수/2D/Ventricles of brain_뇌실/Ventricles of brain_뇌실_lateral.png",
+   "superior": "04_뇌와척수/2D/Ventricles of brain_뇌실/Ventricles of brain_뇌실_superior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Ventricles of brain_뇌실/Ventricles of brain_뇌실.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1730, FJ1731, FJ1738, FJ1752, FJ1767, FJ1814)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pituitary_gland",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Pituitary gland",
+   "ko": "뇌하수체",
+   "ko_old": "뇌하수체",
+   "display": "Pituitary gland_뇌하수체"
+  },
+  "side": "whole",
+  "function": "성장, 갑상샘, 부신, 생식샘 등을 조절하는 호르몬 분비",
+  "images_2d": {
+   "anterior": "04_뇌와척수/2D/Pituitary gland_뇌하수체/Pituitary gland_뇌하수체_anterior.png",
+   "lateral": "04_뇌와척수/2D/Pituitary gland_뇌하수체/Pituitary gland_뇌하수체_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Pituitary gland_뇌하수체/Pituitary gland_뇌하수체.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1796)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "pineal_gland",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Pineal gland",
+   "ko": "솔방울샘",
+   "ko_old": "송과체",
+   "display": "Pineal gland_솔방울샘(송과체)"
+  },
+  "side": "whole",
+  "function": "멜라토닌을 분비해 하루 주기 조절에 관여",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Pineal gland_솔방울샘(송과체)/Pineal gland_솔방울샘(송과체)_lateral.png",
+   "posterior": "04_뇌와척수/2D/Pineal gland_솔방울샘(송과체)/Pineal gland_솔방울샘(송과체)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Pineal gland_솔방울샘(송과체)/Pineal gland_솔방울샘(송과체).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1795)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "spinal_cord_and_cauda_equina",
+  "category": "structure",
+  "region": "04_뇌와척수",
+  "name": {
+   "en": "Spinal cord and cauda equina",
+   "ko": "척수와 말총",
+   "ko_old": "척수와 마미",
+   "display": "Spinal cord and cauda equina_척수와 말총(척수와 마미)"
+  },
+  "side": "whole",
+  "function": "뇌와 몸을 잇는 신경 통로이자 반사 중추. 성인의 척수는 보통 L1–L2 높이에서 끝나고 아래로 말총이 이어짐",
+  "images_2d": {
+   "lateral": "04_뇌와척수/2D/Spinal cord and cauda equina_척수와 말총(척수와 마미)/Spinal cord and cauda equina_척수와 말총(척수와 마미)_schematic_lateral.png",
+   "posterior": "04_뇌와척수/2D/Spinal cord and cauda equina_척수와 말총(척수와 마미)/Spinal cord and cauda equina_척수와 말총(척수와 마미)_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "04_뇌와척수/3D/Spinal cord and cauda equina_척수와 말총(척수와 마미)/Spinal cord and cauda equina_척수와 말총(척수와 마미)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없는 신경이라 뼈·근육·동맥 위치를 기준으로 그린 모식 경로임. 굵기와 가지의 위치는 실제와 다를 수 있으며, 뼈와 함께 있는 그림에서는 더 굵게 그림",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (10개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]

@@ -1,0 +1,1076 @@
+[
+ {
+  "id": "costal_cartilages",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Costal cartilages",
+   "ko": "갈비연골",
+   "ko_old": "늑연골",
+   "display": "Costal cartilages_갈비연골(늑연골)"
+  },
+  "side": "whole",
+  "function": "갈비뼈를 복장뼈에 이어 가슴우리의 탄력을 유지",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Costal cartilages_갈비연골(늑연골)/Costal cartilages_갈비연골(늑연골)_anterior.png",
+   "lateral": "08_연골과인대/2D/Costal cartilages_갈비연골(늑연골)/Costal cartilages_갈비연골(늑연골)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Costal cartilages_갈비연골(늑연골)/Costal cartilages_갈비연골(늑연골)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Costal cartilages_갈비연골(늑연골)/Costal cartilages_갈비연골(늑연골).glb"
+  },
+  "image_type": "source_model",
+  "note": "원본에는 제1–7갈비연골만 있음",
+  "source": "BodyParts3D 4.0 (14개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "thyroid_cartilage",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Thyroid cartilage",
+   "ko": "방패연골",
+   "ko_old": "갑상연골",
+   "display": "Thyroid cartilage_방패연골(갑상연골)"
+  },
+  "side": "whole",
+  "function": "후두에서 가장 큰 연골. 앞쪽 돌출부가 후두융기",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Thyroid cartilage_방패연골(갑상연골)/Thyroid cartilage_방패연골(갑상연골)_anterior.png",
+   "lateral": "08_연골과인대/2D/Thyroid cartilage_방패연골(갑상연골)/Thyroid cartilage_방패연골(갑상연골)_lateral.png",
+   "posterior": "08_연골과인대/2D/Thyroid cartilage_방패연골(갑상연골)/Thyroid cartilage_방패연골(갑상연골)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Thyroid cartilage_방패연골(갑상연골)/Thyroid cartilage_방패연골(갑상연골).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2808)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "cricoid_cartilage",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Cricoid cartilage",
+   "ko": "반지연골",
+   "ko_old": "윤상연골",
+   "display": "Cricoid cartilage_반지연골(윤상연골)"
+  },
+  "side": "whole",
+  "function": "기도를 완전한 고리로 둘러싸는 연골",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Cricoid cartilage_반지연골(윤상연골)/Cricoid cartilage_반지연골(윤상연골)_anterior.png",
+   "lateral": "08_연골과인대/2D/Cricoid cartilage_반지연골(윤상연골)/Cricoid cartilage_반지연골(윤상연골)_lateral.png",
+   "posterior": "08_연골과인대/2D/Cricoid cartilage_반지연골(윤상연골)/Cricoid cartilage_반지연골(윤상연골)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Cricoid cartilage_반지연골(윤상연골)/Cricoid cartilage_반지연골(윤상연골).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2440, FJ2769)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "arytenoid_cartilage",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Arytenoid cartilage",
+   "ko": "모뿔연골",
+   "ko_old": "피열연골",
+   "display": "Arytenoid cartilage_모뿔연골(피열연골)"
+  },
+  "side": "right",
+  "function": "성대주름을 벌리고 모으는 데 관여",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Arytenoid cartilage_모뿔연골(피열연골)/Arytenoid cartilage_모뿔연골(피열연골)_right_lateral.png",
+   "posterior": "08_연골과인대/2D/Arytenoid cartilage_모뿔연골(피열연골)/Arytenoid cartilage_모뿔연골(피열연골)_right_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Arytenoid cartilage_모뿔연골(피열연골)/Arytenoid cartilage_모뿔연골(피열연골)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2792)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "epiglottis",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Epiglottis",
+   "ko": "후두덮개",
+   "ko_old": "후두개",
+   "display": "Epiglottis_후두덮개(후두개)"
+  },
+  "side": "whole",
+  "function": "삼킬 때 후두 입구를 덮음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Epiglottis_후두덮개(후두개)/Epiglottis_후두덮개(후두개)_anterior.png",
+   "lateral": "08_연골과인대/2D/Epiglottis_후두덮개(후두개)/Epiglottis_후두덮개(후두개)_lateral.png",
+   "posterior": "08_연골과인대/2D/Epiglottis_후두덮개(후두개)/Epiglottis_후두덮개(후두개)_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Epiglottis_후두덮개(후두개)/Epiglottis_후두덮개(후두개).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2770)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "nasal_cartilages",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Nasal cartilages",
+   "ko": "코연골",
+   "ko_old": "비연골",
+   "display": "Nasal cartilages_코연골(비연골)"
+  },
+  "side": "whole",
+  "function": "바깥코 모양과 콧구멍 유지",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Nasal cartilages_코연골(비연골)/Nasal cartilages_코연골(비연골)_anterior.png",
+   "lateral": "08_연골과인대/2D/Nasal cartilages_코연골(비연골)/Nasal cartilages_코연골(비연골)_lateral.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Nasal cartilages_코연골(비연골)/Nasal cartilages_코연골(비연골).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ2554, FJ2555, FJ2556, FJ2557, FJ2558)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "intervertebral_disks",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Intervertebral disks",
+   "ko": "척추사이원반",
+   "ko_old": "추간판",
+   "display": "Intervertebral disks_척추사이원반(추간판)"
+  },
+  "side": "whole",
+  "function": "척추뼈 사이의 충격 흡수와 움직임. 섬유테와 속질핵으로 구성",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Intervertebral disks_척추사이원반(추간판)/Intervertebral disks_척추사이원반(추간판)_anterior.png",
+   "lateral": "08_연골과인대/2D/Intervertebral disks_척추사이원반(추간판)/Intervertebral disks_척추사이원반(추간판)_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Intervertebral disks_척추사이원반(추간판)/Intervertebral disks_척추사이원반(추간판)_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Intervertebral disks_척추사이원반(추간판)/Intervertebral disks_척추사이원반(추간판).glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (23개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "interosseous_membrane_of_forearm",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Interosseous membrane of forearm",
+   "ko": "아래팔뼈사이막",
+   "ko_old": "전완골간막",
+   "display": "Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)"
+  },
+  "side": "right",
+  "function": "노뼈와 자뼈를 잇고 힘을 전달하며 깊은근육이 붙음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)_right_anterior.png",
+   "posterior": "08_연골과인대/2D/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)/Interosseous membrane of forearm_아래팔뼈사이막(전완골간막)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1476)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "interosseous_membrane_of_leg",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Interosseous membrane of leg",
+   "ko": "종아리뼈사이막",
+   "ko_old": "하퇴골간막",
+   "display": "Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)"
+  },
+  "side": "right",
+  "function": "정강뼈와 종아리뼈를 잇고 앞칸과 뒤칸을 나눔",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)_right_anterior.png",
+   "posterior": "08_연골과인대/2D/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)/Interosseous membrane of leg_종아리뼈사이막(하퇴골간막)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1392)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "flexor_retinaculum_of_wrist",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Flexor retinaculum of wrist",
+   "ko": "손목굽힘근지지띠",
+   "ko_old": "수근굴근지대",
+   "display": "Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)"
+  },
+  "side": "right",
+  "function": "손목굴의 지붕. 아래로 정중신경과 굽힘근 힘줄이 지나감",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)_right_anterior.png",
+   "posterior": "08_연골과인대/2D/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)_right_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)/Flexor retinaculum of wrist_손목굽힘근지지띠(수근굴근지대)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1471)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "long_plantar_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Long plantar ligament",
+   "ko": "긴발바닥인대",
+   "ko_old": "장족저인대",
+   "display": "Long plantar ligament_긴발바닥인대(장족저인대)"
+  },
+  "side": "right",
+  "function": "가쪽세로발바닥활 지지",
+  "images_2d": {
+   "inferior": "08_연골과인대/2D/Long plantar ligament_긴발바닥인대(장족저인대)/Long plantar ligament_긴발바닥인대(장족저인대)_right_inferior.png",
+   "lateral": "08_연골과인대/2D/Long plantar ligament_긴발바닥인대(장족저인대)/Long plantar ligament_긴발바닥인대(장족저인대)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "08_연골과인대/2D/Long plantar ligament_긴발바닥인대(장족저인대)/Long plantar ligament_긴발바닥인대(장족저인대)_right_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Long plantar ligament_긴발바닥인대(장족저인대)/Long plantar ligament_긴발바닥인대(장족저인대)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 4.0 (FJ1424)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "inguinal_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Inguinal ligament",
+   "ko": "샅고랑인대",
+   "ko_old": "서혜인대",
+   "display": "Inguinal ligament_샅고랑인대(서혜인대)"
+  },
+  "side": "right",
+  "function": "위앞엉덩뼈가시와 두덩뼈결절을 잇는 인대. 아래로 넙다리 혈관과 신경이 지나감",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Inguinal ligament_샅고랑인대(서혜인대)/Inguinal ligament_샅고랑인대(서혜인대)_right_anterior.png",
+   "lateral": "08_연골과인대/2D/Inguinal ligament_샅고랑인대(서혜인대)/Inguinal ligament_샅고랑인대(서혜인대)_right_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Inguinal ligament_샅고랑인대(서혜인대)/Inguinal ligament_샅고랑인대(서혜인대)_right_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Inguinal ligament_샅고랑인대(서혜인대)/Inguinal ligament_샅고랑인대(서혜인대)_right.glb"
+  },
+  "image_type": "source_model",
+  "note": "",
+  "source": "BodyParts3D 3.0 (FMA21964)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "anterior_cruciate_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Anterior cruciate ligament",
+   "ko": "앞십자인대",
+   "ko_old": "전방십자인대",
+   "display": "Anterior cruciate ligament_앞십자인대(전방십자인대)"
+  },
+  "side": "right",
+  "function": "정강뼈가 앞으로 밀리는 것과 지나친 안쪽돌림을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Anterior cruciate ligament_앞십자인대(전방십자인대)/Anterior cruciate ligament_앞십자인대(전방십자인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Anterior cruciate ligament_앞십자인대(전방십자인대)/Anterior cruciate ligament_앞십자인대(전방십자인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Anterior cruciate ligament_앞십자인대(전방십자인대)/Anterior cruciate ligament_앞십자인대(전방십자인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Anterior cruciate ligament_앞십자인대(전방십자인대)/Anterior cruciate ligament_앞십자인대(전방십자인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "posterior_cruciate_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Posterior cruciate ligament",
+   "ko": "뒤십자인대",
+   "ko_old": "후방십자인대",
+   "display": "Posterior cruciate ligament_뒤십자인대(후방십자인대)"
+  },
+  "side": "right",
+  "function": "정강뼈가 뒤로 밀리는 것을 막음",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Posterior cruciate ligament_뒤십자인대(후방십자인대)/Posterior cruciate ligament_뒤십자인대(후방십자인대)_right_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Posterior cruciate ligament_뒤십자인대(후방십자인대)/Posterior cruciate ligament_뒤십자인대(후방십자인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Posterior cruciate ligament_뒤십자인대(후방십자인대)/Posterior cruciate ligament_뒤십자인대(후방십자인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Posterior cruciate ligament_뒤십자인대(후방십자인대)/Posterior cruciate ligament_뒤십자인대(후방십자인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "medial_collateral_ligament_of_knee",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Medial collateral ligament of knee",
+   "ko": "무릎 안쪽곁인대",
+   "ko_old": "슬관절 내측측부인대",
+   "display": "Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)"
+  },
+  "side": "right",
+  "function": "무릎이 안쪽으로 꺾이는 것(가쪽 벌어짐 힘)을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic_anterior.png",
+   "medial": "08_연골과인대/2D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "08_연골과인대/2D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)/Medial collateral ligament of knee_무릎 안쪽곁인대(슬관절 내측측부인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lateral_collateral_ligament_of_knee",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Lateral collateral ligament of knee",
+   "ko": "무릎 가쪽곁인대",
+   "ko_old": "슬관절 외측측부인대",
+   "display": "Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)"
+  },
+  "side": "right",
+  "function": "무릎이 가쪽으로 꺾이는 것(안쪽 벌어짐 힘)을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)/Lateral collateral ligament of knee_무릎 가쪽곁인대(슬관절 외측측부인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "patellar_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Patellar ligament",
+   "ko": "무릎인대",
+   "ko_old": "슬개인대",
+   "display": "Patellar ligament_무릎인대(슬개인대)"
+  },
+  "side": "right",
+  "function": "넙다리네갈래근의 힘을 정강뼈거친면에 전달",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Patellar ligament_무릎인대(슬개인대)/Patellar ligament_무릎인대(슬개인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Patellar ligament_무릎인대(슬개인대)/Patellar ligament_무릎인대(슬개인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Patellar ligament_무릎인대(슬개인대)/Patellar ligament_무릎인대(슬개인대)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Patellar ligament_무릎인대(슬개인대)/Patellar ligament_무릎인대(슬개인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "medial_meniscus",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Medial meniscus",
+   "ko": "안쪽반달",
+   "ko_old": "내측반월판",
+   "display": "Medial meniscus_안쪽반달(내측반월판)"
+  },
+  "side": "right",
+  "function": "정강뼈 안쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. C자 모양",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Medial meniscus_안쪽반달(내측반월판)/Medial meniscus_안쪽반달(내측반월판)_right_schematic_anterior.png",
+   "medial": "08_연골과인대/2D/Medial meniscus_안쪽반달(내측반월판)/Medial meniscus_안쪽반달(내측반월판)_right_schematic_medial.png",
+   "superior": "08_연골과인대/2D/Medial meniscus_안쪽반달(내측반월판)/Medial meniscus_안쪽반달(내측반월판)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "08_연골과인대/2D/Medial meniscus_안쪽반달(내측반월판)/Medial meniscus_안쪽반달(내측반월판)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Medial meniscus_안쪽반달(내측반월판)/Medial meniscus_안쪽반달(내측반월판)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "lateral_meniscus",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Lateral meniscus",
+   "ko": "가쪽반달",
+   "ko_old": "외측반월판",
+   "display": "Lateral meniscus_가쪽반달(외측반월판)"
+  },
+  "side": "right",
+  "function": "정강뼈 가쪽관절융기 위에서 충격을 나누고 관절을 안정시킴. O자에 가까운 모양",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Lateral meniscus_가쪽반달(외측반월판)/Lateral meniscus_가쪽반달(외측반월판)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Lateral meniscus_가쪽반달(외측반월판)/Lateral meniscus_가쪽반달(외측반월판)_right_schematic_lateral.png",
+   "superior": "08_연골과인대/2D/Lateral meniscus_가쪽반달(외측반월판)/Lateral meniscus_가쪽반달(외측반월판)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Lateral meniscus_가쪽반달(외측반월판)/Lateral meniscus_가쪽반달(외측반월판)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Lateral meniscus_가쪽반달(외측반월판)/Lateral meniscus_가쪽반달(외측반월판)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "anterior_talofibular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Anterior talofibular ligament",
+   "ko": "앞목말종아리인대",
+   "ko_old": "전거비인대",
+   "display": "Anterior talofibular ligament_앞목말종아리인대(전거비인대)"
+  },
+  "side": "right",
+  "function": "목말뼈가 앞으로 밀리는 것과 안쪽번짐을 막음. 발목을 삘 때 가장 잘 다침",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Anterior talofibular ligament_앞목말종아리인대(전거비인대)/Anterior talofibular ligament_앞목말종아리인대(전거비인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Anterior talofibular ligament_앞목말종아리인대(전거비인대)/Anterior talofibular ligament_앞목말종아리인대(전거비인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Anterior talofibular ligament_앞목말종아리인대(전거비인대)/Anterior talofibular ligament_앞목말종아리인대(전거비인대)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Anterior talofibular ligament_앞목말종아리인대(전거비인대)/Anterior talofibular ligament_앞목말종아리인대(전거비인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "posterior_talofibular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Posterior talofibular ligament",
+   "ko": "뒤목말종아리인대",
+   "ko_old": "후거비인대",
+   "display": "Posterior talofibular ligament_뒤목말종아리인대(후거비인대)"
+  },
+  "side": "right",
+  "function": "목말뼈가 뒤로 밀리는 것을 막음",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)_right_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)/Posterior talofibular ligament_뒤목말종아리인대(후거비인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "calcaneofibular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Calcaneofibular ligament",
+   "ko": "발꿈치종아리인대",
+   "ko_old": "종비인대",
+   "display": "Calcaneofibular ligament_발꿈치종아리인대(종비인대)"
+  },
+  "side": "right",
+  "function": "발목의 안쪽번짐을 막음",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Calcaneofibular ligament_발꿈치종아리인대(종비인대)/Calcaneofibular ligament_발꿈치종아리인대(종비인대)_right_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Calcaneofibular ligament_발꿈치종아리인대(종비인대)/Calcaneofibular ligament_발꿈치종아리인대(종비인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Calcaneofibular ligament_발꿈치종아리인대(종비인대)/Calcaneofibular ligament_발꿈치종아리인대(종비인대)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Calcaneofibular ligament_발꿈치종아리인대(종비인대)/Calcaneofibular ligament_발꿈치종아리인대(종비인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "deltoid_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Deltoid ligament",
+   "ko": "세모인대",
+   "ko_old": "삼각인대",
+   "display": "Deltoid ligament_세모인대(삼각인대)"
+  },
+  "side": "right",
+  "function": "발목 안쪽을 받치고 가쪽번짐을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Deltoid ligament_세모인대(삼각인대)/Deltoid ligament_세모인대(삼각인대)_right_schematic_anterior.png",
+   "medial": "08_연골과인대/2D/Deltoid ligament_세모인대(삼각인대)/Deltoid ligament_세모인대(삼각인대)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "08_연골과인대/2D/Deltoid ligament_세모인대(삼각인대)/Deltoid ligament_세모인대(삼각인대)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Deltoid ligament_세모인대(삼각인대)/Deltoid ligament_세모인대(삼각인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "coracoacromial_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Coracoacromial ligament",
+   "ko": "부리봉우리인대",
+   "ko_old": "오훼견봉인대",
+   "display": "Coracoacromial ligament_부리봉우리인대(오훼견봉인대)"
+  },
+  "side": "right",
+  "function": "위팔뼈머리 위를 덮는 지붕을 이룸",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)_right_schematic_anterior.png",
+   "superior": "08_연골과인대/2D/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)/Coracoacromial ligament_부리봉우리인대(오훼견봉인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "acromioclavicular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Acromioclavicular ligament",
+   "ko": "봉우리빗장인대",
+   "ko_old": "견봉쇄골인대",
+   "display": "Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)"
+  },
+  "side": "right",
+  "function": "봉우리빗장관절의 앞뒤 흔들림을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)_right_schematic_anterior.png",
+   "superior": "08_연골과인대/2D/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)/Acromioclavicular ligament_봉우리빗장인대(견봉쇄골인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "coracoclavicular_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Coracoclavicular ligament",
+   "ko": "부리빗장인대",
+   "ko_old": "오훼쇄골인대",
+   "display": "Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)"
+  },
+  "side": "right",
+  "function": "빗장뼈가 위로 들리는 것을 막음. 마름모인대와 원뿔인대로 이루어짐",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)_right_schematic_anterior.png",
+   "posterior": "08_연골과인대/2D/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)/Coracoclavicular ligament_부리빗장인대(오훼쇄골인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (2개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "ulnar_collateral_ligament_of_elbow",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Ulnar collateral ligament of elbow",
+   "ko": "팔꿉 안쪽곁인대",
+   "ko_old": "주관절 내측측부인대",
+   "display": "Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)"
+  },
+  "side": "right",
+  "function": "팔꿉이 벌어지는 힘(밖굽이 힘)을 버팀",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)_right_schematic_anterior.png",
+   "medial": "08_연골과인대/2D/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)_right_schematic_medial.png"
+  },
+  "images_2d_with_bones": {
+   "medial": "08_연골과인대/2D/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)_right_schematic_medial_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)/Ulnar collateral ligament of elbow_팔꿉 안쪽곁인대(주관절 내측측부인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "radial_collateral_ligament_of_elbow",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Radial collateral ligament of elbow",
+   "ko": "팔꿉 가쪽곁인대",
+   "ko_old": "주관절 외측측부인대",
+   "display": "Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)"
+  },
+  "side": "right",
+  "function": "팔꿉이 모이는 힘(안굽이 힘)을 버팀",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)_right_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)/Radial collateral ligament of elbow_팔꿉 가쪽곁인대(주관절 외측측부인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "annular_ligament_of_radius",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Annular ligament of radius",
+   "ko": "노뼈머리띠인대",
+   "ko_old": "요골윤상인대",
+   "display": "Annular ligament of radius_노뼈머리띠인대(요골윤상인대)"
+  },
+  "side": "right",
+  "function": "노뼈머리를 감싸 엎침과 뒤침 때 제자리에 잡아 둠",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)_right_schematic_lateral.png",
+   "superior": "08_연골과인대/2D/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)_right_schematic_superior.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)/Annular ligament of radius_노뼈머리띠인대(요골윤상인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "iliofemoral_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Iliofemoral ligament",
+   "ko": "엉덩넙다리인대",
+   "ko_old": "장골대퇴인대",
+   "display": "Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)"
+  },
+  "side": "right",
+  "function": "엉덩관절의 지나친 폄을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)_right_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)_right_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)_right_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)/Iliofemoral ligament_엉덩넙다리인대(장골대퇴인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "sacrotuberous_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Sacrotuberous ligament",
+   "ko": "엉치결절인대",
+   "ko_old": "천골결절인대",
+   "display": "Sacrotuberous ligament_엉치결절인대(천골결절인대)"
+  },
+  "side": "right",
+  "function": "엉치뼈 아래쪽이 뒤로 들리는 것을 막고 작은궁둥구멍을 이룸",
+  "images_2d": {
+   "medial": "08_연골과인대/2D/Sacrotuberous ligament_엉치결절인대(천골결절인대)/Sacrotuberous ligament_엉치결절인대(천골결절인대)_right_schematic_medial.png",
+   "posterior": "08_연골과인대/2D/Sacrotuberous ligament_엉치결절인대(천골결절인대)/Sacrotuberous ligament_엉치결절인대(천골결절인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Sacrotuberous ligament_엉치결절인대(천골결절인대)/Sacrotuberous ligament_엉치결절인대(천골결절인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Sacrotuberous ligament_엉치결절인대(천골결절인대)/Sacrotuberous ligament_엉치결절인대(천골결절인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "sacrospinous_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Sacrospinous ligament",
+   "ko": "엉치가시인대",
+   "ko_old": "천골극인대",
+   "display": "Sacrospinous ligament_엉치가시인대(천골극인대)"
+  },
+  "side": "right",
+  "function": "큰궁둥구멍과 작은궁둥구멍을 나눔",
+  "images_2d": {
+   "medial": "08_연골과인대/2D/Sacrospinous ligament_엉치가시인대(천골극인대)/Sacrospinous ligament_엉치가시인대(천골극인대)_right_schematic_medial.png",
+   "posterior": "08_연골과인대/2D/Sacrospinous ligament_엉치가시인대(천골극인대)/Sacrospinous ligament_엉치가시인대(천골극인대)_right_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Sacrospinous ligament_엉치가시인대(천골극인대)/Sacrospinous ligament_엉치가시인대(천골극인대)_right_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Sacrospinous ligament_엉치가시인대(천골극인대)/Sacrospinous ligament_엉치가시인대(천골극인대)_right_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "anterior_longitudinal_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Anterior longitudinal ligament",
+   "ko": "앞세로인대",
+   "ko_old": "전종인대",
+   "display": "Anterior longitudinal ligament_앞세로인대(전종인대)"
+  },
+  "side": "whole",
+  "function": "척주의 지나친 폄을 막음",
+  "images_2d": {
+   "anterior": "08_연골과인대/2D/Anterior longitudinal ligament_앞세로인대(전종인대)/Anterior longitudinal ligament_앞세로인대(전종인대)_schematic_anterior.png",
+   "lateral": "08_연골과인대/2D/Anterior longitudinal ligament_앞세로인대(전종인대)/Anterior longitudinal ligament_앞세로인대(전종인대)_schematic_lateral.png"
+  },
+  "images_2d_with_bones": {
+   "anterior": "08_연골과인대/2D/Anterior longitudinal ligament_앞세로인대(전종인대)/Anterior longitudinal ligament_앞세로인대(전종인대)_schematic_anterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Anterior longitudinal ligament_앞세로인대(전종인대)/Anterior longitudinal ligament_앞세로인대(전종인대)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "posterior_longitudinal_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Posterior longitudinal ligament",
+   "ko": "뒤세로인대",
+   "ko_old": "후종인대",
+   "display": "Posterior longitudinal ligament_뒤세로인대(후종인대)"
+  },
+  "side": "whole",
+  "function": "척주의 지나친 굽힘과 척추사이원반이 뒤로 밀리는 것을 막음",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Posterior longitudinal ligament_뒤세로인대(후종인대)/Posterior longitudinal ligament_뒤세로인대(후종인대)_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Posterior longitudinal ligament_뒤세로인대(후종인대)/Posterior longitudinal ligament_뒤세로인대(후종인대)_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {},
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Posterior longitudinal ligament_뒤세로인대(후종인대)/Posterior longitudinal ligament_뒤세로인대(후종인대)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "supraspinous_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Supraspinous ligament",
+   "ko": "가시끝인대",
+   "ko_old": "극상인대",
+   "display": "Supraspinous ligament_가시끝인대(극상인대)"
+  },
+  "side": "whole",
+  "function": "가시돌기 끝을 이어 척주의 지나친 굽힘을 막음",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Supraspinous ligament_가시끝인대(극상인대)/Supraspinous ligament_가시끝인대(극상인대)_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Supraspinous ligament_가시끝인대(극상인대)/Supraspinous ligament_가시끝인대(극상인대)_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "posterior": "08_연골과인대/2D/Supraspinous ligament_가시끝인대(극상인대)/Supraspinous ligament_가시끝인대(극상인대)_schematic_posterior_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Supraspinous ligament_가시끝인대(극상인대)/Supraspinous ligament_가시끝인대(극상인대)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ },
+ {
+  "id": "nuchal_ligament",
+  "category": "structure",
+  "region": "08_연골과인대",
+  "name": {
+   "en": "Nuchal ligament",
+   "ko": "목덜미인대",
+   "ko_old": "항인대",
+   "display": "Nuchal ligament_목덜미인대(항인대)"
+  },
+  "side": "whole",
+  "function": "머리를 뒤에서 받치고 목 근육이 붙는 자리가 됨",
+  "images_2d": {
+   "lateral": "08_연골과인대/2D/Nuchal ligament_목덜미인대(항인대)/Nuchal ligament_목덜미인대(항인대)_schematic_lateral.png",
+   "posterior": "08_연골과인대/2D/Nuchal ligament_목덜미인대(항인대)/Nuchal ligament_목덜미인대(항인대)_schematic_posterior.png"
+  },
+  "images_2d_with_bones": {
+   "lateral": "08_연골과인대/2D/Nuchal ligament_목덜미인대(항인대)/Nuchal ligament_목덜미인대(항인대)_schematic_lateral_with-bones.png"
+  },
+  "model_3d": {
+   "glb": "08_연골과인대/3D/Nuchal ligament_목덜미인대(항인대)/Nuchal ligament_목덜미인대(항인대)_schematic.glb"
+  },
+  "image_type": "schematic",
+  "note": "원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음",
+  "source": "BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일)",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "checked_against": [],
+  "expert_reviewed": false
+ }
+]
