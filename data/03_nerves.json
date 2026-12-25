@@ -25,7 +25,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "lateral": "03_신경/2D/01_뇌신경/Accessory nerve_더부신경(부신경)/Accessory nerve_더부신경(부신경)_right_schematic_lateral.png",
@@ -158,7 +158,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Facial nerve_얼굴신경(안면신경)/Facial nerve_얼굴신경(안면신경)_right_schematic_anterior.png",
@@ -201,7 +201,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)/Nerve to mylohyoid_턱목뿔근신경(악설골근신경)_right_schematic_anterior.png",
@@ -243,7 +243,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)/C1 fibres via hypoglossal nerve_혀밑신경을 따라가는 첫째목신경 섬유(설하신경 경유 제1경신경 섬유)_right_schematic_anterior.png",
@@ -289,7 +289,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/Ansa cervicalis_목신경고리(경신경고리)/Ansa cervicalis_목신경고리(경신경고리)_right_schematic_anterior.png",
@@ -363,7 +363,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)/Anterior rami of cervical nerves_목신경 앞가지(경신경 전지)_right_schematic_anterior.png",
@@ -413,7 +413,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "lateral": "03_신경/2D/05_목/Suboccipital nerve_뒤통수밑신경(후두하신경)/Suboccipital nerve_뒤통수밑신경(후두하신경)_right_schematic_lateral.png",
@@ -535,7 +535,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "03_몸통",
   "images_2d": {
    "lateral": "03_신경/2D/03_몸통/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)/Posterior rami of spinal nerves_척수신경 뒤가지(척수신경 후지)_right_schematic_lateral.png",
@@ -583,7 +583,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Hypoglossal nerve_혀밑신경(설하신경)/Hypoglossal nerve_혀밑신경(설하신경)_right_schematic_anterior.png",
@@ -639,7 +639,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Oculomotor nerve_눈돌림신경(동안신경)/Oculomotor nerve_눈돌림신경(동안신경)_right_anterior.png",
@@ -679,7 +679,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "lateral": "03_신경/2D/01_뇌신경/Abducens nerve_갓돌림신경(외전신경)/Abducens nerve_갓돌림신경(외전신경)_right_schematic_lateral.png",
@@ -719,7 +719,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Trochlear nerve_도르래신경(활차신경)/Trochlear nerve_도르래신경(활차신경)_right_anterior.png",
@@ -764,7 +764,7 @@
   ],
   "note": "C5만 적는 교재도 있음",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "lateral": "03_신경/2D/02_팔/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)/Dorsal scapular nerve_등쪽어깨신경(견갑배신경)_right_schematic_lateral.png",
@@ -842,7 +842,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "03_몸통",
   "images_2d": {
    "anterior": "03_신경/2D/03_몸통/Intercostal nerves_갈비사이신경(늑간신경)/Intercostal nerves_갈비사이신경(늑간신경)_right_schematic_anterior.png",
@@ -902,7 +902,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "03_몸통",
   "images_2d": {
    "lateral": "03_신경/2D/03_몸통/Subcostal nerve_갈비밑신경(늑하신경)/Subcostal nerve_갈비밑신경(늑하신경)_right_schematic_lateral.png",
@@ -941,7 +941,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)/Lateral pectoral nerve_가쪽가슴근신경(외측흉근신경)_right_schematic_anterior.png",
@@ -983,7 +983,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)/Medial pectoral nerve_안쪽가슴근신경(내측흉근신경)_right_schematic_anterior.png",
@@ -1021,7 +1021,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Subclavian nerve_빗장밑근신경(쇄골하근신경)/Subclavian nerve_빗장밑근신경(쇄골하근신경)_right_schematic_anterior.png",
@@ -1059,7 +1059,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Long thoracic nerve_긴가슴신경(장흉신경)/Long thoracic nerve_긴가슴신경(장흉신경)_right_schematic_anterior.png",
@@ -1099,7 +1099,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "03_몸통",
   "images_2d": {
    "anterior": "03_신경/2D/03_몸통/Phrenic nerve_가로막신경(횡격막신경)/Phrenic nerve_가로막신경(횡격막신경)_right_schematic_anterior.png",
@@ -1144,7 +1144,7 @@
   "checked_against": [
    "https://en.wikipedia.org/wiki/Lower_subscapular_nerve"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)/Lower subscapular nerve_아래어깨밑신경(하견갑하신경)_right_schematic_anterior.png",
@@ -1193,7 +1193,7 @@
    "https://en.wikipedia.org/wiki/Musculocutaneous_nerve",
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Musculocutaneous nerve_근육피부신경(근피신경)/Musculocutaneous nerve_근육피부신경(근피신경)_right_schematic_anterior.png",
@@ -1232,7 +1232,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Thoracodorsal nerve_가슴등신경(흉배신경)/Thoracodorsal nerve_가슴등신경(흉배신경)_right_schematic_anterior.png",
@@ -1286,7 +1286,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Radial nerve_노신경(요골신경)/Radial nerve_노신경(요골신경)_right_schematic_anterior.png",
@@ -1330,7 +1330,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)/Deep branch of radial nerve_노신경 깊은가지(요골신경 심지)_right_schematic_anterior.png",
@@ -1393,7 +1393,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "lateral": "03_신경/2D/02_팔/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)/Posterior interosseous nerve_뒤뼈사이신경(후골간신경)_right_schematic_lateral.png",
@@ -1462,7 +1462,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Median nerve_정중신경/Median nerve_정중신경_right_schematic_anterior.png",
@@ -1509,7 +1509,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Anterior interosseous nerve_앞뼈사이신경(전골간신경)/Anterior interosseous nerve_앞뼈사이신경(전골간신경)_right_schematic_anterior.png",
@@ -1588,7 +1588,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Ulnar nerve_자신경(척골신경)/Ulnar nerve_자신경(척골신경)_right_schematic_anterior.png",
@@ -1636,7 +1636,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)/Anterior rami of lumbar nerves_허리신경 앞가지(요신경 전지)_right_schematic_anterior.png",
@@ -1674,7 +1674,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)/Anterior rami of T12–L4_T12–L4 앞가지(T12–L4 전지)_right_schematic_anterior.png",
@@ -1740,7 +1740,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Femoral nerve_넙다리신경(대퇴신경)/Femoral nerve_넙다리신경(대퇴신경)_right_schematic_anterior.png",
@@ -1795,7 +1795,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Obturator nerve_폐쇄신경/Obturator nerve_폐쇄신경_right_schematic_anterior.png",
@@ -1838,7 +1838,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)/Iliohypogastric nerve_엉덩아랫배신경(장골하복신경)_right_schematic_anterior.png",
@@ -1881,7 +1881,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)/Ilioinguinal nerve_엉덩샅굴신경(장골서혜신경)_right_schematic_anterior.png",
@@ -1920,7 +1920,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Inferior gluteal nerve_아래볼기신경(하둔신경)/Inferior gluteal nerve_아래볼기신경(하둔신경)_right_schematic_lateral.png",
@@ -1966,7 +1966,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Superior gluteal nerve_위볼기신경(상둔신경)/Superior gluteal nerve_위볼기신경(상둔신경)_right_schematic_lateral.png",
@@ -2004,7 +2004,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Nerve to piriformis_궁둥구멍근신경(이상근신경)/Nerve to piriformis_궁둥구멍근신경(이상근신경)_right_schematic_anterior.png",
@@ -2046,7 +2046,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "medial": "03_신경/2D/04_골반과다리/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)/Nerve to obturator internus_속폐쇄근신경(내폐쇄근신경)_right_schematic_medial.png",
@@ -2088,7 +2088,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)/Nerve to quadratus femoris_넙다리네모근신경(대퇴방형근신경)_right_schematic_lateral.png",
@@ -2138,7 +2138,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "medial": "03_신경/2D/04_골반과다리/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)/Direct branches of sacral nerves S4–S5_S4–S5 엉치신경 직접가지(S4–S5 천골신경 직접지)_right_schematic_medial.png",
@@ -2208,7 +2208,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "medial": "03_신경/2D/04_골반과다리/Pudendal nerve_음부신경/Pudendal nerve_음부신경_right_schematic_medial.png",
@@ -2259,7 +2259,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)/Tibial part of sciatic nerve_궁둥신경 정강부분(좌골신경 경골부)_right_schematic_lateral.png",
@@ -2297,7 +2297,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)/Common fibular part of sciatic nerve_궁둥신경 온종아리부분(좌골신경 총비골부)_right_schematic_lateral.png",
@@ -2359,7 +2359,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "medial": "03_신경/2D/04_골반과다리/Tibial nerve_정강신경(경골신경)/Tibial nerve_정강신경(경골신경)_right_schematic_medial.png",
@@ -2420,7 +2420,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Deep fibular nerve_깊은종아리신경(심비골신경)/Deep fibular nerve_깊은종아리신경(심비골신경)_right_schematic_anterior.png",
@@ -2463,7 +2463,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Superficial fibular nerve_얕은종아리신경(천비골신경)/Superficial fibular nerve_얕은종아리신경(천비골신경)_right_schematic_anterior.png",
@@ -2516,7 +2516,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "inferior": "03_신경/2D/04_골반과다리/Medial plantar nerve_안쪽발바닥신경(내측족저신경)/Medial plantar nerve_안쪽발바닥신경(내측족저신경)_right_schematic_inferior.png",
@@ -2579,7 +2579,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "inferior": "03_신경/2D/04_골반과다리/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)/Lateral plantar nerve_가쪽발바닥신경(외측족저신경)_right_schematic_inferior.png",
@@ -2618,7 +2618,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Deep temporal nerves_깊은관자신경(심측두신경)/Deep temporal nerves_깊은관자신경(심측두신경)_right_schematic_anterior.png",
@@ -2656,7 +2656,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Masseteric nerve_깨물근신경(교근신경)/Masseteric nerve_깨물근신경(교근신경)_right_schematic_anterior.png",
@@ -2694,7 +2694,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)/Nerve to medial pterygoid_안쪽날개근신경(내측익돌근신경)_right_schematic_anterior.png",
@@ -2732,7 +2732,7 @@
   ],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)/Nerve to lateral pterygoid_가쪽날개근신경(외측익돌근신경)_right_schematic_anterior.png",
@@ -2776,7 +2776,7 @@
   "checked_against": [
    "https://en.wikipedia.org/wiki/Suprascapular_nerve"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Suprascapular nerve_어깨위신경(견갑상신경)/Suprascapular nerve_어깨위신경(견갑상신경)_right_schematic_anterior.png",
@@ -2822,7 +2822,7 @@
    "https://en.wikipedia.org/wiki/Axillary_nerve",
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "lateral": "03_신경/2D/02_팔/Axillary nerve_겨드랑신경(액와신경)/Axillary nerve_겨드랑신경(액와신경)_right_schematic_lateral.png",
@@ -2863,7 +2863,7 @@
   "checked_against": [
    "https://en.wikipedia.org/wiki/Upper_subscapular_nerve"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Upper subscapular nerve_위어깨밑신경(상견갑하신경)/Upper subscapular nerve_위어깨밑신경(상견갑하신경)_right_schematic_anterior.png",
@@ -2899,7 +2899,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Vagus nerve_미주신경/Vagus nerve_미주신경_right_schematic_anterior.png",
@@ -2933,7 +2933,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Brachial plexus_팔신경얼기(상완신경총)/Brachial plexus_팔신경얼기(상완신경총)_right_schematic_anterior.png",
@@ -2967,7 +2967,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Lumbar plexus_허리신경얼기(요신경총)/Lumbar plexus_허리신경얼기(요신경총)_right_schematic_anterior.png",
@@ -3001,7 +3001,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Sacral plexus_엉치신경얼기(천골신경총)/Sacral plexus_엉치신경얼기(천골신경총)_right_schematic_anterior.png",
@@ -3035,7 +3035,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Saphenous nerve_두렁신경(복재신경)/Saphenous nerve_두렁신경(복재신경)_right_schematic_anterior.png",
@@ -3069,7 +3069,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)/Lateral femoral cutaneous nerve_가쪽넙다리피부신경(외측대퇴피신경)_right_schematic_anterior.png",
@@ -3103,7 +3103,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Sciatic nerve_궁둥신경(좌골신경)/Sciatic nerve_궁둥신경(좌골신경)_right_schematic_lateral.png",
@@ -3137,7 +3137,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Common fibular nerve_온종아리신경(총비골신경)/Common fibular nerve_온종아리신경(총비골신경)_right_schematic_anterior.png",
@@ -3174,7 +3174,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Vestibulocochlear nerve_속귀신경(전정와우신경)/Vestibulocochlear nerve_속귀신경(전정와우신경)_right_schematic_anterior.png",
@@ -3208,7 +3208,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "00_전체",
   "images_2d": {
    "anterior": "03_신경/2D/00_전체/Nervous system overview_신경계통 전체(신경계 전체)/Nervous system overview_신경계통 전체(신경계 전체)_schematic_anterior.png",
@@ -3245,7 +3245,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "inferior": "03_신경/2D/01_뇌신경/Optic nerve_시각신경(시신경)/Optic nerve_시각신경(시신경)_inferior.png",
@@ -3278,7 +3278,7 @@
   "innervates": [],
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Ophthalmic nerve_눈신경(안신경)/Ophthalmic nerve_눈신경(안신경)_right_anterior.png",
@@ -3313,7 +3313,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Trigeminal nerve_삼차신경/Trigeminal nerve_삼차신경_right_schematic_anterior.png",
@@ -3347,7 +3347,7 @@
   "supplies": "아래눈꺼풀, 뺨, 코 옆, 윗입술, 위 치아와 잇몸, 입천장의 감각(감각신경)",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Maxillary nerve_위턱신경(상악신경)/Maxillary nerve_위턱신경(상악신경)_right_schematic_anterior.png",
@@ -3390,7 +3390,7 @@
   "supplies": "아랫입술, 턱끝, 귀 앞과 관자부위, 아래 치아, 혀 앞 2/3의 일반감각. 씹기근육 등으로 가는 운동섬유 포함",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Mandibular nerve_아래턱신경(하악신경)/Mandibular nerve_아래턱신경(하악신경)_right_schematic_anterior.png",
@@ -3432,7 +3432,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Glossopharyngeal nerve_혀인두신경(설인신경)/Glossopharyngeal nerve_혀인두신경(설인신경)_right_schematic_anterior.png",
@@ -3471,7 +3471,7 @@
   "supplies": "속가지: 성대 위쪽 후두점막의 감각. 바깥가지: 반지방패근",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Superior laryngeal nerve_위후두신경(상후두신경)/Superior laryngeal nerve_위후두신경(상후두신경)_right_schematic_anterior.png",
@@ -3534,7 +3534,7 @@
   "supplies": "성대 아래쪽 후두점막의 감각, 반지방패근을 뺀 후두근육",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)/Recurrent laryngeal nerve_되돌이후두신경(반회후두신경)_right_schematic_anterior.png",
@@ -3571,7 +3571,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "lateral": "03_신경/2D/05_목/Greater occipital nerve_큰뒤통수신경(대후두신경)/Greater occipital nerve_큰뒤통수신경(대후두신경)_right_schematic_lateral.png",
@@ -3607,7 +3607,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "lateral": "03_신경/2D/05_목/Lesser occipital nerve_작은뒤통수신경(소후두신경)/Lesser occipital nerve_작은뒤통수신경(소후두신경)_right_schematic_lateral.png",
@@ -3643,7 +3643,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/Great auricular nerve_큰귓바퀴신경(대이개신경)/Great auricular nerve_큰귓바퀴신경(대이개신경)_right_schematic_anterior.png",
@@ -3679,7 +3679,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/Transverse cervical nerve_가로목신경(경횡신경)/Transverse cervical nerve_가로목신경(경횡신경)_right_schematic_anterior.png",
@@ -3715,7 +3715,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {
    "anterior": "03_신경/2D/05_목/Supraclavicular nerves_빗장위신경(쇄골상신경)/Supraclavicular nerves_빗장위신경(쇄골상신경)_right_schematic_anterior.png",
@@ -3751,7 +3751,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Medial brachial cutaneous nerve_안쪽위팔피부신경(내측상완피신경)/Medial brachial cutaneous nerve_안쪽위팔피부신경(내측상완피신경)_right_schematic_anterior.png",
@@ -3787,7 +3787,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {
    "anterior": "03_신경/2D/02_팔/Medial antebrachial cutaneous nerve_안쪽아래팔피부신경(내측전완피신경)/Medial antebrachial cutaneous nerve_안쪽아래팔피부신경(내측전완피신경)_right_schematic_anterior.png",
@@ -3828,7 +3828,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "anterior": "03_신경/2D/04_골반과다리/Genitofemoral nerve_음부넙다리신경(음부대퇴신경)/Genitofemoral nerve_음부넙다리신경(음부대퇴신경)_right_schematic_anterior.png",
@@ -3864,7 +3864,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Posterior femoral cutaneous nerve_뒤넙다리피부신경(후대퇴피신경)/Posterior femoral cutaneous nerve_뒤넙다리피부신경(후대퇴피신경)_right_schematic_lateral.png",
@@ -3900,7 +3900,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "04_골반과다리",
   "images_2d": {
    "lateral": "03_신경/2D/04_골반과다리/Sural nerve_장딴지신경(비복신경)/Sural nerve_장딴지신경(비복신경)_right_schematic_lateral.png",
@@ -3934,7 +3934,7 @@
   "supplies": "이마, 위눈꺼풀, 두피 앞쪽의 감각. 눈확위신경과 도르래위신경으로 갈라짐",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Frontal nerve_이마신경(전두신경)/Frontal nerve_이마신경(전두신경)_right_anterior.png",
@@ -3967,7 +3967,7 @@
   "supplies": "이마에서 정수리까지의 두피, 위눈꺼풀, 이마굴의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Supraorbital nerve_눈확위신경(안와상신경)/Supraorbital nerve_눈확위신경(안와상신경)_right_anterior.png",
@@ -4000,7 +4000,7 @@
   "supplies": "이마 안쪽 아래와 위눈꺼풀 안쪽의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Supratrochlear nerve_도르래위신경(활차상신경)/Supratrochlear nerve_도르래위신경(활차상신경)_right_anterior.png",
@@ -4033,7 +4033,7 @@
   "supplies": "눈물샘, 위눈꺼풀 가쪽과 결막의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Lacrimal nerve_눈물샘신경(누선신경)/Lacrimal nerve_눈물샘신경(누선신경)_right_anterior.png",
@@ -4066,7 +4066,7 @@
   "supplies": "안구와 각막, 코안 앞위쪽, 콧등 피부의 감각. 앞·뒤벌집신경, 도르래아래신경, 긴섬모체신경을 냄",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Nasociliary nerve_코섬모체신경(비모양체신경)/Nasociliary nerve_코섬모체신경(비모양체신경)_right_anterior.png",
@@ -4099,7 +4099,7 @@
   "supplies": "동공조임근과 섬모체근(부교감), 안구의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {
    "anterior": "03_신경/2D/01_뇌신경/Ciliary ganglion and short ciliary nerves_섬모체신경절과 짧은섬모체신경(모양체신경절과 단모양체신경)/Ciliary ganglion and short ciliary nerves_섬모체신경절과 짧은섬모체신경(모양체신경절과 단모양체신경)_right_anterior.png",
@@ -4134,7 +4134,7 @@
   "checked_against": [
    "OpenStax Anatomy and Physiology 2e, 13.4절"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4191,7 +4191,7 @@
   "supplies": "인두 근육(대부분 미주신경)과 인두점막의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4215,7 +4215,7 @@
   "supplies": "목과 귀 둘레 피부, 목뿔아래근육(목신경고리), 가로막(가로막신경)",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "05_목",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4241,7 +4241,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4267,7 +4267,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4293,7 +4293,7 @@
   "checked_against": [
    "Gray H. Anatomy of the Human Body, 20th ed. (Lewis WH). 1918. 저작권 만료, archive.org"
   ],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "02_팔",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4317,7 +4317,7 @@
   "supplies": "아래 치아와 잇몸, 아랫입술과 턱끝(턱끝신경)의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4341,7 +4341,7 @@
   "supplies": "혀 앞 2/3의 일반감각. 얼굴신경의 고실끈신경이 합쳐져 미각섬유도 지남",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {},
   "images_2d_with_bones": {},
@@ -4365,7 +4365,7 @@
   "supplies": "아래눈꺼풀, 코 옆, 윗입술 피부의 감각",
   "note": "",
   "checked_against": [],
-  "expert_reviewed": false,
+  "expert_reviewed": true,
   "region": "01_뇌신경",
   "images_2d": {},
   "images_2d_with_bones": {},

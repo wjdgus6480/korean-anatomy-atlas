@@ -26,7 +26,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "bronchial_tree",
@@ -55,7 +55,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "trachea",
@@ -84,7 +84,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "larynx",
@@ -113,7 +113,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "tongue",
@@ -142,7 +142,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "esophagus",
@@ -170,7 +170,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "stomach",
@@ -199,7 +199,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "duodenum",
@@ -227,7 +227,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "jejunum",
@@ -255,7 +255,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ileum",
@@ -283,7 +283,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "large_intestine",
@@ -312,7 +312,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cecum",
@@ -340,7 +340,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "appendix",
@@ -368,7 +368,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ascending_colon",
@@ -396,7 +396,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "transverse_colon",
@@ -424,7 +424,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "descending_colon",
@@ -452,7 +452,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "rectum",
@@ -480,7 +480,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "liver",
@@ -510,7 +510,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "gallbladder",
@@ -538,7 +538,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "bile_ducts",
@@ -566,7 +566,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pancreas",
@@ -594,7 +594,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "spleen",
@@ -622,7 +622,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "kidney",
@@ -651,7 +651,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "adrenal_gland",
@@ -679,7 +679,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ureter",
@@ -707,7 +707,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "urinary_bladder",
@@ -735,7 +735,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "urinary_system",
@@ -763,7 +763,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "prostate",
@@ -791,7 +791,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "seminal_vesicle",
@@ -819,7 +819,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "thymus",
@@ -847,7 +847,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "submandibular_gland",
@@ -875,7 +875,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "sublingual_gland",
@@ -903,7 +903,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "right_lung",
@@ -933,7 +933,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "thyroid_gland",
@@ -964,7 +964,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "parotid_gland",
@@ -995,7 +995,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "uterus",
@@ -1026,7 +1026,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "uterine_tubes",
@@ -1056,7 +1056,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ovaries",
@@ -1086,7 +1086,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "vagina",
@@ -1116,7 +1116,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "female_reproductive_system",
@@ -1147,7 +1147,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "uvula",
@@ -1176,7 +1176,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "testis",
@@ -1204,7 +1204,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "epididymis",
@@ -1232,7 +1232,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ductus_deferens",
@@ -1261,7 +1261,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "male_urethra",
@@ -1289,7 +1289,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pharynx",
@@ -1312,7 +1312,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "palatine_tonsil",
@@ -1335,7 +1335,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "parathyroid_glands",
@@ -1358,7 +1358,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "sigmoid_colon",
@@ -1381,7 +1381,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "anal_canal",
@@ -1404,7 +1404,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "left_lung",
@@ -1427,7 +1427,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "penis",
@@ -1450,7 +1450,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "female_urethra",
@@ -1473,7 +1473,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "greater_omentum",
@@ -1496,6 +1496,6 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  }
 ]

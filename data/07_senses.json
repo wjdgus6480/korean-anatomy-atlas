@@ -26,7 +26,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "sclera",
@@ -54,7 +54,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cornea",
@@ -82,7 +82,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "iris",
@@ -110,7 +110,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lens",
@@ -138,7 +138,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "retina",
@@ -166,7 +166,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "vitreous_body",
@@ -194,7 +194,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lacrimal_apparatus",
@@ -222,7 +222,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ear",
@@ -251,7 +251,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "auricle",
@@ -282,7 +282,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "external_acoustic_meatus",
@@ -311,7 +311,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "tympanic_membrane",
@@ -339,7 +339,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "auditory_ossicles",
@@ -368,7 +368,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cochlea",
@@ -397,7 +397,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "vestibule_and_semicircular_canals",
@@ -426,7 +426,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "auditory_tube",
@@ -455,6 +455,6 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  }
 ]

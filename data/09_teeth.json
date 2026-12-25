@@ -27,7 +27,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_lateral_incisor",
@@ -57,7 +57,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_canine",
@@ -87,7 +87,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_first_premolar",
@@ -117,7 +117,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_second_premolar",
@@ -147,7 +147,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_first_molar",
@@ -177,7 +177,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_second_molar",
@@ -207,7 +207,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_central_incisor",
@@ -237,7 +237,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_lateral_incisor",
@@ -267,7 +267,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_canine",
@@ -297,7 +297,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_first_premolar",
@@ -327,7 +327,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_second_premolar",
@@ -357,7 +357,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_first_molar",
@@ -387,7 +387,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_second_molar",
@@ -417,7 +417,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "permanent_teeth",
@@ -445,7 +445,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_permanent_teeth",
@@ -473,7 +473,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_permanent_teeth",
@@ -501,7 +501,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "upper_third_molar",
@@ -530,7 +530,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lower_third_molar",
@@ -559,6 +559,6 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  }
 ]

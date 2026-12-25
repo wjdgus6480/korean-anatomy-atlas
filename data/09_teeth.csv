@@ -1,20 +1,20 @@
 ﻿구조,하는 일,2D 방향,뼈와 함께,3D,그림 종류,비고,원본,대조한 자료,전문가 검수
-Upper central incisor_위턱 중간앞니(상악 중절치),음식을 자름,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1279),,미완료
-Upper lateral incisor_위턱 가쪽앞니(상악 측절치),음식을 자름,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1280),,미완료
-Upper canine_위턱 송곳니(상악 견치),음식을 찢음,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1281),,미완료
-Upper first premolar_위턱 첫째작은어금니(상악 제1소구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1277),,미완료
-Upper second premolar_위턱 둘째작은어금니(상악 제2소구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1278),,미완료
-Upper first molar_위턱 첫째큰어금니(상악 제1대구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1276),,미완료
-Upper second molar_위턱 둘째큰어금니(상악 제2대구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1275),,미완료
-Lower central incisor_아래턱 중간앞니(하악 중절치),음식을 자름,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1272),,미완료
-Lower lateral incisor_아래턱 가쪽앞니(하악 측절치),음식을 자름,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1273),,미완료
-Lower canine_아래턱 송곳니(하악 견치),음식을 찢음,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1274),,미완료
-Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1269),,미완료
-Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1271),,미완료
-Lower first molar_아래턱 첫째큰어금니(하악 제1대구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1268),,미완료
-Lower second molar_아래턱 둘째큰어금니(하악 제2대구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1270),,미완료
-Permanent teeth_영구치,음식을 자르고 찢고 부수는 영구치 전체,"anterior, lateral",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (30개 파일),,미완료
-Upper permanent teeth_위턱 영구치(상악 영구치),음식을 자르고 찢고 부수는 영구치 전체,"anterior, inferior",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (14개 파일),,미완료
-Lower permanent teeth_아래턱 영구치(하악 영구치),음식을 자르고 찢고 부수는 영구치 전체,"anterior, superior",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (14개 파일),,미완료
-Upper third molar_위턱 셋째큰어금니(상악 제3대구치),음식을 부수고 갊,"inferior, lateral, medial",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
-Lower third molar_아래턱 셋째큰어금니(하악 제3대구치),음식을 부수고 갊,"lateral, medial, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,미완료
+Upper central incisor_위턱 중간앞니(상악 중절치),음식을 자름,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1279),,완료
+Upper lateral incisor_위턱 가쪽앞니(상악 측절치),음식을 자름,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1280),,완료
+Upper canine_위턱 송곳니(상악 견치),음식을 찢음,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1281),,완료
+Upper first premolar_위턱 첫째작은어금니(상악 제1소구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1277),,완료
+Upper second premolar_위턱 둘째작은어금니(상악 제2소구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1278),,완료
+Upper first molar_위턱 첫째큰어금니(상악 제1대구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1276),,완료
+Upper second molar_위턱 둘째큰어금니(상악 제2대구치),음식을 부수고 갊,"anterior, inferior, lateral, posterior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1275),,완료
+Lower central incisor_아래턱 중간앞니(하악 중절치),음식을 자름,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1272),,완료
+Lower lateral incisor_아래턱 가쪽앞니(하악 측절치),음식을 자름,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1273),,완료
+Lower canine_아래턱 송곳니(하악 견치),음식을 찢음,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1274),,완료
+Lower first premolar_아래턱 첫째작은어금니(하악 제1소구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1269),,완료
+Lower second premolar_아래턱 둘째작은어금니(하악 제2소구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1271),,완료
+Lower first molar_아래턱 첫째큰어금니(하악 제1대구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1268),,완료
+Lower second molar_아래턱 둘째큰어금니(하악 제2대구치),음식을 부수고 갊,"anterior, lateral, posterior, superior",,있음,원본 모델,,BodyParts3D 4.0 (FJ1270),,완료
+Permanent teeth_영구치,음식을 자르고 찢고 부수는 영구치 전체,"anterior, lateral",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (30개 파일),,완료
+Upper permanent teeth_위턱 영구치(상악 영구치),음식을 자르고 찢고 부수는 영구치 전체,"anterior, inferior",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (14개 파일),,완료
+Lower permanent teeth_아래턱 영구치(하악 영구치),음식을 자르고 찢고 부수는 영구치 전체,"anterior, superior",,있음,원본 모델,셋째큰어금니(사랑니)는 원본에 없어 모식도로 따로 만듦,BodyParts3D 4.0 (14개 파일),,완료
+Upper third molar_위턱 셋째큰어금니(상악 제3대구치),음식을 부수고 갊,"inferior, lateral, medial",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,완료
+Lower third molar_아래턱 셋째큰어금니(하악 제3대구치),음식을 부수고 갊,"lateral, medial, superior",,있음,모식도,원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 직접 그린 모식도임. 크기와 모양은 실제와 다를 수 있음,BodyParts3D 4.0 뼈 위에 직접 그린 모식도 (1개 파일),,완료

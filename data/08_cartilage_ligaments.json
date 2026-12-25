@@ -27,7 +27,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "thyroid_cartilage",
@@ -56,7 +56,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cricoid_cartilage",
@@ -85,7 +85,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "arytenoid_cartilage",
@@ -113,7 +113,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "epiglottis",
@@ -142,7 +142,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "nasal_cartilages",
@@ -170,7 +170,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "intervertebral_disks",
@@ -200,7 +200,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "interosseous_membrane_of_forearm",
@@ -230,7 +230,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "interosseous_membrane_of_leg",
@@ -260,7 +260,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "flexor_retinaculum_of_wrist",
@@ -290,7 +290,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "long_plantar_ligament",
@@ -320,7 +320,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "inguinal_ligament",
@@ -350,7 +350,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "anterior_cruciate_ligament",
@@ -380,7 +380,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "posterior_cruciate_ligament",
@@ -410,7 +410,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "medial_collateral_ligament_of_knee",
@@ -440,7 +440,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lateral_collateral_ligament_of_knee",
@@ -470,7 +470,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "patellar_ligament",
@@ -500,7 +500,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "medial_meniscus",
@@ -531,7 +531,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lateral_meniscus",
@@ -562,7 +562,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "anterior_talofibular_ligament",
@@ -592,7 +592,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "posterior_talofibular_ligament",
@@ -622,7 +622,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "calcaneofibular_ligament",
@@ -652,7 +652,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "deltoid_ligament",
@@ -682,7 +682,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "coracoacromial_ligament",
@@ -712,7 +712,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "acromioclavicular_ligament",
@@ -742,7 +742,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "coracoclavicular_ligament",
@@ -772,7 +772,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ulnar_collateral_ligament_of_elbow",
@@ -802,7 +802,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "radial_collateral_ligament_of_elbow",
@@ -832,7 +832,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "annular_ligament_of_radius",
@@ -863,7 +863,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "iliofemoral_ligament",
@@ -893,7 +893,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "sacrotuberous_ligament",
@@ -923,7 +923,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "sacrospinous_ligament",
@@ -953,7 +953,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "anterior_longitudinal_ligament",
@@ -983,7 +983,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "posterior_longitudinal_ligament",
@@ -1011,7 +1011,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "supraspinous_ligament",
@@ -1041,7 +1041,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "nuchal_ligament",
@@ -1071,7 +1071,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "iliotibial_tract",
@@ -1102,7 +1102,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "calcaneal_tendon",
@@ -1132,7 +1132,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "linea_alba",
@@ -1162,7 +1162,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "vocal_ligament",
@@ -1192,7 +1192,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "conus_elasticus",
@@ -1223,7 +1223,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "thyrohyoid_ligaments",
@@ -1254,7 +1254,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "stylohyoid_ligament",
@@ -1284,7 +1284,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pterygomandibular_raphe",
@@ -1314,7 +1314,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pharyngeal_raphe",
@@ -1344,7 +1344,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "glenohumeral_ligaments",
@@ -1367,7 +1367,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "glenoid_labrum",
@@ -1390,7 +1390,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "acetabular_labrum",
@@ -1413,7 +1413,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ligamentum_flavum",
@@ -1436,7 +1436,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "interspinous_ligament",
@@ -1459,7 +1459,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "transverse_ligament_of_atlas",
@@ -1482,7 +1482,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pubofemoral_ligament",
@@ -1505,7 +1505,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ischiofemoral_ligament",
@@ -1528,7 +1528,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "plantar_aponeurosis",
@@ -1551,7 +1551,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "plantar_calcaneonavicular_ligament",
@@ -1574,7 +1574,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "triangular_fibrocartilage",
@@ -1597,6 +1597,6 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  }
 ]

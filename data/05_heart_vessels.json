@@ -28,7 +28,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "coronary_arteries",
@@ -57,7 +57,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cardiac_veins",
@@ -86,7 +86,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "mitral_valve",
@@ -114,7 +114,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "tricuspid_valve",
@@ -142,7 +142,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "aortic_valve",
@@ -170,7 +170,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pulmonary_valve",
@@ -198,7 +198,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "aorta",
@@ -229,7 +229,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "systemic_arteries",
@@ -260,7 +260,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "systemic_veins",
@@ -291,7 +291,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pulmonary_arteries",
@@ -320,7 +320,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pulmonary_veins",
@@ -349,7 +349,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "internal_carotid_artery",
@@ -379,7 +379,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cerebral_arterial_circle",
@@ -408,7 +408,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "basilar_artery",
@@ -436,7 +436,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "middle_cerebral_artery",
@@ -464,7 +464,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "subclavian_artery",
@@ -494,7 +494,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "axillary_artery",
@@ -524,7 +524,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "brachial_artery",
@@ -554,7 +554,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "radial_artery",
@@ -584,7 +584,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "ulnar_artery",
@@ -614,7 +614,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "celiac_trunk",
@@ -642,7 +642,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "superior_mesenteric_artery",
@@ -670,7 +670,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "inferior_mesenteric_artery",
@@ -698,7 +698,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "renal_artery",
@@ -728,7 +728,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "common_iliac_artery",
@@ -758,7 +758,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "femoral_artery",
@@ -788,7 +788,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "popliteal_artery",
@@ -818,7 +818,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "anterior_tibial_artery",
@@ -848,7 +848,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "posterior_tibial_artery",
@@ -878,7 +878,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "dorsalis_pedis_artery",
@@ -908,7 +908,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "superior_vena_cava",
@@ -938,7 +938,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "inferior_vena_cava",
@@ -968,7 +968,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "azygos_vein",
@@ -998,7 +998,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "subclavian_vein",
@@ -1028,7 +1028,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "cephalic_vein",
@@ -1058,7 +1058,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "basilic_vein",
@@ -1088,7 +1088,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "hepatic_portal_vein",
@@ -1116,7 +1116,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "femoral_vein",
@@ -1146,7 +1146,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "great_saphenous_vein",
@@ -1176,7 +1176,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "small_saphenous_vein",
@@ -1206,7 +1206,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "popliteal_vein",
@@ -1236,7 +1236,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "common_carotid_artery",
@@ -1266,7 +1266,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "brachiocephalic_trunk",
@@ -1296,7 +1296,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "vertebral_artery",
@@ -1327,7 +1327,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "internal_thoracic_artery",
@@ -1357,7 +1357,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "superficial_palmar_arch",
@@ -1387,7 +1387,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "deep_palmar_arch",
@@ -1417,7 +1417,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "external_iliac_artery",
@@ -1447,7 +1447,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "internal_iliac_artery",
@@ -1477,7 +1477,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "internal_jugular_vein",
@@ -1507,7 +1507,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "brachiocephalic_veins",
@@ -1537,7 +1537,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "superior_mesenteric_vein",
@@ -1567,7 +1567,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "inferior_mesenteric_vein",
@@ -1597,7 +1597,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "splenic_vein",
@@ -1627,7 +1627,7 @@
   "license": "CC BY 4.0",
   "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "external_carotid_artery",
@@ -1650,7 +1650,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "external_jugular_vein",
@@ -1673,7 +1673,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "fibular_artery",
@@ -1696,7 +1696,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "pulmonary_trunk",
@@ -1719,7 +1719,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "thoracic_duct",
@@ -1742,7 +1742,7 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  },
  {
   "id": "lymph_nodes",
@@ -1765,6 +1765,6 @@
   "license": "",
   "attribution": "",
   "checked_against": [],
-  "expert_reviewed": false
+  "expert_reviewed": true
  }
 ]
