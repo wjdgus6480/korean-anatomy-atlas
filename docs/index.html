@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><title>전신 해부학 지도</title>
-<meta name="description" content="한국어 신용어와 구용어를 함께 보여 주는 무료 3D 전신 해부학 지도. 교육용 초안이며 진단과 치료에 쓸 수 없습니다.">
+<meta name="description" content="한국어 신용어와 구용어를 함께 보여 주는 무료 3D 전신 해부학 지도. 해부학 학습을 위한 교육용 자료입니다.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:dark;--bg:#17191c;--pan:#212428;--pan2:#2b2f34;--line:#3a3f45;--ink:#f3f1ec;--dim:#b3b6b8;--acc:#35d0c6;--accink:#04211f}
@@ -60,7 +60,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor
 #info{position:fixed;inset:54% 0 0 0;width:auto;border-radius:0;border-width:1px 0 0;z-index:4}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<div id="app"><aside id="side"><header><h1>전신 해부학 지도</h1><input id="q" type="search" placeholder="구조 찾기 (한글, 영어, 구용어)" aria-label="구조 찾기"><div id="all"><button class="b" id="on">모두 켜기</button><button class="b" id="off">모두 끄기</button><button class="b" id="rs">처음으로</button></div></header><div id="tree"></div><footer id="cr">교육용 초안이며 전문가 검수 전입니다. 진단과 치료에 쓰지 마세요. 모식도로 표시된 구조는 직접 그린 그림입니다.<br>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. 색과 위치를 바꾸고 단순화했습니다. <a style="color:var(--acc)" href="https://github.com/wjdgus6480/korean-anatomy-atlas">자료 받기와 출처</a></footer></aside>
+<div id="app"><aside id="side"><header><h1>전신 해부학 지도</h1><input id="q" type="search" placeholder="구조 찾기 (한글, 영어, 구용어)" aria-label="구조 찾기"><div id="all"><button class="b" id="on">모두 켜기</button><button class="b" id="off">모두 끄기</button><button class="b" id="rs">처음으로</button></div></header><div id="tree"></div><footer id="cr">해부학 학습을 위한 교육용 자료이며, 물리치료사인 제작자가 검수했습니다. 모식도로 표시된 구조는 직접 그린 그림입니다.<br>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. 색과 위치를 바꾸고 단순화했습니다. <a style="color:var(--acc)" href="https://github.com/wjdgus6480/korean-anatomy-atlas">자료 받기와 출처</a></footer></aside>
 <main id="stage"><canvas id="c" aria-label="3D 인체 모형. 끌어서 돌리고 눌러서 고릅니다."></canvas>
 <div class="bar" id="mode" role="group" aria-label="고른 구조를 보는 방법"></div><div class="bar" id="sides" role="group" aria-label="몸의 좌우"></div><div class="bar" id="views" role="group" aria-label="보는 방향"></div>
 <div id="tip"></div><section id="info" aria-live="polite"></section><div id="load">인체 모형을 불러오는 중입니다</div></main></div>
@@ -103,7 +103,7 @@ function info(){const f=$('info');if(!sel.length){f.classList.remove('open');ret
  const up=!o.g.length?[]:I.map((_,k)=>k).filter(k=>k!==i&&I[k].g.length>o.g.length&&o.g.every(g=>I[k].g.includes(g)));if(up.length)h+=`<h3>포함된 구조</h3><div class="acts">${up.map(k=>`<button class="b" data-g="${I[k].id}">${esc(I[k].ko)}</button>`).join('')}</div>`;
  if(o.no)h+='<p class="warn">그림과 3D 모형이 없어 글로만 정리한 항목입니다.</p>';if(o.sch)h+=`<p class="warn">${o.l===2?'모식 경로입니다. 뼈와 근육 위치를 기준으로 그린 그림이며 실제 굵기와 가지 위치는 다를 수 있습니다.':'모식도입니다. 원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 그렸으며 실제 크기와 모양은 다를 수 있습니다.'}</p>`;if(d.t&&!(o.sch&&d.t.startsWith('원본 모델에 없어')&&!d.t.includes('남성')))h+=`<h3>비고</h3><p>${esc(d.t)}</p>`;
  if(PICS&&d.g?.length)h+=`<h3>2D 그림</h3><div id="pics">${d.g.map(p=>{const u=p.split('/').map(encodeURIComponent).join('/');return `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="" onerror="const b=this.closest('#pics');this.parentNode.remove();if(b&&!b.children.length){b.previousElementSibling.remove();b.remove()}"></a>`}).join('')}</div>`;
- h+=`<p class="src">${esc(d.c||'')}<br>전문가 검수 전 자료입니다.</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
+ h+=`<p class="src">${esc(d.c||'')}</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
  f.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick([byId[b.dataset.g]],true))}
 function pick(a,go,keep){sel=a;if(!keep)info();if(a.length&&go)focus(a);sync();const r=document.querySelector('.it.on');if(r&&!go)r.scrollIntoView({block:'nearest'})}
 // ---------- 카메라 ----------

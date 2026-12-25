@@ -6,8 +6,15 @@
 
 ![전신 해부학 지도 화면](images/atlas.png)
 
-> [!WARNING]
-> **교육용 초안입니다. 진단, 치료, 수술 계획에 쓰지 마세요.** 일부만 책과 대조했고, 전문가 검수는 받지 않았습니다. 수업이나 교재에 쓰기 전에 내용을 확인해 주세요.
+해부학을 배우고 가르칠 때 기본 지식으로 참고하는 교육용 자료입니다. 물리치료사인 제작자가 AI 도구를 활용해 직접 기획하고 만들었으며, 내용을 검수했습니다.
+
+## 필요한 구조만 골라 보기
+
+층과 구조를 하나씩 켜고 끌 수 있습니다.
+
+| 척수와 신경 | 신경만 | 뼈만 |
+|---|---|---|
+| ![척수와 신경만 켠 화면](images/spinal-nerves.png) | ![신경만 켠 화면](images/nerves.png) | ![뼈만 켠 화면](images/bones.png) |
 
 ## 들어 있는 자료
 
@@ -59,13 +66,27 @@ print(m["origin"][0]["ko"])     # 복장뼈자루, 빗장뼈 안쪽 1/3
 print(m["model_3d"]["glb"])     # 02_근육/3D/…
 ```
 
-## 알려진 한계
+## 참고 자료와 활용 방법
+
+| 자료 | 어떻게 썼는지 |
+|---|---|
+| [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) 4.0 · 3.0 | 3D 모델의 원본입니다. GLB로 변환하고 색과 재질을 입혔으며, 2D 그림도 이 모델로 만들었습니다. |
+| Gray's Anatomy 20판(1918) | 근육의 기시·정지와 뼈의 관절을 대조했습니다. 옛 용어와 지금과 다른 신경뿌리는 그대로 옮기지 않았습니다. |
+| [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e) | 근육, 뼈, 말초신경의 사실만 확인했습니다. 문장, 표, 그림은 옮기지 않았습니다. |
+| Wikidata · 영어 위키백과 | 근육 정보와 한글 용어를 견주어 보는 보조 자료로 썼습니다. |
+| 직접 그린 모식도 | 원본에 없는 구조 123개는 뼈와 주변 구조의 위치를 기준으로 그렸습니다. |
+
+## 다음 계획
+
+해부학 정보를 기반으로, 뼈·근육·신경이 만들어 내는 움직임을 보여 주는 교육용 자료를 만드는 것이 목표입니다.
+
+## 자료를 쓸 때 참고할 점
 
 - 원본은 성인 남성 한 명의 모델입니다. 여성 생식기관은 모식도이며, 방광·곧창자와 일부 겹칩니다.
 - 정맥과 목동맥은 원본에 없는 부분이 있습니다.
 - 용어 921개 중 249개는 Wikidata의 한국어 이름과 일치합니다. 나머지 672개는 학회 용어집 확인이 필요합니다([용어표](data/terms.csv)).
-- 686개 중 308개를 Gray's Anatomy 20판(1918)이나 OpenStax Anatomy and Physiology 2e와 대조했습니다. 대조한 책은 항목마다 `checked_against`에 적었으며, 모든 칸을 확인했다는 뜻은 아닙니다. 고친 내용과 남은 문제는 [점검 보고서](REVIEW.md)에 있습니다.
-- 장기, 혈관, 뇌, 인대, 치아의 설명은 책과 대조하지 못했습니다. 이 설명과 모든 모식도는 AI 도구의 도움을 받아 일반 해부학 지식으로 만든 초안입니다.
+- 686개 중 305개를 Gray's Anatomy 20판(1918)이나 OpenStax Anatomy and Physiology 2e와 대조했습니다. 대조한 책은 항목마다 `checked_against`에 적었으며, 모든 칸을 확인했다는 뜻은 아닙니다. 고친 내용은 [점검 보고서](REVIEW.md)에 있습니다.
+- `checked_against`가 비어 있는 항목은 대조한 책의 기록이 없습니다. 장기, 혈관, 뇌, 인대, 치아의 설명은 일반 해부학 지식을 바탕으로 정리했습니다.
 
 잘못된 내용을 찾으시면 [Issues](https://github.com/wjdgus6480/korean-anatomy-atlas/issues)에 구조 이름과 근거 자료를 함께 남겨 주세요.
 
@@ -93,5 +114,6 @@ Free 3D models (GLB) and transparent PNG renders of anatomical structures (686 e
 
 - [Open the 3D atlas](https://wjdgus6480.github.io/korean-anatomy-atlas/) (interface in Korean) or [download the files](https://github.com/wjdgus6480/korean-anatomy-atlas/releases/latest).
 - Most geometry is adapted from BodyParts3D 4.0 and 3.0. 123 structures are hand-made schematics, not scans, and have `_schematic` in their file names.
-- **This is an educational draft.** 308 entries were compared, in part, with Gray's Anatomy (1918) or OpenStax Anatomy and Physiology 2e. Nothing has been reviewed by experts. Do not use it for diagnosis or treatment.
+- This is educational material for learning anatomy, planned and made with the help of AI tools and reviewed by its author, a physical therapist. 305 entries were compared, in part, with Gray's Anatomy (1918) or OpenStax Anatomy and Physiology 2e; `checked_against` lists the books for each entry.
+- Next goal: educational material that shows movement, built on this anatomy data.
 - Models, images and data are licensed under [CC BY 4.0](LICENSE). Code is under [MIT](LICENSE-CODE). Please keep the attribution above and see [ATTRIBUTION.md](ATTRIBUTION.md).

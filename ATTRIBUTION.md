@@ -35,6 +35,6 @@ BodyParts3D, © The Database Center for Life Science licensed under CC Attributi
 ## 글과 용어
 
 - 근육 정보는 Wikidata(CC0)와 영어 위키백과의 사실 정보와 대조했습니다. 문장이나 그림은 복사하지 않았습니다.
-- 308개 항목은 Gray's Anatomy 20판(1918, 저작권 만료)이나 OpenStax Anatomy and Physiology 2e(https://openstax.org/details/books/anatomy-and-physiology-2e, CC BY-NC-SA)와도 대조했습니다. 사실만 확인했고 문장, 표, 그림은 옮기지 않았습니다.
+- 305개 항목은 Gray's Anatomy 20판(1918, 저작권 만료)이나 OpenStax Anatomy and Physiology 2e(https://openstax.org/details/books/anatomy-and-physiology-2e, CC BY-NC-SA)와도 대조했습니다. 사실만 확인했고 문장, 표, 그림은 옮기지 않았습니다.
 - 용어 확인 상태는 `data/terms.csv`에 있습니다.
 - 구용어 중 부착 부위 이름은 대응표로 자동 변환한 초안입니다.

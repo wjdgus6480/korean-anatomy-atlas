@@ -103,7 +103,7 @@ function info(){const f=$('info');if(!sel.length){f.classList.remove('open');ret
  const up=!o.g.length?[]:I.map((_,k)=>k).filter(k=>k!==i&&I[k].g.length>o.g.length&&o.g.every(g=>I[k].g.includes(g)));if(up.length)h+=`<h3>포함된 구조</h3><div class="acts">${up.map(k=>`<button class="b" data-g="${I[k].id}">${esc(I[k].ko)}</button>`).join('')}</div>`;
  if(o.no)h+='<p class="warn">그림과 3D 모형이 없어 글로만 정리한 항목입니다.</p>';if(o.sch)h+=`<p class="warn">${o.l===2?'모식 경로입니다. 뼈와 근육 위치를 기준으로 그린 그림이며 실제 굵기와 가지 위치는 다를 수 있습니다.':'모식도입니다. 원본 모델에 없어 뼈와 주변 구조의 위치를 기준으로 그렸으며 실제 크기와 모양은 다를 수 있습니다.'}</p>`;if(d.t&&!(o.sch&&d.t.startsWith('원본 모델에 없어')&&!d.t.includes('남성')))h+=`<h3>비고</h3><p>${esc(d.t)}</p>`;
  if(PICS&&d.g?.length)h+=`<h3>2D 그림</h3><div id="pics">${d.g.map(p=>{const u=p.split('/').map(encodeURIComponent).join('/');return `<a href="${u}" target="_blank"><img loading="lazy" src="${u}" alt="" onerror="const b=this.closest('#pics');this.parentNode.remove();if(b&&!b.children.length){b.previousElementSibling.remove();b.remove()}"></a>`}).join('')}</div>`;
- h+=`<p class="src">${esc(d.c||'')}<br>전문가 검수 전 자료입니다.</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
+ h+=`<p class="src">${esc(d.c||'')}</p>`;f.innerHTML=h;f.classList.add('open');f.scrollTop=0;$('x').onclick=()=>pick([]);if($('rel'))$('rel').onclick=()=>pick([i,...rel.map(x=>byId[x])],true,true);
  f.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick([byId[b.dataset.g]],true))}
 function pick(a,go,keep){sel=a;if(!keep)info();if(a.length&&go)focus(a);sync();const r=document.querySelector('.it.on');if(r&&!go)r.scrollIntoView({block:'nearest'})}
 // ---------- 카메라 ----------
